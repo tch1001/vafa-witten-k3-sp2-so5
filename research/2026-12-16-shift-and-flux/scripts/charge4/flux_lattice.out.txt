@@ -1,0 +1,7 @@
+block counts (q2=0, q2=1):  U (3, 1)  E8 (136, 120)
+H^2(K3, Z/2): classes with q2 = 0: 2098176  with q2 = 1: 2096128
+even nonzero = 2098175 = 2^21 + 2^10 - 1: True
+odd          = 2096128 = 2^21 - 2^10: True
+Gauss sums hold blockwise, so sum_v (-1)^(q2(v)+u.v) = 2^11 (-1)^(q2(u)) on K3
+kappa = lim [ L^2/(L^2-1) - L/(2(L-1)) ] = 1/4
+odd-flux total at charge 3: kappa * (2^21 - 2^10) = 524032

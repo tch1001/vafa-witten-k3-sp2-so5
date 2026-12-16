@@ -1,0 +1,50 @@
+======================================================================
+shift s = 9/2: free parameters after repo data through charge 3 (X_3 not imposed): 0
+   X_3      : 119/4
+   even(4)  : 1035/8
+   odd(4)   : 1059/8
+   odd-even : 3
+   imposing even(4) = 306: INCONSISTENT
+======================================================================
+shift s = 5: free parameters after repo data through charge 3 (X_3 not imposed): 1
+   X_3      : free
+   even(4)  : free
+   odd(4)   : free
+   odd-even : 16
+   imposing even(4) = 306: consistent, free parameters left 0
+      X_3      : 9943
+      odd(4)   : 322
+      odd-even : 16
+      adding X_3 = 2400: INCONSISTENT
+======================================================================
+shift s = 11/2: free parameters after repo data through charge 3 (X_3 not imposed): 3
+   X_3      : free
+   even(4)  : free
+   odd(4)   : free
+   odd-even : free
+   imposing even(4) = 306: consistent, free parameters left 2
+      X_3      : free
+      odd(4)   : free
+      odd-even : free
+      adding X_3 = 2400: consistent, free parameters left 1
+         odd(4)   : free
+         odd-even : free
+         X_4      : free
+         with bundles only, odd(4) = 276: consistent, free 0, X_4 = 18308097/32, odd-even(5) = 1445/2
+         with strict rule, odd(4) = -5838: consistent, free 0, X_4 = -182035455/32, odd-even(5) = -145291/2
+======================================================================
+shift s = 6: free parameters after repo data through charge 3 (X_3 not imposed): 4
+   X_3      : free
+   even(4)  : free
+   odd(4)   : free
+   odd-even : free
+   imposing even(4) = 306: consistent, free parameters left 3
+      X_3      : free
+      odd(4)   : free
+      odd-even : free
+      adding X_3 = 2400: consistent, free parameters left 2
+         odd(4)   : free
+         odd-even : free
+         X_4      : free
+         with bundles only, odd(4) = 276: consistent, free 1, X_4 = free, odd-even(5) = -1461
+         with strict rule, odd(4) = -5838: consistent, free 1, X_4 = free, odd-even(5) = -392757

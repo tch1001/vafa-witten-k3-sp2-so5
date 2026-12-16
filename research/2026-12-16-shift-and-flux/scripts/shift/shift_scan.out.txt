@@ -1,0 +1,112 @@
+==============================================================================
+0. sanity: series used
+   P      = ['1', '-12', '42', '56', '-693']
+   1/P    = ['1', '12', '102', '664', '3705']
+==============================================================================
+1. LOWER BOUND.  Impose only A1-A3 plus: odd-flux and even-flux counts agree below
+   charge 3 and differ by 1 at charge 3.  Is there any solution?
+   s =    3   pole order p = 3/2   ->  NO solution
+   s =  7/2   pole order p =   2   ->  NO solution
+   s =    4   pole order p = 5/2   ->  NO solution
+   s =  9/2   pole order p =   3   ->  solutions exist
+   s =    5   pole order p = 7/2   ->  solutions exist
+   s = 11/2   pole order p =   4   ->  solutions exist
+   s =    6   pole order p = 9/2   ->  solutions exist
+   (analytic statement: s = 3/2 + 3 + number of zeros of Z_odd - Z_even, so s >= 9/2)
+==============================================================================
+2. s = 9/2 in detail (repo flux data: odd 0,0,0,1/4 ; even 0,0,0,0 for charges 0..3)
+   free parameters left after flux data: 3
+   X_0 before imposing it: free
+   X_1 before imposing it: free
+   X_2 before imposing it: free
+   free parameters after X_0, X_1, X_2 : 0
+   predicted X_3 = 119/4
+   predicted X_4 = 546939/32
+   predicted X_5 = -218448
+   predicted X_6 = 29760093/2
+   predicted X_7 = 2131254195/4
+   predicted odd - even at charge 3 = 1/4    (kappa * coefficient of 1/P: 1/4)
+   predicted odd - even at charge 4 = 3    (kappa * coefficient of 1/P: 3)
+   predicted odd - even at charge 5 = 51/2    (kappa * coefficient of 1/P: 51/2)
+   predicted odd - even at charge 6 = 166    (kappa * coefficient of 1/P: 166)
+   predicted odd - even at charge 7 = 3705/4    (kappa * coefficient of 1/P: 3705/4)
+   coefficients of D = f_odd - f_even on h^3..h^-3: ['0', '0', '0', '1/4', '0', '0', '0']
+   coefficients of f_0 - f_even on h^3..h^-3: ['5/32', '75/8', '1035/16', '256', '0', '0', '0']
+   X_3 = 1024 * kappa + 1025 * eps + (-905/4)     [kappa, eps: one odd / one even class at charge 3]
+   check at kappa=1/4, eps=0: 119/4
+   kappa needed for X_3 = 2400 (eps = 0): 10505/4096 = 2.564697
+==============================================================================
+3. SCAN.  Repo flux data, then walk up the zero-flux charges.
+   'predicted' = fixed by the bridge from what was imposed before; 'free' = an input.
+ s =    3 (p = 3/2)  [no solution with the odd-flux bundle; rerun with kappa = 0]
+     only the zero solution
+ s =  7/2 (p = 2)  [no solution with the odd-flux bundle; rerun with kappa = 0]
+     X_0: free, set to 5/32
+     X_1: predicted -45/8 (rule count 0, MISMATCH)
+     X_2: predicted 1635/16 (rule count 15/2, MISMATCH)
+     X_3: predicted -5025/4 (rule count 2400, MISMATCH)
+     X_4: predicted 419185/32
+     X_5: predicted -115095/8
+     free parameters still left: 0
+ s =    4 (p = 5/2)  [no solution with the odd-flux bundle; rerun with kappa = 0]
+     X_0: free, set to 5/32
+     X_1: free, set to 0
+     X_2: predicted 0 (rule count 15/2, MISMATCH)
+     X_3: predicted -640 (rule count 2400, MISMATCH)
+     X_4: predicted 65295/4
+     X_5: predicted -79360
+     free parameters still left: 0
+ s =  9/2 (p = 3)
+     X_0: free, set to 5/32
+     X_1: free, set to 0
+     X_2: free, set to 15/2
+     X_3: predicted 119/4 (rule count 2400, MISMATCH)
+     X_4: predicted 546939/32
+     X_5: predicted -218448
+     free parameters still left: 0
+ s =    5 (p = 7/2)
+     X_0: free, set to 5/32
+     X_1: free, set to 0
+     X_2: free, set to 15/2
+     X_3: free, set to 2400
+     X_4: predicted 732187/32
+     X_5: predicted 701211/4
+     free parameters still left: 0
+ s = 11/2 (p = 4)
+     X_0: free, set to 5/32
+     X_1: free, set to 0
+     X_2: free, set to 15/2
+     X_3: free, set to 2400
+     X_4: free
+     X_5: free
+     free parameters still left: 2
+ s =    6 (p = 9/2)
+     X_0: free, set to 5/32
+     X_1: free, set to 0
+     X_2: free, set to 15/2
+     X_3: free, set to 2400
+     X_4: free
+     X_5: free
+     free parameters still left: 3
+==============================================================================
+4. SU(2) / SO(3) on K3: the same counting gives shift 2 and the known series
+   G coefficients: [1, 24, 324, 3200, 25650, 176256]
+   saturated bound: Z_0 - Z_even = X_0 / eta(2tau)^24 with X_0 = 1/4, shift 2
+   zero-flux counts, charges 0..5: ['1/4', '0', '30', '3200', '176337', '5930496']
+   even-flux counts, charges 2..5: ['24', '3200', '176256', '5930496']
+   odd-flux counts, charges 3/2, 5/2, 7/2: [1, 324, 25650]
+   tau = (0.21+0.93j): |S-law mismatch| zero, even, odd flux = 2.4e-14, 2.3e-15, 1.3e-15
+   tau = (-0.37+1.21j): |S-law mismatch| zero, even, odd flux = 1.5e-14, 4.3e-15, 3.5e-15
+==============================================================================
+5. numeric checks of the SP2 building blocks (floats)
+   tau = (0.21+0.93j): E(F tau)/(64 tau^12 E(tau)) - 1 = 3.2e-15,  h(F tau) h(tau)/4096 - 1 = 8.4e-15
+   tau = (-0.37+0.71j): E(F tau)/(64 tau^12 E(tau)) - 1 = 1.9e-14,  h(F tau) h(tau)/4096 - 1 = 3.7e-15
+   orbit of 1/E(3 tau) under T and F (weight -12 action):
+     F:       1/E(3tau) -> 531441 * 1/E(tau/3)   (3^12 = 531441, 3^-12 = 1.88168e-06)
+     T:       1/E(3tau) -> -1.000 * 1/E(3tau)
+     F:      1/E(tau/3) -> 1.88168e-06 * 1/E(3tau)   (3^12 = 531441, 3^-12 = 1.88168e-06)
+     T:      1/E(tau/3) -> +1.000 * 1/E((tau+1)/3)
+     F:  1/E((tau+1)/3) -> 1 * 1/E((tau+1)/3)   (3^12 = 531441, 3^-12 = 1.88168e-06)
+     T:  1/E((tau+1)/3) -> +1.000 * 1/E((tau+2)/3)
+     F:  1/E((tau+2)/3) -> 1 * 1/E((tau+2)/3)   (3^12 = 531441, 3^-12 = 1.88168e-06)
+     T:  1/E((tau+2)/3) -> -1.000 * 1/E(tau/3)

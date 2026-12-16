@@ -1,0 +1,30 @@
+A. flux predictions at charges 4, 5 (per class), with the repo inputs
+  s = 9/2: inputs X = ['5/32', '0', '15/2'], free parameters left 0
+     charge 4: even class 1035/8, odd class 1059/8, odd - even 3, zero flux 546939/32
+     charge 5: even class 162915/2, odd class 81483, odd - even 51/2, zero flux -218448
+     D = f_odd - f_even on h^p..h^-p: ['0', '0', '0', '1/4', '0', '0', '0']
+  s = 5: inputs X = ['5/32', '0', '15/2', '2400'], free parameters left 0
+     charge 4: even class 2249/32, odd class 2761/32, odd - even 16, zero flux 732187/32
+     charge 5: even class 80667/4, odd class 82227/4, odd - even 390, zero flux 701211/4
+     D = f_odd - f_even on h^p..h^-p: ['0', '0', '0', '1/4', '16', '0', '0', '0']
+B. s = 5: is X_4 sensitive to X_3?  X_4 = a * X_3 + b
+     X_4 = 1/32 * X_3 + (729787/32);  at X_3 = 2400: 732187/32;  at X_3 = 119/4: 2919267/128
+C. s = 11/2: which further numbers are the free inputs?
+     free parameters: 2
+     odd class at charge 4: free
+     even class at charge 4: free
+     X_4: free
+     after fixing both flux counts at charge 4 (to 0, as a test): X_4 is -772671/32 | free left 0
+D. first six zero-flux coefficients of each consistent scenario
+  s = 9/2: ['5/32', '0', '15/2', '119/4', '546939/32', '-218448', '29760093/2', '2131254195/4']
+        as floats: ['0.15625', '0', '7.5', '29.75', '17091.8', '-218448', '1.488e+07', '5.32814e+08']
+  s = 5: ['5/32', '0', '15/2', '2400', '732187/32', '701211/4', '152781937/8', '727260420']
+        as floats: ['0.15625', '0', '7.5', '2400', '22880.8', '175303', '1.90977e+07', '7.2726e+08']
+E. shift read off from first principles, SU(2) and SP2 side by side
+     SU(2): s = 1 + (2/3) * k_first + zeros/3, k_first = 3/2  -> 2
+     SP2 : s = 3/2 + k_first + zeros,          k_first = 3    -> 9/2
+F. cross-check against the earlier table (so5-sanity-check.md): s = 5 with the odd-flux bundle dropped (kappa = 0)
+     X_4 = 208155/32  (earlier table: 208155/32);  with kappa = 1/4 it is 732187/32
+G. two zero-flux inputs that would be needed at s = 9/2 to reach 2400 by changing X_2 or X_0 instead of kappa
+     X_3 = 1024 kappa + 1025 eps - 872 X_0 + 222 X_1 - 12 X_2
+     with X_0 = 5/32, X_1 = 0, kappa = 1/4: X_2 would have to be -9121/48

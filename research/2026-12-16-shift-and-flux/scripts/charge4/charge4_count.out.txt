@@ -1,0 +1,24 @@
+(B) brute-force check of the stratum classes against the definition of d(L)
+   F_2: all six point counts agree {'Ni': 852, 'Ni_l1': 177, 'Nii': 452, 'Nii_l1': 92, 'Niii': 133, 'Niii_l1': 28}
+   F_3: all six point counts agree {'Ni': 14312, 'Ni_l1': 1512, 'Nii': 9630, 'Nii_l1': 990, 'Niii': 1170, 'Niii_l1': 130}
+   F_5: all six point counts agree {'Ni': 608376, 'Ni_l1': 24312, 'Nii': 487100, 'Nii_l1': 19100, 'Niii': 20212, 'Niii_l1': 868}
+
+(C) derivatives at L = 1 (= Euler numbers of the C^*-quotients of the fibres)
+   Ni       58
+   Ni_l1    26
+   Nii      15
+   Nii_l1   7
+   Niii     21
+   Niii_l1  9
+
+EVEN class at charge 4:  276 + 24 + 6 = 306
+ODD class at charge 4, piece by piece
+   bundles                         276
+   cyclic defects       A =        -5736   (objects 9492, flags 7512)
+   repeated-point       B =        -360   (objects 288, flags 216)
+   torus-fixed vertices C =        -18
+   total (Quot chart assumed everywhere, weight -2 also on the 48 limits of bundles): -5838
+
+odd - even = -6144   (bridge: 3 at shift 9/2, 16 at shift 5)
+with an unknown weight w on the 48 limit points instead of -2: odd - even = -6144 + 48 (w + 2)
+bundles only, both classes (no point defects at all): -30

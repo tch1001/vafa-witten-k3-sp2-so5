@@ -1,0 +1,78 @@
+================================================================================
+0. building blocks
+   q*t          = ['1', '0', '4372', '96256', '1240002']  (McKay-Thompson 2A: 1, 0, 4372, 96256, ...)
+   1/P          = ['1', '12', '102', '664', '3705']
+   checked exactly: sqrt(t-152) = h^(1/2) - 64 h^(-1/2),  sqrt(t+104) = h^(1/2) + 64 h^(-1/2)
+================================================================================
+1. dimension count: unknowns = dim D-space + dim A+ space + dim A- space
+   s =     4  p =   5/2  D, A+ in psi4^2 * (deg <= 2);  A- in psi2 psi4^0 * (deg <= 2);  total 9
+   s =  17/4  p =  11/4  D, A+ in psi4^3 * (deg <= 2);  A- in psi2 psi4^1 * (deg <= 2);  total 9
+   s =   9/2  p =     3  D, A+ in psi4^0 * (deg <= 3);  A- in psi2 psi4^2 * (deg <= 2);  total 11
+   s =  19/4  p =  13/4  D, A+ in psi4^1 * (deg <= 3);  A- in psi2 psi4^3 * (deg <= 2);  total 11
+   s =     5  p =   7/2  D, A+ in psi4^2 * (deg <= 3);  A- in psi2 psi4^0 * (deg <= 3);  total 12
+   s =  21/4  p =  15/4  D, A+ in psi4^3 * (deg <= 3);  A- in psi2 psi4^1 * (deg <= 3);  total 12
+   s =  11/2  p =     4  D, A+ in psi4^0 * (deg <= 4);  A- in psi2 psi4^2 * (deg <= 3);  total 14
+   s =     6  p =   9/2  D, A+ in psi4^2 * (deg <= 4);  A- in psi2 psi4^0 * (deg <= 4);  total 15
+================================================================================
+2. the function D once the flux data are imposed (odd = even below charge 3, differ by kappa at 3)
+   D = psi4^b * (d_0 + d_1 t + ...);  listed: [d_0, d_1, ...]
+   s =     4: NO solution  (D would need a pole of negative order: z = s - 9/2 = -1/2 < 0)
+   s =  17/4: NO solution  (D would need a pole of negative order: z = s - 9/2 = -1/4 < 0)
+   s =   9/2: z = s - 9/2 =    0;  b = 0;  d = ['1/4', '0', '0', '0'];  charge 4, 5, 6 odd-even = 3, 51/2, 166
+   s =  19/4: z = s - 9/2 =  1/4;  b = 1;  d = ['1/4', '0', '0', '0'];  charge 4, 5, 6 odd-even = 19/2, 493/4, 2295/2
+   s =     5: z = s - 9/2 =  1/2;  b = 2;  d = ['1/4', '0', '0', '0'];  charge 4, 5, 6 odd-even = 16, 390, 5184
+   s =  21/4: z = s - 9/2 =  3/4;  b = 3;  d = ['1/4', '0', '0', '0'];  charge 4, 5, 6 odd-even = 45/2, 3303/4, 33339/2
+   s =  11/2: z = s - 9/2 =    1;  b = 0;  d = ['free', '1/4', '0', '0', '0'];  charge 4, 5, 6 odd-even = free, free, free
+   s =     6: z = s - 9/2 =  3/2;  b = 2;  d = ['free', '1/4', '0', '0', '0'];  charge 4, 5, 6 odd-even = free, free, free
+================================================================================
+3. closed forms for odd minus even, checked coefficient by coefficient
+   s = 9/2 : Z_odd - Z_even = kappa / (eta(tau)^12 eta(2tau)^12)                    exact through q^25
+   s = 5   : Z_odd - Z_even = kappa ( eta(2tau)^-24 + 64 eta(tau)^-24 )              exact through q^25
+             first coefficients / kappa: ['1', '64', '1560', '20736', '205124']
+   s = 19/4: Z_odd - Z_even = kappa (t+104)^(1/4) / E;  first coefficients / kappa: ['1', '38', '493', '4590']
+   s = 21/4: Z_odd - Z_even = kappa (t+104)^(3/4) / E;  first coefficients / kappa: ['1', '90', '3303', '66678']
+   general rule for 9/2 <= s < 11/2: charge-4 odd-even = kappa * (12 + 104 (s - 9/2)) = ['3', '19/2', '16', '45/2']
+================================================================================
+4. are the known coefficients consistent with each shift?  (flux data through charge 3, then X_0, X_1, X_2)
+   'free' = the bridge leaves it as an input; a number = the bridge predicts it
+   s =     4: flux data alone already inconsistent
+   s =  17/4: flux data alone already inconsistent
+   s =   9/2: free after flux data: 3; X_0 free; X_1 free; X_2 free; inputs 5/32, 0, 15/2 fit; X_3 = 119/4; left free: 0
+   s =  19/4: free after flux data: 3; X_0 free; X_1 free; X_2 free; inputs 5/32, 0, 15/2 fit; X_3 = 5741/16; left free: 0
+   s =     5: free after flux data: 4; X_0 free; X_1 free; X_2 free; inputs 5/32, 0, 15/2 fit; X_3 = free; left free: 1
+   s =  21/4: free after flux data: 4; X_0 free; X_1 free; X_2 free; inputs 5/32, 0, 15/2 fit; X_3 = free; left free: 1
+   s =  11/2: free after flux data: 6; X_0 free; X_1 free; X_2 free; inputs 5/32, 0, 15/2 fit; X_3 = free; left free: 3
+   s =     6: free after flux data: 7; X_0 free; X_1 free; X_2 free; inputs 5/32, 0, 15/2 fit; X_3 = free; left free: 4
+================================================================================
+5. charge 4 and 5 in each scenario (inputs X_0..X_2 from the rule; X_3 = 2400 only where it is free)
+   s =   9/2: X_3 = 119/4; charge 4: odd-even 3, even 1035/8, X_4 546939/32; charge 5: odd-even 51/2, X_5 -218448; free left 0
+   s =  19/4: X_3 = 5741/16; charge 4: odd-even 19/2, even 375/16, X_4 -4559/32; charge 5: odd-even 493/4, X_5 8070303/16; free left 0
+   s =     5 [X_3 := 2400]: X_3 = 2400; charge 4: odd-even 16, even 2249/32, X_4 732187/32; charge 5: odd-even 390, X_5 701211/4; free left 0
+   s =  21/4 [X_3 := 2400]: X_3 = 2400; charge 4: odd-even 45/2, even 34199/512, X_4 38681047/512; charge 5: odd-even 3303/4, X_5 333921535/256; free left 0
+   s =  11/2 [X_3 := 2400]: X_3 = 2400; charge 4: odd-even free, even free, X_4 free; charge 5: odd-even free, X_5 free; free left 2
+   s =     6 [X_3 := 2400]: X_3 = 2400; charge 4: odd-even free, even free, X_4 free; charge 5: odd-even free, X_5 free; free left 3
+   does the s = 5 charge-4 difference depend on X_3 or on X_0..X_2?
+      X = ['5/32', '0', '15/2', '2400']: odd-even at charge 4 = 16, at charge 5 = 390
+      X = ['5/32', '0', '15/2', '119/4']: odd-even at charge 4 = 16, at charge 5 = 390
+      X = ['1/7', '3', '-2', '11']: odd-even at charge 4 = 16, at charge 5 = 390
+================================================================================
+6. using ONLY charges 0 to 2 (drop the charge-3 flux data): what is left free at s = 9/2?
+   free numbers: 5  (X_0, X_1, X_2, kappa, eps)
+   X_3 = 1024 kappa + 1025 eps + (-905/4);   charge-4 odd-even = 12 kappa + (-12) eps
+================================================================================
+7. z >= 1: s = 11/2, D = kappa (t + c).  The zero sits where t = -c; c is not fixed by anything known.
+   free numbers after flux data and X_0..X_3: 2
+   if charge-4 odd-even were  3: D = 1/4 t + 0, zero at t = 0; charge-5 odd-even would be 2237/2   (s = 9/2 gives 51/2, s = 5 gives 390)
+   if charge-4 odd-even were 16: D = 1/4 t + 13, zero at t = -52; charge-5 odd-even would be 2549/2   (s = 9/2 gives 51/2, s = 5 gives 390)
+   if charge-4 odd-even were  0: D = 1/4 t + -3, zero at t = 12; charge-5 odd-even would be 2165/2   (s = 9/2 gives 51/2, s = 5 gives 390)
+================================================================================
+8. floats: elliptic points, and the duality law for the solved series
+   tau = (1+i)/2  [order 4, fixed by FT^-1]: h = -64.000000-4.6e-14i,  t = h + 24 + 4096/h = -104.000000
+   tau = i/sqrt2  [order 2, fixed by F]: h = +64.000000+0.0e+00i,  t = h + 24 + 4096/h = +152.000000
+   t + 104 at (1+i)/2: |value| scales like r^3.963
+   t - 152 at i/sqrt2: |value| scales like r^1.986
+   s = 9/2, X = 5/32, 0, 15/2      : max relative mismatch of Z_u(F tau) = 2^-11 (sqrt2 tau)^-12 sum_v (+-) Z_v(tau) over 3 points: 4.7e-15
+   s = 19/4, X = 5/32, 0, 15/2     : max relative mismatch of Z_u(F tau) = 2^-11 (sqrt2 tau)^-12 sum_v (+-) Z_v(tau) over 3 points: 4.2e-15
+   s = 5,   X = 5/32, 0, 15/2, 2400: max relative mismatch of Z_u(F tau) = 2^-11 (sqrt2 tau)^-12 sum_v (+-) Z_v(tau) over 3 points: 1.5e-14
+   s = 21/4, X = 5/32, 0, 15/2, 2400: max relative mismatch of Z_u(F tau) = 2^-11 (sqrt2 tau)^-12 sum_v (+-) Z_v(tau) over 3 points: 1.1e-13
+   s = 11/2, X = 5/32, 0, 15/2, 2400 (free numbers set to 0): max relative mismatch of Z_u(F tau) = 2^-11 (sqrt2 tau)^-12 sum_v (+-) Z_v(tau) over 3 points: 7.0e-13
