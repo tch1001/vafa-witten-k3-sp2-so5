@@ -1,0 +1,20 @@
+{
+  "status": "Conditional product-prescription calculation, not a physical coefficient.",
+  "geometric_scope": "Gomez-Sols semistable rank-four symplectic sheaves on a Picard-rank-one K3, c2=2; Higgs fields on this underlying-semistable stack.",
+  "trivial_Sp1_regularized_weight": "1/4",
+  "SU2_reference_c2_2": "30",
+  "conditional_product_c2_2": "15/2",
+  "conditions_not_proved": [
+    "Product prescription equals an intrinsic globally compatible Sp(2) stability measure",
+    "This compactification and numerical integration compute physical VW localization"
+  ],
+  "finite_flag_check": {
+    "field": "F3",
+    "lines": 40,
+    "planes": 40,
+    "equality_lines": 8,
+    "equality_planes": 16,
+    "all_equality_flags_respect_blocks": true
+  },
+  "limitations": "Script verifies rational arithmetic and finite linear algebra. The geometric classification proof is in the accompanying report."
+}

@@ -1,0 +1,101 @@
+{
+  "status": "Reproduced published SU(2) Joyce-Song calculation; no Sp(2) coefficient computed.",
+  "normalization": "Tanaka-Thomas positive vw/VW convention, no q^-2 shift; original physics partition-function normalization is not silently identified.",
+  "sources": {
+    "TT": "https://arxiv.org/pdf/1702.08488#page=22",
+    "GS_stability_and_stack_warning": "https://arxiv.org/html/math/0103150#S5",
+    "MT_virtual_comparison": "https://arxiv.org/pdf/1806.02657#page=19"
+  },
+  "pair_polynomial": "288*m^2+60*m",
+  "extraction": "(P_2 - (1/2)*(24*m)^2)/(2*m) = 30",
+  "virtual_comparison": "P_2_perp = -P_2 + (1/2)*P_1^2 = -60*m; VW_2=P_2_perp/(-2*m)=30",
+  "audit_findings": [
+    "GS tensor isomorphisms allow scaling the pairing; strict form-preserving isomorphisms are a different stack (GS Remark 5.3).",
+    "TT fixed determinant retains scalar automorphisms (Remark 5.10); do not replace its integration by a bare SL2 quotient.",
+    "The prior product value 15/2 has no established transport of the counting measure.",
+    "The smooth-bundle index mismatch is not a disproof of a singular-boundary invariant."
+  ],
+  "checks": [
+    {
+      "m": 2,
+      "strata": {
+        "distinct_points_split": 1104,
+        "same_point_split": 24,
+        "horizontal_nonsplit_extensions": 96,
+        "vertical_nilpotent_Higgs_extensions": 48
+      },
+      "pair_count": 1272,
+      "semistable_subtraction": "1152",
+      "SU2_c2_2": "30",
+      "virtual_pair_count_via_minus_log": "-120",
+      "virtual_SU2_c2_2": "30",
+      "if_vertical_Higgs_stratum_omitted": "18",
+      "SU2_c2_0_same_prescription": "1/4"
+    },
+    {
+      "m": 3,
+      "strata": {
+        "distinct_points_split": 2484,
+        "same_point_split": 72,
+        "horizontal_nonsplit_extensions": 144,
+        "vertical_nilpotent_Higgs_extensions": 72
+      },
+      "pair_count": 2772,
+      "semistable_subtraction": "2592",
+      "SU2_c2_2": "30",
+      "virtual_pair_count_via_minus_log": "-180",
+      "virtual_SU2_c2_2": "30",
+      "if_vertical_Higgs_stratum_omitted": "18",
+      "SU2_c2_0_same_prescription": "1/4"
+    },
+    {
+      "m": 5,
+      "strata": {
+        "distinct_points_split": 6900,
+        "same_point_split": 240,
+        "horizontal_nonsplit_extensions": 240,
+        "vertical_nilpotent_Higgs_extensions": 120
+      },
+      "pair_count": 7500,
+      "semistable_subtraction": "7200",
+      "SU2_c2_2": "30",
+      "virtual_pair_count_via_minus_log": "-300",
+      "virtual_SU2_c2_2": "30",
+      "if_vertical_Higgs_stratum_omitted": "18",
+      "SU2_c2_0_same_prescription": "1/4"
+    },
+    {
+      "m": 10,
+      "strata": {
+        "distinct_points_split": 27600,
+        "same_point_split": 1080,
+        "horizontal_nonsplit_extensions": 480,
+        "vertical_nilpotent_Higgs_extensions": 240
+      },
+      "pair_count": 29400,
+      "semistable_subtraction": "28800",
+      "SU2_c2_2": "30",
+      "virtual_pair_count_via_minus_log": "-600",
+      "virtual_SU2_c2_2": "30",
+      "if_vertical_Higgs_stratum_omitted": "18",
+      "SU2_c2_0_same_prescription": "1/4"
+    },
+    {
+      "m": 101,
+      "strata": {
+        "distinct_points_split": 2815476,
+        "same_point_split": 121200,
+        "horizontal_nonsplit_extensions": 4848,
+        "vertical_nilpotent_Higgs_extensions": 2424
+      },
+      "pair_count": 2943948,
+      "semistable_subtraction": "2937888",
+      "SU2_c2_2": "30",
+      "virtual_pair_count_via_minus_log": "-6060",
+      "virtual_SU2_c2_2": "30",
+      "if_vertical_Higgs_stratum_omitted": "18",
+      "SU2_c2_0_same_prescription": "1/4"
+    }
+  ],
+  "scope": "Arithmetic is checked exactly. Published classification, signs and comparison theorems remain mathematical inputs, not machine-proved results."
+}

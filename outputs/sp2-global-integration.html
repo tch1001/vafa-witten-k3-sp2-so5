@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sp(2) global charge-two geometry and a conditional integration prescription</title>
+<style>body{max-width:960px;margin:48px auto;padding:0 24px;font:17px/1.65 Georgia,serif;color:#18212b;background:#fafaf7}h1,h2{font-family:system-ui,sans-serif;line-height:1.25}h2{margin-top:36px;font-size:23px}a{color:#185e83}pre{white-space:pre-wrap;background:#eef1f2;padding:16px;font:15px/1.65 ui-monospace,monospace}.status{border-left:4px solid #b07a25;padding:12px 18px;background:#fff6e6}.result{border-left:4px solid #36785c;padding:12px 18px;background:#edf6ef}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:9px;border-bottom:1px solid #ccc}</style>
+<h1>Global charge-two geometry and an SU(2)-calibrated product prescription</h1>
+<p class="status"><strong>Superseding source audit:</strong> see <a href="su2-reproduction-and-sp2-audit.html">the audit and direct SU(2) reproduction</a>. Earlier stack identifications conflated scalar-allowing tensor morphisms with strict isometries; the physical index inference is withdrawn. The value 15/2 is set aside. Historical calculations below are not an established physical Sp(2) count.</p>
+<p>11 December 2026. Continuation of the <a href="sp2-boundary-reduction.html">local boundary reduction</a>. Sp(2) denotes USp(4); charge means c₂ in its four-dimensional fundamental representation.</p>
+<p class="status"><strong>Main numerical statement, conditional:</strong> a product regularization on the charge-two stack described below gives 15/2. This is a value of the specified product model, not an established physical Sp(2) VW coefficient. The missing identifications are stated explicitly in §7. In particular, the SU(2) value 30 is an input from the established theory, not a new independent derivation.</p>
+<p class="result"><strong>Geometric progress:</strong> the argument below extends the previous local splitting to all Gómez–Sols semistable symplectic sheaves of rank four and c₂=2 on a Picard-rank-one projective K3. Their stack is BSp(1) times the fixed-determinant rank-two c₂=2 stack. Higgs fields on these underlying-semistable sheaves split as well. The proof is our derivation, not a quoted classification theorem.</p>
+<p class="status"><strong>Physical audit:</strong> the <a href="sp2-physical-product-audit.html">subsequent index comparison</a> finds four missing complex virtual directions in the product surface enhancement at charge two. Thus the product model is not directly identified with the physical deformation theory. The numerical value 15/2 remains neither confirmed nor excluded.</p>
+<h2>1. Precise moduli problem</h2>
+<p>Fix a projective K3 S with Picard rank one and a polarization. A symplectic sheaf here is a torsion-free E with alternating pairing φ:E⊗E→O, nondegenerate on the locally free locus. Its semistability condition is</p>
+<pre>P_A + P_(A⊥) ≤ P_E   for every proper isotropic subsheaf A.</pre>
+<p>This is the compactification of <a href="https://arxiv.org/abs/math/0103150">Gómez–Sols, §5</a>. We first classify sheaves, then add φ-skew Higgs endomorphisms. We do not assume, without proof, that this exhausts every possible principal-Higgs compactification or every physical localization sector.</p>
+<h2>2. Two elementary bounds</h2>
+<p><strong>Bound on sections.</strong> A slope-semistable torsion-free sheaf V of degree zero satisfies h⁰(V)≤rank(V). One proof successively saturates nonzero sections: a divisorial zero would give a positive-degree line subsheaf, which is forbidden. The quotient is torsion-free of degree zero and remains slope semistable; induction gives the bound.</p>
+<p>For a semistable symplectic sheaf E, the double dual V=E** is a symplectic vector bundle and is slope semistable. Indeed, if V were unstable, its maximal positive-slope Harder–Narasimhan term would be isotropic: in characteristic zero its tensor square has positive slope and admits no nonzero map to O. Intersecting this term with E preserves its first Chern class and violates the leading-degree part of the displayed symplectic stability inequality. Thus E*=V*≅V is slope semistable, and</p>
+<pre>h²(E)=h⁰(E*)≤rank(E).</pre>
+<p><strong>Rank-two vanishing at charge two.</strong> If G is rank-two, determinant O, Gieseker semistable and c₂(G)=2, then H⁰(G)=0: a nonzero O→G would have strictly larger reduced Hilbert polynomial. Riemann–Roch and Serre duality give</p>
+<pre>χ(G)=2·2−2=2,
+h²(G)≤2,
+2=−h¹(G)+h²(G).</pre>
+<p>Hence h¹(G)=0 and h²(G)=2. In particular Ext¹(G,O)≅H¹(G)*=0. Also G*=O²: its two independent global sections have a determinant which is a nonzero constant, so they trivialize the rank-two vector bundle G*. Therefore G embeds in O² with quotient of length two.</p>
+<h2>3. Every rank-four charge-two object splits</h2>
+<p>Let E be semistable symplectic of rank four and c₂=2. Then χ(E)=8−2=6, while h²(E)≤4. Consequently h⁰(E)≥2, so choose a nonzero section s:O→E.</p>
+<p>Pairing with s gives a map E→O with nonzero image J⊂O. Its kernel is A⊥ for A=O·s. Since P_(A⊥)=P_E−P_J, semistability forces</p>
+<pre>P_A+P_(A⊥)=P_E+P_(O/J) ≤ P_E.</pre>
+<p>A nonzero coherent quotient O/J has positive Hilbert polynomial for large twists. Thus J=O: pairing with s is surjective. Locally a companion to s gives a nondegenerate hyperbolic plane, so</p>
+<pre>G := A⊥/A</pre>
+<p>is torsion-free of rank two, with induced alternating form, determinant O and c₂=2. It is Gieseker semistable: a saturated line L⊂G lifts to an isotropic saturated rank-two K⊂E, with K⊥=K; the inequality 2P_K≤P_E becomes 2P_L≤P_G.</p>
+<p>Apply the vanishings from §2 to G. Both extensions split:</p>
+<pre>0→O→A⊥→G→0,         since Ext¹(G,O)=0;
+0→A⊥→E→O→0,         since H¹(A⊥)=0.</pre>
+<p>Choose the companion section t with φ(s,t)=1. The span of s,t is a trivial nondegenerate symplectic plane, and its orthogonal complement gives</p>
+<pre>(E,φ) ≅ (O²,J₂) ⊕ (G,φ_G).</pre>
+<p>Since H⁰(G)=0, the trivial summand is intrinsically the image of H⁰(E)⊗O. Hence it is independent of the choices in this proof. There is no exchange symmetry between the two rank-two blocks: only one is generated by global sections, and their charges differ.</p>
+<h2>4. Converse, families, and the Higgs stack</h2>
+<p>Conversely let G be any rank-two semistable sheaf of determinant O and c₂=2. Write G⊂O⊗W with quotient Q of length two, and let E=O⊗U⊕G. Then H⁰(E)=U is a nondegenerate plane.</p>
+<p>For a saturated degree-zero isotropic subsheaf of E⊂O⁴, its double dual is O⊗L for a constant isotropic subspace L⊂U⊕W. This follows by taking the determinant/Plücker map into a trivial bundle; on a Picard-rank-one surface a degree-zero determinant with such a nonzero section is trivial. Let d(L) be the length of the image of O⊗L→Q. The stability inequality becomes d(L)+d(L⊥)≥2.</p>
+<p>For a line L⊂U, d(L)=0 and L⊥ contains W, so d(L⊥)=2. For a line not contained in U, d(L)≥1, while d(L⊥)≥1 because a three-dimensional constant space cannot lie in H⁰(E)=U. For a Lagrangian plane, L=L⊥ and d(L)≥1, because U is nondegenerate and hence is not Lagrangian. These prove the inequality. Negative-degree isotropic subsheaves satisfy it strictly in the leading term; positive degree is impossible in O⁴.</p>
+<p>The splitting therefore gives an equivalence of the indicated classical sheaf stacks, including families. Indeed h⁰(E)=2 and h¹(E)=0 throughout, so cohomology and base change produce a rank-two symplectic vector bundle of sections over the base; evaluation and orthogonal complement recover both factors.</p>
+<pre>M_(Sp(2),2)^GS ≅ BSp(1) × M_(SU(2),2).</pre>
+<p>Trivialize K_S. The vanishing H⁰(G)=0 and the skew condition eliminate both off-diagonal Higgs blocks, exactly as in the local note. Thus for Higgs fields on these underlying-semistable sheaves,</p>
+<pre>X_2 ≅ [sl₂/SL₂] × N_(SU(2),2).</pre>
+<p>The first factor is the trivial block's Higgs stack. This is a statement about the classical stack and its product decomposition, not an assertion about equivalence of specified derived enhancements.</p>
+<p>As a related exclusion, the same argument gives no rank-four charge-one semistable symplectic sheaf in this compactification. Riemann–Roch forces a section, and isotropic reduction would yield a rank-two c₂=1 Gieseker semistable sheaf G. But H⁰(G)=0 and h²(G)≤2 contradict χ(G)=3. This exclusion concerns this moduli problem; its interpretation as a physical coefficient requires the same comparison as charge two.</p>
+<h2>5. An explicit global product regularization</h2>
+<p>A naive Euler characteristic of X₂ is divergent because of continuous stabilizers. We specify a bounded, charge-two model instead: transport the external product of (i) the regularized trivial Sp(1) Higgs measure and (ii) the established fixed-determinant SU(2) semistable counting measure through the stack equivalence above.</p>
+<p>For (i), write L for the affine-line motive, H₀=[sl₂/SL₂], and F₀ for the stack of a traceless matrix together with an invariant line. The rank-one flag subtraction is</p>
+<pre>ε₀ = [H₀] − 1/2 [F₀],
+∫[H₀] = L²/(L²−1),
+∫[F₀] = L/(L−1),
+∫ε₀ = L/[2(L+1)] → 1/4 as L→1.</pre>
+<p>This is the cancellation which makes the zero-charge SU(2) normalization finite. It is not division by the Euler characteristic of SL₂.</p>
+<p>For (ii), use the known SU(2) generalized invariant in the positive convention of <a href="https://arxiv.org/html/1702.08488">Tanaka–Thomas, Theorem 1.7</a>, namely C₂=24+24/4=30. Denote its regularized fixed-determinant counting measure by ε₂. Our charge-two <em>product prescription</em> is, by definition, the transport of ε₀⊠ε₂, integrated with the product Behrend weight. The previous local calculation supplies weight +1 near coincident-point objects, consistent with the rank-two theory.</p>
+<pre>C₂^(product) := I(ε₀) · I(ε₂)
+              = (1/4) · 30
+              = 15/2.</pre>
+<p class="status"><strong>Interpretation:</strong> 15/2 is now supported by a global classical product decomposition and an explicit choice of counting measure. It remains conditional as a physical coefficient because selecting this external-product measure is additional input. We have not proved it agrees with a single globally compatible Sp(2) stability measure across all charges, or with the VW virtual localization prescription.</p>
+<h2>6. A check on isotropic filtrations</h2>
+<p>At E=O⊗U⊕I_p⊗W, the degree-zero equality flags can be classified directly. For a constant isotropic subspace L, d(L)=dim L−dim(L∩U). The condition d(L)+d(L⊥)=2 holds:</p>
+<ul><li>for lines, exactly when L lies entirely in U or entirely in W;</li><li>for Lagrangian planes, exactly when L=ℓ_U⊕ℓ_W for lines in the two blocks.</li></ul>
+<p>Thus the equality flags at this test object respect the splitting. Generic mixed lines satisfy a strict stability inequality. This corrects any temptation to count all isotropic flags with the same semistable subtraction weight. The finite-field check enumerates all 40 lines and 40 isotropic planes in F₃⁴: precisely 8 lines and 16 planes give equality, all of the stated form. This supports the product choice at a nontrivial test point, but is not a global theorem about Hall measures.</p>
+<h2>7. What remains unproved</h2>
+<p>The general machinery of <a href="https://arxiv.org/abs/2502.20515">Bu–Ibáñez Núñez–Kinjo, Intrinsic DT theory II</a> is relevant because it constructs regularized epsilon motives using a stack and a stability measure. The stability measure is part of the input; it is not determined just by knowing the underlying stack. Its DT version also requires the appropriate shifted-symplectic derived structure. We have not checked all those hypotheses for this compactification or identified the product measure with the one induced by its intended stability data.</p>
+<p><a href="https://arxiv.org/html/2503.20667">Bu's orthosymplectic theory</a> provides an established framework for self-dual objects, but it cannot simply be applied by declaring our singular sheaves derived-self-dual. As the earlier audit showed, I_p is not isomorphic to its derived dual as a sheaf. The degenerating-pair compactification and the self-dual-perfect-complex moduli problem are different at the boundary.</p>
+<p>To promote 15/2 to a physical VW coefficient one must establish: (a) the relevant Higgs moduli and all physical charge-two contributions are captured by this model; (b) its global stability/regularization induces the external-product measure used here; (c) its numerical integration agrees with physical or virtual-localization VW counting. SU(2) calibration alone does not prove any of these rank-two comparison statements.</p>
+<p>The splitting argument also does not automatically extend to c₂=3: a rank-two complement may have H¹≠0, permitting extensions that were forced to vanish at charge two. Thus this construction is not yet a prescription for the full Sp(2) q-series.</p>
+<table><tr><th>Statement</th><th>Status</th></tr>
+<tr><td>Global charge-two classical splitting in the specified GS sheaf moduli</td><td>Derived above; suitable for independent mathematical review</td></tr>
+<tr><td>Product-model charge-two value 15/2</td><td>Computed under the explicitly chosen product measure</td></tr>
+<tr><td>No charge-one GS semistable sheaves</td><td>Derived above</td></tr>
+<tr><td>Physical Sp(2) q² coefficient equals 15/2</td><td>Unproved</td></tr>
+<tr><td>Full Sp(2)/SO(5) partition functions or S-duality</td><td>Not established</td></tr></table>
+<p><a href="sp2-global-integration-checks.py">Reproducible checks</a> and <a href="sp2-global-integration-checks.json">results</a> verify the rational regularization and equality-flag enumeration. The script does not prove the geometric lemmas or the missing physical comparisons.</p>
+</html>

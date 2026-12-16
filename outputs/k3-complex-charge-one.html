@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A charge-one calculation in the numerical self-dual Higgs-complex model</title><style>
+:root{color-scheme:light;--ink:#203341;--teal:#006453;--hair:#d4dfe3}
+*{box-sizing:border-box}
+body{font:16px/1.66 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);margin:0 auto;padding:2rem 1.35rem 5rem;max-width:55rem}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:.14em}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;padding:.95rem 0;border-bottom:1px solid var(--hair);font-size:.92rem}
+nav strong{color:#194980}
+h1,h2,h3{line-height:1.19;letter-spacing:-.025em;color:#142c3d;text-wrap:balance}
+h1{font-size:clamp(1.9rem,5vw,2.7rem);margin:1.7rem 0 1rem}
+h2{font-size:1.52rem;border-top:1px solid var(--hair);padding-top:1.3rem;margin-top:2.15rem}
+h3{font-size:1.16rem;margin-top:1.7rem}
+p,li{overflow-wrap:anywhere}
+li{margin:.55rem 0}
+pre,.displaymath{font:1.09rem/1.65 Georgia,serif;overflow:auto;padding:1rem 1.15rem;background:#f0f6f6;border-left:3px solid #5e988e;white-space:pre-wrap;overflow-wrap:anywhere}
+pre code{font:inherit}
+table{font-variant-numeric:tabular-nums;width:100%;border-collapse:collapse;margin:1.4rem 0;font-size:.96rem}
+td,th{padding:.55rem .7rem;text-align:left;border-bottom:1px solid var(--hair)}
+th{background:#ebf2f3;line-height:1.35}
+tr:last-child{background:#f5f9f9}
+scroll-box{display:block;max-width:100%;overflow:auto}
+math{font-size:1.08em}
+.note{border-left:4px solid var(--teal);background:#e9f5f1;padding:1em 1.2em}
+@media print{body{font-size:10.5pt;padding:0;max-width:none}nav{display:none}h2,h3{break-after:avoid}table,pre{break-inside:avoid}pre{font-size:11pt}}
+</style></head>
+<body><nav><a href="k3-model-test.html">Main test</a><a href="strict-rank-one.html">Rank-one check</a><a href="k3-nonzero-flux.html">Magnetic fluxes</a><strong>Complexes at charge one</strong></nav><main><h1>A charge-one calculation in the numerical self-dual Higgs-complex model</h1>
+<p>This is a proposed proof for the particular numerical invariant of <a href="https://arxiv.org/html/2503.20667v1">Bu, §§4.1–4.2, 6.5</a>. It uses the phase-zero geometric stability below. Neither the proof nor the number is a published result I located. The comparison with gauge theory is open. The most delicate point for independent review is the local singularity calculation in §3.</p>
+<h2>1. What the formula asks for</h2>
+<p>Use a complex projective K3 surface S, a volume form, and a rational ample class ω. Take I=id, L=O, s=0, ε=−1 in Bu §6.2.2. Take the self-dual surface stability in Bu Example 6.2.5 with central charge</p>
+<pre><code>Z(E) = rk(E) ω²/2 − ch₂(E) + iω·c₁(E).
+</code></pre>
+<p>This uses the Chern character. We take the usual tilt at slope zero with skyscrapers at phase 1. In its phase-zero category E has ordinary cohomology F=H⁰(E), a slope-zero semistable torsion-free sheaf, and T=H¹(E), a finite-length sheaf. Indeed in the tilted heart E[1] has F and T as its two cohomology sheaves. Their contributions to Im Z are nonnegative and must both vanish. See <a href="https://arxiv.org/pdf/math/0307164">Bridgeland, §6</a> for the tilted heart. The charge k=−ch₂(E)=−ch₂(F)+length(T) is nonnegative by Bogomolov and the Hodge index theorem. On K3 it is integral even before imposing c₁=0. A phase-zero object of charge zero has F semistable with c₁=0 by equality in Hodge index, and T=0.</p>
+<p>For θ of rank d=2n, c₁=0 and k=1, Bu §6.5.5 calls for the integral of the <em>numerical</em> Behrend function of the ambient self-dual Higgs stack against the epsilon motive. By (4.1.3.1) and (4.2.5.1), each self-dual flag with m isotropic steps has multiplier binom(−1/2,m). The weight comes from the total Higgs object, even for a term represented by a flag stack. Bu distinguishes the motivic invariant (4.3.6.2). No specialization of the latter is used here.</p>
+<h2>2. Classifying the reduced locus and flags</h2>
+<p>Write V=ℂ^d with alternating form J and Pₚ=kₚ[−1].</p>
+<p>For a semistable vector bundle W of slope zero and rank r, h⁰(W)≤r. Indeed, saturate the image of a maximal set of generically independent sections. Its determinant has nonpositive degree and a nonzero section, hence is trivial. Determinant ratios express every other section in their span over ℂ. Equality implies W is trivial because the determinant of the r sections is nowhere zero. The same bound holds for W∗. Apply this to W=F<sup>∨∨</sup> with c₁(F)=0 and c₂(F)≤1. Then</p>
+<pre><code>h⁰(W)+h⁰(W∗) ≥ χ(W) = 2r−c₂(W) ≥ 2r−1,
+</code></pre>
+<p>so W or W∗ has r sections and W is trivial. This argument also proves that every phase-zero, charge-zero object of rank r is O^r.</p>
+<p>At charge one, if T=0 then F is singular. Its derived dual has nonzero H¹ by local duality applied to F<sup>∨∨</sup>/F. Otherwise F=O^d and T=kₚ. The extension O^d → E → Pₚ has class in Ext¹(Pₚ,O^d). A nonzero class dualizes to a nonzero map O^d → kₚ, which is surjective. Its kernel then represents the derived dual of E, contradicting H¹(E)≠0. Thus</p>
+<pre><code>E ≅ O⊗V ⊕ Pₚ.
+</code></pre>
+<p>There are no degree-zero mixed maps in either direction. A shifted Koszul resolution of Pₚ in degrees −1,0,1 supports a nondegenerate graded skew pairing. In a local resolution Λ²U → U → O with differential contraction with (x,y), take the wedge on U and minus the natural product between degrees −1 and 1 in both orders. The latter two terms are odd. A trivialization of det T&#95;S supplies the required global line identification. The multiplicity of Pₚ is therefore orthogonal, with group μ₂. The skew-adjoint Higgs endomorphism is φ∈sp(V) on O⊗V and zero on Pₚ.</p>
+<p>This classification also describes reduced families. Over a reduced finite-type base all fibre dimensions of the perfect Rπ∗E are constant, hence A=H⁰Rπ∗E is a vector bundle compatible with base change. Its evaluation O⊗A → E is symplectically nondegenerate by the fibre description. The adjoint gives an orthogonal splitting. The complement is a flat family of length-one sheaves shifted by −1, so is the sheaf of a graph tensored by a line and shifted. Graph duality gives the line a symmetric pairing valued in the pullback of det T&#95;S, trivialized as above. Thus the reduced stack is</p>
+<pre><code>S × Bμ₂ × [sp(V)/Sp(V)].
+</code></pre>
+<p>Every noncentral graded piece in the left half of a self-dual flag occurs paired with its dual, with the same nonnegative integral charge. Hence all those pieces have charge zero. These flags therefore consist of ordinary φ-invariant isotropic flags in V. The central subquotient still contains the shifted point. In the reduced flag stacks replace [sp(V)/Sp(V)] by [Lie(P)/P] for the corresponding parabolic P. Multiplicity flags in the shifted point would contribute at least two units of charge. Bu §§2.1.6, 2.2.8 and 3.2 define the underlying filtration operation.</p>
+<h2>3. Local equations without a general formality assumption</h2>
+<p>Let Y be the derived stack of phase-zero self-dual surface objects, before the Higgs field. Its tangent is the fixed part of RHom(E,E)[1] under the derivative of inverse-dualization. Fixed parts are exact over ℂ. At E as above, writing g=dim sp(V)=d(d+1)/2, the cohomology groups of the tangent in degrees −1,0,1 are</p>
+<pre><code>sp(V),     TₚS ⊕ V,     sp(V).
+</code></pre>
+<p>Indeed the O block has H¹(O)=0 and contributes sp(V) in degrees −1 and 1. The point block contributes TₚS from the two point motions, exhausting Ext¹(Pₚ,Pₚ). Its Ext⁰ and Ext² fixed parts vanish. In a Koszul model the degree-two map between the two odd terms is symmetric under transpose and killed by negative transpose. Alternatively the 0-shifted symplectic structure pairs obstruction and automorphism Lie spaces. The two mixed Ext¹ spaces are dual by Serre duality and identified by the involution. Each is a copy of V after J is fixed. There is no other tangent cohomology. The derived stack is quasi-smooth near this point. For the 0-shifted structure see also <a href="https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/blms.70447">Bu, Proper moduli spaces, §1.3</a>.</p>
+<p>Choose a smooth atlas U→Y of relative dimension a. Its tangent at a lift has dimension a−g+2+d, and its obstruction dimension is g by the tangent sequence. By <a href="https://arxiv.org/pdf/1201.6343#page=17">Arinkin–Gaitsgory, Corollary 2.1.6 and §8.1</a> one can locally present U as a derived zero locus on a smooth scheme. Eliminate equations with independent linear terms by the implicit function theorem. This gives a local analytic presentation by exactly g equations with zero linear parts on smooth M of dimension a−g+2+d.</p>
+<p>The reduction of Y is S × BSp(V) × Bμ₂ by §2 without φ. Smooth base change thus gives U&#95;red a smooth germ of dimension a−g+2. At every nearby point of this germ the tangent dimension of U is dim M by the same calculation. Consequently the equations belong to the square of the ideal of U&#95;red. In coordinates (s,u) cutting out U&#95;red by u=0, they are sums of terms uᵢuⱼ with analytic coefficients. The normal tangent is the mixed V.</p>
+<p>Their quadratic terms span all Sym² V∗. To see the required scheme-theoretic inclusion, forget the form and consider the universal perfect complex over the atlas modulo the cube of the maximal ideal m at the point. Write e for its first-order class in Ext¹(E,E)⊗m/m². The class e∪e vanishes in Ext²(E,E)⊗m²/m³ by multiplication of the two coefficient factors. Indeed, filtering the complex by the powers of m yields consecutive extension classes. In the Artin ring A with m³=0 and W₀=m/m², take the exact sequence 0→W₀→A/m²→ℂ→0 and tensor over ℂ with W₀. Map it to 0→m²→m→W₀→0 by multiplication on the left, (b⊗w)↦b·s(w) for any linear lift s of W₀ to m in the middle, and the identity on the right. These maps are A-linear. Derived tensoring with the universal complex over A identifies the consecutive connecting maps as e and e multiplied by W₀. Their composite vanishes since the first connecting map lifts through the object obtained by tensoring with m itself, using 0→m→A→ℂ→0. Equivalently this is the ordinary quadratic obstruction of a perfect complex. In the O-to-O block the mixed maps are a row uᵀJ times a generator O→Pₚ[1], and a column u times a generator Pₚ→O[1], up to nonzero constants. Their Yoneda pairing is nonzero by Serre duality. No other products contribute to this block since Ext¹(O,O)=0. Thus all entries of u(uᵀJ) vanish in m²/m³. This proves the claim about the span, a stronger assertion than just set-theoretic non-liftability of nonzero vectors.</p>
+<p>There are exactly g monomials uᵢuⱼ with i≤j. The coefficient matrix expressing the g equations as their combinations is invertible at the point, hence locally invertible. Changing equation basis therefore identifies the derived chart with the derived zeros of these monomials.</p>
+<p>By <a href="https://arxiv.org/html/2503.20667v1#S6.SS5">Bu, §6.5.3</a>, the self-dual Higgs stack is the shifted cotangent of Y. The classical truncation of this shifted cotangent pulls back along any smooth atlas to the classical singularity cone of that atlas by <a href="https://arxiv.org/pdf/1201.6343#page=76">Arinkin–Gaitsgory, §§8.1.5–8.1.6</a>. Its local equation as a critical locus follows directly from the dual Jacobian presentation or <a href="https://arxiv.org/pdf/1408.2541#page=6">Jiang–Thomas, Proposition 2.8</a>. In coordinates it is the critical locus of</p>
+<pre><code>W(u,Q) = uᵀQ u,     Q symmetric,
+</code></pre>
+<p>with a−g+2 additional smooth coordinates. At u=0 the identification of the obstruction variable with the Higgs field is dual to the Yoneda map above. Under the Serre trace pairing this sends φ to a nonzero scalar multiple of Jφ, in particular preserving rank. More intrinsically, the quadratic obstruction Sym² V→sp(V) is an isomorphism, equivariant under Sp(V), and its dual identifies the symmetric form by the same trace pairing.</p>
+<h2>4. Numerical Behrend value</h2>
+<p>At Q of rank r the analytic Schur complement and congruence split W into</p>
+<pre><code>x₁²+…+xᵣ² + zᵀR z
+</code></pre>
+<p>near the origin with R a free symmetric matrix of size d−r. Other variables are smooth spectators. The circle acting by (z,R)↦(λz,λ⁻²R) preserves this function and a sufficiently small ball. The Euler characteristic of its Milnor fibre equals that of the fixed locus. For r&gt;0 this is a nondegenerate quadratic Milnor fibre with Euler characteristic 1−(−1)^r. For r=0 the fixed locus is empty. By <a href="https://arxiv.org/pdf/math/0507523#page=8">Behrend, equation (4)</a> the ambient scheme sign is (−1)^(a+2+d), and the smooth atlas sign is (−1)^a. Since d is even,</p>
+<pre><code>ν(E,φ) = (−1)^rank(φ).
+</code></pre>
+<p>This sign is independent of any motivic orientation. The use of the cone before replacing the stack by its reduction matters here.</p>
+<h2>5. Explicit numerical integral at d=2</h2>
+<p>Take L to be the affine-line class. In Bu's localized stack motive ring [Bμ₂]=1 by writing it as the quotient of G&#95;m by the square action of G&#95;m. The remaining quotient groups are special. The only nontrivial flag of positive half-rank is a line. Write G=SL₂, H its Borel. Then [G]=L(L²−1), [H]=L(L−1). The weighted contributions per point, with the coefficient −1/2 for flags, are</p>
+<pre><code>φ=0        1/[G] − 1/(2[H])                     → −1/4
+rank 1    −(L²−1)/[G] + (L−1)/(2[H])            → −1/2
+rank 2     (L³−L²)/[G] − (L²−L)/(2[H])          →  0.
+</code></pre>
+<p>The rank-one locus is the nonzero nilpotent cone in sl₂, a punctured line bundle over ℙ¹. In the Borel it is a punctured affine line. The eigenline double cover in rank two is already accounted for by using the two quotient presentations, without assuming a product with a two-element set. The sum is regular at L=1. The proposed computation of Bu's numerical class gives</p>
+<pre><code>24 (−1/4 − 1/2) = −18.
+</code></pre>
+<p>The earlier −6 coincides with the zero-Higgs contribution alone. That coincidence does not prove that the old motivic argument literally dropped the nilpotent term. The two calculations use different procedures. The reference Tanaka–Thomas SU(2) count is zero. A single nonzero overall rescaling cannot identify this candidate with those invariants in the same charge convention. Nothing here establishes a physical partition function or precludes a different geometric compactification or a more complicated comparison.</p>
+<h2>6. Extension to every symplectic rank</h2>
+<p>Here is a new algebraic evaluation of the full numerical flag sum under §§1–4. The parameter z tracks symplectic rank n and Q=L⁻¹. The result for n≥1 is</p>
+<pre><code>vw^(sd)_(2n,0,1) = 24 [zⁿ] (1−z)^(3/4).
+</code></pre>
+<p>The constant 24, if included, counts the isolated type Pₚ at virtual rank zero. All series limits below are coefficientwise. Only rational functions in L enter any fixed coefficient. The statement is for the numerical self-dual Higgs-complex definition.</p>
+<h3>A. Symmetric matrix parity</h3>
+<p>Let F&#95;d be the rank-parity weighted motive of the space of symmetric d×d matrices and H&#95;d=Q^{d(d+1)/2}F&#95;d. Partition by entry (1,1) and the remaining first row. A nonzero diagonal pivot extracts rank one, a zero row extracts no rank, and a nonzero off-diagonal pivot with zero diagonal extracts rank two. For d≥2 this gives</p>
+<pre><code>F_d = (1−(L−1)L^{d−1}) F_{d−1}
+      + L^{d−1}(L^{d−1}−1) F_{d−2}.
+</code></pre>
+<p>In the last term pick a nonzero vector in the remaining first row, pivot on it, and keep the free corresponding row and column in the lower symmetric block. These reductions are piecewise trivial by choosing the first nonzero coordinate. Since H₀=1 and H₁=2Q−1, the normalized recurrence reduces by induction to</p>
+<pre><code>H_d = Q^d + (Q^d−1)H_{d−1}
+    = 1 + 2 ∑_{ℓ=1}^d ∏_{i=0}^{ℓ−1} (L^i Q^d−1).
+</code></pre>
+<p>For the second expression, iterate the recurrence for (H&#95;d + 1). The terms vanish for ℓ&gt;d as well.</p>
+<h3>B. Reduction to the nullity of one upper block triangular matrix</h3>
+<p>For residual symplectic rank r and final isotropic subspace of dimension b, write n=r+b. A flag in this subspace is specified by positive block sizes b₁,…,b&#95;m with sum b, and parabolic P in GL&#95;b. Let p be its Lie algebra. The associated symplectic parabolic has class</p>
+<pre><code>[Sp_{2r}] [P] L^{2rb+b(b+1)/2}.
+</code></pre>
+<p>The parity sign is the rank parity of a symmetric matrix with blocks of sizes b,2r,b, of the form</p>
+<pre><code>| 0    0    Uᵀ |
+| 0    R    X  |
+| U    Xᵀ   Y  |
+</code></pre>
+<p>where U runs through p up to transpose and sign, R and Y are symmetric, and X is unrestricted. If t=dim ker U then a pivot on U removes rank 2(b−t), leaving a free symmetric matrix of size 2r+t and t zero rows and columns. The remaining free entries give exactly the affine factors expected because</p>
+<pre><code>2r(b−t) + b(b+1)/2 − t(t+1)/2 + (2r+t)(2r+t+1)/2
+= 2rb + b(b+1)/2 + r(2r+1).
+</code></pre>
+<p>For a formal exponent s=−1/2 define</p>
+<pre><code>K_{b,t} = ∑_{compositions of b} binom(s,m) [U∈p with nullity t]/[P].
+</code></pre>
+<p>Include the empty flag at b=0. With a&#95;j=1/∏&#95;{i=1}^j(1−Q^i), b&#95;r^⋆=1/∏&#95;{i=1}^r(1−Q^{2i}), put</p>
+<pre><code>A(z)=∑ a_j z^j,     B(z)=∑ b_r^⋆ z^r.
+</code></pre>
+<p>The weighted flag sum per point of the K3 is</p>
+<pre><code>C(z,L) = ∑_{r,b,t} z^{r+b} b_r^⋆ K_{b,t} H_{2r+t}.
+</code></pre>
+<p>With H replaced by 1 it is exactly B(z)A(z)^s. Indeed [p]/[P] is the product of a&#95;{b&#95;i}. The factor (1+… )^s is the ordinary binomial series over compositions.</p>
+<h3>C. The needed nullity averages</h3>
+<p>For a function of t, write the normalized sum</p>
+<pre><code>M[f] = A(z)^(−s) ∑_{b,t} z^b K_{b,t} f(t).
+</code></pre>
+<p>We claim that for every Laurent polynomial f(X) with coefficients regular at L=1,</p>
+<pre><code>lim_{L→1} M[f(L^t)] = f(1+sz) evaluated at L=1.
+</code></pre>
+<p>To prove this, let [t choose ℓ]&#95;L be the Grassmannian motive. Integrate it over U by marking an ℓ-plane W⊂ker U. For a fixed composition, write w&#95;i for the dimensions added by W along the flag, and let B&#95;j=∑&#95;{i≤j}b&#95;i, W&#95;j=∑&#95;{i≤j} w&#95;i. The locus of W has class</p>
+<pre><code>∏_i [b_i choose w_i]_L · L^{∑_i w_i(B_{i−1}−W_{i−1})}.
+</code></pre>
+<p>This follows by taking the graded subspaces and then their lifts modulo the lower parts of W. For such W the condition U(W)=0 imposes ∑&#95;i w&#95;iB&#95;i independent linear equations on p, as seen in an adapted basis. After normalizing by [P] the combined motive is therefore</p>
+<pre><code>∏_i (a_{b_i} [b_i choose w_i]_L L^{−w_i b_i}) · L^{−∑_{i&lt;j} w_i w_j}
+= Q^{ℓ(ℓ−1)/2} ∏_i (a_{b_i−w_i} a_{w_i} Q^{w_i(w_i+1)/2}).
+</code></pre>
+<p>Summing all nonempty blocks by the binomial formula gives</p>
+<pre><code>M[[t choose ℓ]_L] = Q^{ℓ(ℓ−1)/2} z^ℓ [u^ℓ] D(u)^s,
+D(u)=∑_{w≥0} a_w Q^{w(w+1)/2} u^w = 1/A(−Qu).
+</code></pre>
+<p>The last equality follows from the q-binomial identity, or from the two generating-function recurrences. Hence for the Newton polynomial N&#95;ℓ(X)=∏&#95;{i&lt;ℓ}(X−L^i),</p>
+<pre><code>M[N_ℓ(L^t)] = [GL_ℓ] Q^{ℓ(ℓ+1)/2} (−z)^ℓ [u^ℓ]A(u)^(−s).
+</code></pre>
+<p>Use log A(u) = ∑&#95;{m≥1} u^m/(m(1−Q^m)). Only the ℓth power of its linear term can give a pole of order ℓ in [u^ℓ]A(u)^(−s). It cancels against the zero of [GL&#95;ℓ] with limiting prefactor ℓ!. The displayed normalized moment therefore tends to (sz)^ℓ, proving the claim for polynomials, since N&#95;ℓ(X) tends to (X−1)^ℓ. For negative powers work modulo z^{N+1}. Only t≤N occurs and N&#95;{N+1}(L^t)=0. Invert X modulo this monic polynomial whose constant term is a unit at L=1. The resulting polynomial agrees with X⁻¹ on all terms needed, and evaluates at L=1 to the truncated inverse of 1+sz. This proves the Laurent case.</p>
+<h3>D. Combining the limits</h3>
+<p>The normalized B-average of Q^{2rj} for j≥0 is B(zQ^{2j})/B(z)=∏&#95;{i=0}^{j−1}(1−zQ^{2i}), tending to (1−z)^j. The r and t averages are independent after dividing by B(z)A(z)^s. By §C and s=−1/2 they evaluate any polynomial in Q^{2r+t} at</p>
+<pre><code>X=(1−z)/(1−z/2)
+</code></pre>
+<p>in the limit. Modulo z^{N+1}, the expression for H&#95;{2r+t} in §A can first be truncated at ℓ=2N since 2r+t≤2N. It follows that</p>
+<pre><code>lim C(z,L)/(B(z)A(z)^s)
+  = 1+2∑_{ℓ≥1} (X−1)^ℓ = X/(2−X) = 1−z.
+</code></pre>
+<p>Finally log(B A^(−1/2))=∑&#95;{j≥1} z^j/(2j(1+Q^j)), so its limit is the logarithm of (1−z)^(−1/4). The asserted rank series follows. In particular the first two positive ranks give −18 and −9/4. The latter agreement with the earlier dimensional-reduction guess follows here from a different calculation and does not establish physical agreement.</p>
+<h2>7. A caution about Euler specialization</h2>
+<p>The discrepancy between numerical integration and a proposed motivic route presents no formal paradox. For the motive [pt→Bμ₂], first taking fibrewise Euler gives the constant function 2 since its fibre is μ₂. Integrating by the conventions in Bu §§3.1.4–3.1.6 then gives 2χ([Bμ₂])=2. Direct motivic integration of this motive gives [pt], whose Euler characteristic is 1. No poles occur in this example. A theorem identifying the two procedures for a particular family of vanishing cycles would therefore need additional hypotheses. This toy example is not a calculation of the motivic invariant.</p>
+<p><a href="k3-charge-one-check.py">Exact check of the rank series through Sp(6)</a> · <a href="k3-field-check.py">Finite-field checks</a></p></main><nav><a href="k3-model-test.html">Main test</a><a href="strict-rank-one.html">Rank-one check</a><a href="k3-nonzero-flux.html">Magnetic fluxes</a><strong>Complexes at charge one</strong></nav></body></html>

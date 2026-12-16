@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Testing the physical status of the Sp(2) product coefficient</title>
+<style>body{max-width:930px;margin:48px auto;padding:0 24px;font:17px/1.65 Georgia,serif;color:#18212b;background:#fafaf7}h1,h2{font-family:system-ui,sans-serif;line-height:1.25}h2{margin-top:36px;font-size:23px}a{color:#185e83}pre{white-space:pre-wrap;background:#eef1f2;padding:16px;font:15px/1.65 ui-monospace,monospace}.status{border-left:4px solid #b07a25;padding:12px 18px;background:#fff6e6}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:9px;border-bottom:1px solid #ccc}</style>
+<h1>The product prescription fails a deformation-index comparison</h1>
+<p class="status"><strong>Superseding source audit:</strong> see <a href="su2-reproduction-and-sp2-audit.html">the audit and direct SU(2) reproduction</a>. Earlier stack identifications conflated scalar-allowing tensor morphisms with strict isometries; the physical index inference is withdrawn. The value 15/2 is set aside. Historical calculations below are not an established physical Sp(2) count.</p>
+<p>11 December 2026. Audit of the <a href="sp2-global-integration.html">conditional charge-two value 15/2</a>.</p>
+<p class="status"><strong>Verdict:</strong> the classical product decomposition does not identify the product model's deformation complex with the standard Sp(2) instanton complex. Their complex virtual indices differ by four at charge two. This rules out that direct identification; it neither proves nor disproves that the final physical coefficient could happen to equal 15/2. No physical boundary integral has been evaluated in this audit.</p>
+<h2>1. The index which the product argument did not preserve</h2>
+<p>For a smooth symplectic bundle E of rank four and charge k=c₂(E), the adjoint bundle is Sym²E. Write the Chern roots of E as ±x,±y. The adjoint weights are</p>
+<pre>±2x, ±2y, ±x±y, 0, 0.</pre>
+<p>Thus rank(ad E)=10 and ch₂(ad E)=6(x²+y²)=−6c₂(E). On K3, Riemann–Roch gives</p>
+<pre>χ(ad E)=20−6k.</pre>
+<p>The complex virtual dimension of the surface instanton problem is −χ(ad E)=6k−20; its real ASD index is 12k−40. This agrees with the usual gauge-theoretic expression 4h∨k−dim(G)(1−b₁+b₂⁺), using h∨=3, dim Sp(2)=10 and b₂⁺(K3)=3.</p>
+<p>The proposed product enhancement instead combines the standard fixed-determinant SU(2) complex at charge k, whose Euler characteristic is 6−4k, with a trivial Sp(1) complex of Euler characteristic 6. Therefore</p>
+<pre>χ_product =12−4k,
+χ_full−χ_product =8−2k.
+
+At k=2:
+χ_full=8,      χ_product=4;
+vdim_C(full)=−8,  vdim_C(product)=−4.</pre>
+<p>This is a calculation of virtual indices, not a claim that a negative-dimensional smooth moduli space exists. The charge-two objects under discussion are singular/reducible boundary objects. Matching a compactified counting theory to the smooth gauge theory requires explaining precisely how its virtual data extend across this boundary.</p>
+<h2>2. Why the earlier SU(2) reduction did not settle this</h2>
+<p>At F=I_p⊗C², the previous computation found Franco's complex with dimensions (3,8,6,3), compared with (3,8,3,0) for the standard fixed-determinant complex. Both have Euler characteristic −2. Replacing the former by the familiar SU(2) presentation therefore passed this index test.</p>
+<p>At E=O²⊕F, however, the four mixed H² directions have nonzero net Euler characteristic +4. Removing them changes the surface virtual index. The all-orders splitting of the <em>classical</em> moduli stack proves that they do not supply additional classical deformation equations. It does not prove that they can be removed from the physical obstruction theory or its supersymmetric measure.</p>
+<p>Equivalently, the representation decomposition on a split smooth bundle is</p>
+<pre>sp(4) = sp(U) ⊕ sp(W) ⊕ (U⊗W),
+dimensions: 10 = 3+3+4.</pre>
+<p>The product model retains the first two terms. The third is exactly the mixed representation detected earlier. For a smooth rank-two complement of charge k its contribution is χ(U⊗F)=2χ(F)=8−2k, matching the discrepancy above. At our singular boundary the previously computed mixed sheaf complex has the same Euler characteristic at k=2.</p>
+<p class="status">This also explains the limitation of the argument based solely on the intrinsic Behrend weight +1. A classical stack and its Behrend function do not, by themselves, identify a noncompact physical virtual-localization prescription. The distinction between Behrend and virtual localization, and the extra theorem needed to equate them on K3 in SU(r) theory, is explicit in <a href="https://arxiv.org/html/1702.08488">Tanaka–Thomas, §§1.2–1.3, Theorem 1.9</a>.</p>
+<h2>3. A cancellation test, with a strict limitation</h2>
+<p>Could supersymmetry make the missing four-dimensional contribution numerically equal to one? It could at generic weights. To show why that does not settle the integral, consider the following <em>diagnostic completion</em>; it is not a derived physical Sp(2) integrand.</p>
+<p>Let a,b be Cartan parameters of the two Sp(1) blocks, and let m be an additive weight for scaling the Higgs partner. The omitted representation V has weights ±a±b. If an obstruction contribution −V is completed by the cotangent partner +tV*, the inverse Euler class of that virtual tangent contribution is</p>
+<pre>R(a,b;m) = e(V)/e(tV*)
+         = (a²−b²)² /
+           [((m+a)²−b²)((m−a)²−b²)].</pre>
+<p>For fixed a,b with a≠±b, the limit m→0 is 1. But the limit is not uniform at the enhancement walls:</p>
+<pre>a=b≠0, m→0:              R→0;
+a=c m, b=0, m→0:          R→c⁴/(1−c²)².
+Examples: c=0 gives 0; c=1/2 gives 1/9; c=2 gives 16/9.</pre>
+<p>These are exact algebraic limits. They demonstrate that cancelling equivariant factors at generic Cartan values does not justify exchanging the unrefined limit with integration through singular loci. They do not compute an actual residue, prove that a correction is nonzero, or determine a replacement for 15/2.</p>
+<p>The roots ±a±b are precisely the roots present in Sp(2) but absent from Sp(1)×Sp(1). At zero Higgs field, a=b=0, so the original instanton branch sits on their enhancement locus. More generally, a Higgs-scaling fixed point has vanishing invariant eigenvalues. A physical comparison must therefore handle this locus explicitly; a generic-Cartan cancellation is insufficient.</p>
+<h2>4. What the literature does and does not supply</h2>
+<p><a href="https://arxiv.org/abs/hep-th/9910118">Hollowood–Khoze–Mattis</a> constructs the microscopic ADHM multi-instanton measure for N=4 symplectic and orthogonal gauge theories. It is a relevant source for the local small-instanton calculation. Its flat-space/large-N results are not a compact-K3 Sp(2), charge-two VW evaluation and cannot be substituted for one.</p>
+<p><a href="https://arxiv.org/html/1604.01352">Scalise</a> constructs framed symplectic-sheaf moduli and, on P², a proper birational map to framed symplectic ideal-instanton spaces. This supports the geometric relevance of degenerating pairings, but a proper birational map is not a statement that virtual classes, Behrend measures or physical partition functions agree. The cited result is also on the framed P² problem, not our unframed compact K3 problem.</p>
+<p><a href="https://arxiv.org/abs/0802.2047">Wu's non-simply-laced S-duality proposal</a> supplies transformation constraints. It does not independently fix the disputed boundary integration. Using 15/2 as an input to a modular ansatz and then recovering it would not test the coefficient.</p>
+<h2>5. Revised conclusion and the specific missing calculation</h2>
+<p>The external-product prescription remains a well-specified model with value 15/2. It should not be treated as the default physical answer. The audit has identified the extra comparison it must pass: the relative virtual contribution of the mixed Sp(2)/(Sp(1)×Sp(1)) modes at the charge-two small-instanton locus.</p>
+<p>One route is to derive a compact-K3 localization measure including those modes, retaining an equivariant regulator until after the stabilizer/boundary integration. Another is to construct a comparison of virtual theories on a compactification and show that pushing forward the relative virtual contribution gives one under the product measure. Neither comparison has been constructed here. In particular, the diagnostic R above is not enough to perform either route.</p>
+<table><tr><th>Question</th><th>Result</th></tr>
+<tr><td>Does the classical sheaf stack split in the chosen charge-two model?</td><td>The previous geometric argument gives that splitting.</td></tr>
+<tr><td>Does its naive product surface enhancement match the standard Sp(2) index?</td><td>No: complex virtual dimensions −4 versus −8.</td></tr>
+<tr><td>Does this numerically rule out 15/2?</td><td>No. A nontrivial comparison could still yield the same number.</td></tr>
+<tr><td>Has physical localization confirmed 15/2?</td><td>No.</td></tr>
+<tr><td>Is there an independently computed replacement?</td><td>No.</td></tr></table>
+<p>The <a href="sp2-physical-product-test.py">exact checks</a> and <a href="sp2-physical-product-test.json">results</a> verify the root calculation, index mismatch and nonuniform diagnostic limits. They do not implement a physical localization contour or compute a boundary residue.</p>
+</html>

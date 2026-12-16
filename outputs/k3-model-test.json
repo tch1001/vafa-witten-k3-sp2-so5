@@ -1,0 +1,36 @@
+{
+  "strict_Sp2_zero_sector": [
+    "5/32",
+    0,
+    "15/2",
+    "2400"
+  ],
+  "liftable_vector": {
+    "extra_half_charge": "15/4",
+    "charge_one_terms": [
+      "243/8",
+      "-75",
+      "-81/2",
+      "-9/2"
+    ],
+    "charge_one": "-717/8"
+  },
+  "complex_model_charge_one_Sp1_Sp2": [
+    "-18",
+    "-9/4"
+  ],
+  "odd_fluxes": 2096128,
+  "sum_nonzero_fluxes_at_3": "524032",
+  "weights": [
+    872,
+    -222,
+    12,
+    1
+  ],
+  "target_if_common_zero_sector": "256",
+  "direct_linear_combination": "10505/4",
+  "required_charge_three": "119/4",
+  "direct_charge_three": "2400",
+  "charge_three_difference": "9481/4",
+  "global_residual": "-19407607/4"
+}

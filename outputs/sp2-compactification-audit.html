@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sp(2): boundary audit and symplectic-sheaf route</title>
+<style>body{max-width:920px;margin:48px auto;padding:0 24px;font:17px/1.65 Georgia,serif;color:#18212b;background:#fafaf7}h1,h2,h3{font-family:system-ui,sans-serif;line-height:1.25}h2{margin-top:36px;font-size:23px}a{color:#185e83}pre{white-space:pre-wrap;background:#eef1f2;padding:16px;font:15px/1.65 ui-monospace,monospace}.status{border-left:4px solid #b07a25;padding:12px 18px;background:#fff6e6}.result{border-left:4px solid #36785c;padding:12px 18px;background:#edf6ef}</style>
+<h1>Sp(2): correcting the boundary model and identifying a compatible sheaf compactification</h1>
+<p class="status"><strong>Superseding source audit:</strong> see <a href="su2-reproduction-and-sp2-audit.html">the audit and direct SU(2) reproduction</a>. Earlier stack identifications conflated scalar-allowing tensor morphisms with strict isometries; the physical index inference is withdrawn. The value 15/2 is set aside. Historical calculations below are not an established physical Sp(2) count.</p>
+<p>11 December 2026. Continuation of the <a href="sp2-hall-sector-research.html">Hall-sector investigation</a>.</p>
+<p class="status"><strong>Correction:</strong> the provisional charge-one values −6 and −9/4 from the preceding report are withdrawn as evidence for physical VW coefficients. A direct weighted-flag calculation in the proposed rank-one local model disagrees with the earlier dimensional-reduction ansatz. Neither calculation is established as the compact-K3 invariant. The separate zero-charge Hall calculation 5/32 remains a model result, with physical identification unresolved.</p>
+
+<h2>1. An internal audit of the provisional critical model</h2>
+<p>In rank one, the proposed critical potential is W(u,φ)=uᵀJφu, with u∈C² and φ∈sl₂, and quotient by SL₂×O(1). The two smooth coordinates locating the point on K3 do not change the numerical sign. Its reduced critical locus is u=0. Using the Milnor-fibre formula for the Behrend function gives stack weights +1 at φ=0, −1 at nonzero nilpotent φ, and +1 at invertible φ.</p>
+<p>For the zero matrix, the homogeneous fibre W=1 projects onto C²\{0} with affine fibres, hence has Euler characteristic zero. At rank-one φ the splitting lemma gives the nontrivial factors x²+ty²; their Milnor-fibre signs give −1 after including the stack sign. At invertible φ the transverse quadratic has rank two. The general formula is reviewed in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8596886/">Ricolfi, The local motivic DT/PT correspondence</a>.</p>
+<p>Write L for the affine-line motive. The nonzero nilpotent cone in sl₂ has motive L²−1. An invariant-line flag is unique for each nonzero nilpotent matrix. The resulting weighted flag expression is</p>
+<pre>D(L) = [L³−2(L²−1)]/[L(L²−1)]
+       − 1/2 [L²−2(L−1)]/[L(L−1)]
+     = (L²−2L−2)/[2L(L+1)].
+
+D(1)=−3/4 per point; multiplying by χ(K3)=24 gives −18.</pre>
+<p>This disagrees with the preceding ansatz's −6. This is an internal compatibility failure before comparison with physical SU(2), whose charge-one coefficient is zero. The precise failure in the global critical/Hall/dimensional-reduction identification remains unresolved. <strong>−18 is also not a replacement physical coefficient.</strong> The useful conclusion is that the earlier discrepancy cannot be used to infer a mismatch between Bu's published theory and physical VW theory.</p>
+<p>The <a href="sp2-boundary-audit.py">audit script</a> checks the rational simplification exactly. Its <a href="sp2-boundary-audit.json">output</a> retains both incompatible values with their status.</p>
+
+<h2>2. A structural distinction independent of that failed calculation</h2>
+<p class="result"><strong>Lemma.</strong> On a smooth surface, a torsion-free sheaf E that is isomorphic to R𝓗om(E,O) in the derived category must be locally free.</p>
+<p>Proof: put V=E** and Q=V/E. On a smooth surface V is locally free and Q is zero-dimensional. Applying sheaf Ext to 0→E→V→Q→0 gives</p>
+<pre>𝓔xt¹(E,O) ≅ 𝓔xt²(Q,O).</pre>
+<p>If Q≠0, local duality makes the right-hand side nonzero. Thus R𝓗om(E,O) has nonzero degree-one cohomology, while E, viewed as a sheaf, does not. They cannot be isomorphic. Hence Q=0 and E is locally free.</p>
+<p>This distinguishes two moduli problems: a perfect self-dual complex has an everywhere-defined derived isomorphism to its dual; a symplectic torsion-free sheaf has an alternating pairing that is nondegenerate on its locally free locus. The latter permits point singularities. The two notions agree on bundles but do not give the same boundary objects automatically.</p>
+<p>For example, E=I<sub>p</sub>⊕I<sub>q</sub> has rank two, trivial determinant, and c₂=2. Restricting the usual alternating form on O² gives a symplectic-sheaf pairing. Its two ideal-sheaf factors are Gieseker stable with the same reduced Hilbert polynomial, so E is Gieseker semistable. Yet E is not derived-self-dual as a sheaf, by the lemma. Such objects belong to the familiar rank-two sheaf compactification.</p>
+
+<h2>3. A compactification that has the correct rank-one stability test</h2>
+<p><a href="https://arxiv.org/html/math/0103150">Gómez–Sols, Stable tensors and moduli space of orthogonal sheaves, §5</a> constructs projective moduli of symplectic sheaves with pairings allowed to degenerate at the singular locus. Its semistability condition is</p>
+<pre>P_F + P_(F⊥) ≤ P_E for every proper isotropic subsheaf F.</pre>
+<p>For rank two, every rank-one subsheaf is isotropic. After saturation F⊥=F, so this is exactly 2P<sub>F</sub>≤P<sub>E</sub>, the usual Gieseker condition. A determinant trivialization gives the alternating pairing. Thus this construction passes the rank-one <em>objects and stability</em> comparison, which the perfect-complex route did not automatically pass. This does not yet identify its virtual counting prescription.</p>
+<p>The deformation input is also available: <a href="https://arxiv.org/html/2103.04117">Franco, Deformation theory of orthogonal and symplectic sheaves, §§3–5</a> constructs a deformation complex, identifies its first hypercohomology with first-order deformations, and supplies an obstruction theory with second hypercohomology as target. These results concern the sheaf boundary needed here. They do not by themselves construct the VW virtual count or prove a K3 generating-function formula.</p>
+
+<h2>4. A concrete Sp(2) boundary family at charge two</h2>
+<p>Let S be a Picard-rank-one projective K3, p∈S, and take</p>
+<pre>E_p = O² ⊕ (I_p ⊗ C²)  ⊂ O⁴,
+φ = restriction of J₂ ⊕ J₂.</pre>
+<p>Then E<sub>p</sub> has rank four, c₁=0, c₂=2. I prove below that it is Gómez–Sols semistable as a symplectic sheaf, even though its underlying sheaf is Gieseker unstable. This shows why the ordinary SU(4) sheaf formula cannot simply be reused for Sp(2).</p>
+<p>Let H=C²⊕0 be the symplectic plane corresponding to the O² summand. The sheaf E<sub>p</sub> is the inverse image of H under evaluation O⁴→C⁴ at p. It suffices to check saturated isotropic F. If c₁(F)·H<sub>pol</sub>&lt;0, the leading nonzero term of P<sub>F</sub>+P<sub>F⊥</sub>−P<sub>E</sub> is negative: c₁(F⊥)=c₁(F), using saturation in codimension one. Positive degree is impossible since F⊂O⁴.</p>
+<p>For degree zero, Picard rank one gives det(F)=O. The Plücker map into the trivial exterior-power bundle is constant, so F**=O⊗W for a constant isotropic subspace W⊂C⁴. Saturation gives F=E<sub>p</sub>∩(O⊗W). Set d(W)=dim W−dim(W∩H). Then</p>
+<pre>P_F = dim(W) P_O − d(W),
+P_(F⊥) = dim(W⊥) P_O − d(W⊥),
+P_E = 4P_O−2.</pre>
+<p>Inside the nondegenerate symplectic plane H, W∩H and W⊥∩H are perpendicular. Their dimensions therefore sum to at most 2. Since dim W+dim W⊥=4, this gives d(W)+d(W⊥)≥2, exactly the required inequality.</p>
+<p>Underlying Gieseker semistability fails: the O² summand has reduced polynomial P<sub>O</sub>, while E has P<sub>O</sub>−1/2. The two stability notions must therefore be kept distinct in rank four.</p>
+<p>The points p give an explicit K3 family, with ordinary parameter-space Euler characteristic 24. <strong>This 24 is not its VW contribution.</strong> Automorphisms, Higgs directions, obstruction data, and its placement in the moduli space still have to be included. No claim is made that this family is an entire charge-two moduli space or lies in the closure of every chosen stable-bundle component.</p>
+<p>As an independent finite check of the linear algebra, the script enumerates all 40 isotropic lines and 40 isotropic planes in F₃⁴ and verifies the defect inequality for each. The argument above, not the finite-field check, is the characteristic-zero proof.</p>
+
+<h2>5. A useful exclusion at a one-point modification</h2>
+<p>Take a length-one modification E=ker(O⁴→k(p)), and let H⊂C⁴ be the kernel hyperplane. For a nondegenerate alternating form, ℓ=H⊥ is a line contained in H. The isotropic subsheaf F=O⊗ℓ lies in E, and F⊥=O⊗H. Therefore</p>
+<pre>P_F+P_(F⊥)=4P_O > 4P_O−1=P_E.</pre>
+<p>This modification is unstable under Gómez–Sols stability. It is a direct check on an important candidate charge-one boundary, not a classification of all charge-one sheaves.</p>
+
+<h2>6. Revised research direction and remaining work</h2>
+<p><strong>Continuation:</strong> the <a href="sp2-charge-two-deformations.html">charge-two deformation calculation</a> now computes the complex at this boundary and its four mixed obstruction-target directions. It also identifies a rank-one obstruction-theory calibration issue.</p>
+<p>The appropriate next construction is the Higgs/deformation theory of these degenerating symplectic sheaves, with the rank-two Gieseker theory as a calibration. One must establish a counting prescription compatible with that compactification, then calculate its charge-two boundary and higher-charge contributions. Franco's deformation complex is a concrete input; a perfect obstruction theory and the VW comparison remain to be established.</p>
+<p><strong>Outcome:</strong> the provisional numerical boundary inference has been withdrawn, an exact obstruction to identifying the two compactifications has been proved, and explicit admissible and inadmissible Sp(2) boundary examples have been worked out. No positive-charge physical Sp(2) VW coefficient or complete partition function is claimed.</p>
+</html>

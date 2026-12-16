@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sp(2) coefficients: reduction using SU(2)</title>
+<style>body{max-width:900px;margin:48px auto;padding:0 24px;font:17px/1.65 Georgia,serif;color:#18212b;background:#fafaf7}h1,h2{font-family:system-ui,sans-serif;line-height:1.25}h2{margin-top:36px;font-size:23px}a{color:#185e83}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid #cbd1d6;padding:10px;text-align:left}pre{white-space:pre-wrap;background:#eef1f2;padding:16px;font:15px/1.65 ui-monospace,monospace}.status{border-left:4px solid #b07a25;padding:12px 18px;background:#fff6e6}</style>
+<h1>Using SU(2) to investigate Sp(2) coefficients on K3</h1>
+<p>11 December 2026. Follow-up to the <a href="sp2-so5-research.html">initial research report</a>.</p>
+<p class="status"><strong>Partial result:</strong> The SU(2) coefficient formula has been reproduced exactly, and the low-charge smooth Sp(2) instanton geometry has been reduced to SU(2) geometry. Full Sp(2) Vafa–Witten coefficients have <strong>not</strong> been obtained. In particular, none of the SU(2) numbers below is being asserted to be an Sp(2) coefficient.</p>
+
+<p><strong>Latest continuation:</strong> <a href="sp2-hall-sector-research.html">zero-charge Hall calculation and boundary calibration audit</a>. This adds an explicit model value but does not establish the physical partition function.</p>
+<h2>1. Fixing the counting convention</h2>
+<p>Write A<sub>G</sub>(q)=Σ a<sub>G,k</sub>q<sup>k</sup>, with any overall vacuum q-shift removed. Here Sp(2) means compact USp(4), and k=c₂(E) for its rank-four fundamental complex bundle. This is the integral charge for which the block embedding Sp(1)→Sp(2), F↦F⊕O², has index one. Overall physical partition-function normalization still has to be matched to the chosen mathematical invariant.</p>
+
+<h2>2. The SU(2) computation</h2>
+<p>Let H<sub>n</sub> be the Euler characteristic of the Hilbert scheme of n points on K3, and set H<sub>n</sub>=0 for n&lt;0. Its generating function is</p>
+<pre>Σ H_n q^n = ∏_{m≥1}(1−q^m)^(−24).
+H_0,H_1,… = 1, 24, 324, 3200, 25650, 176256, …</pre>
+<p>The positive rank-two series in <a href="https://arxiv.org/html/1702.08488#S1.Thmtheorem7">Tanaka–Thomas, Theorem 1.7</a> gives, by extracting coefficients,</p>
+<pre>a_SU(2),k = H_(2k−3) + { H_(k/2)/4 if k is even; 0 otherwise }.
+
+A_SU(2)(q) = 1/4 + 30q² + 3200q³ + 176337q⁴
+               + 5930496q⁵ + 143184800q⁶ + …</pre>
+<p>The second term is essential: the generalized invariant includes strictly semistable objects. It is already not just the Euler characteristic of the smooth instanton locus. The displayed theorem and the prime-rank display immediately following it in the HTML have opposite overall signs; this note explicitly uses the positive theorem convention, also consistent with the usual positive K3 series. No sign is silently inferred for Sp(2).</p>
+<p>The accompanying <a href="k3-coefficient-calculation.py">Python calculation</a> verifies the Hilbert-scheme series through degree 30 by two independent methods: product expansion and its logarithmic-derivative recurrence. Its <a href="k3-coefficient-calculation.json">exact output</a> includes SU(2) coefficients through charge 12.</p>
+
+<h2>3. A low-charge reduction for smooth Sp(2) connections</h2>
+<p><strong>Assumptions:</strong> a smooth projective K3 with Picard group Z·H, its Ricci-flat Kähler metric, complex orientation, and smooth compact-group ASD connections. This is a statement about smooth bundles, not about a compactified VW invariant. No deformation-invariance claim for orthosymplectic VW invariants is needed or asserted.</p>
+<p>For the holomorphic rank-four bundle E associated to an ASD Sp(2) connection, Riemann–Roch and Serre duality give</p>
+<pre>χ(E) = 8−k,
+h²(E) = h⁰(E*) = h⁰(E),
+8−k = 2h⁰(E)−h¹(E).</pre>
+<p>A holomorphic section of a zero-slope Hermitian–Einstein bundle is parallel, by the Bochner identity. Since the connection is symplectic and unitary, a nonzero parallel vector generates a trivial quaternionic line, that is, a nondegenerate complex rank-two trivial summand. Thus h⁰(E)&gt;0 implies</p>
+<pre>E ≅ O² ⊕ F,     rank(F)=2, det(F)=O, c₂(F)=k.</pre>
+<p>If the connection has no continuous stabilizer, it cannot have this trivial summand. Consequently h⁰(E)=h²(E)=0 and h¹(E)=k−8≥0: <strong>an infinitesimally irreducible smooth Sp(2) instanton requires k≥8</strong>.</p>
+<p>For k&lt;8 the same identity forces h⁰(E)&gt;0, so the splitting above applies. Picard rank one excludes nontrivial zero-slope line bundles. A nontrivial F must therefore be an irreducible SU(2) bundle. Applying the rank-two identity χ(F)=4−k and h⁰(F)=h²(F)=0 yields k≥4.</p>
+<table><tr><th>Charge</th><th>Possible smooth Sp(2) ASD bundle</th></tr>
+<tr><td>0</td><td>The trivial bundle, since K3 is simply connected.</td></tr>
+<tr><td>1–3</td><td>None.</td></tr>
+<tr><td>4–7</td><td>Necessarily F⊕O², with F a charge-k irreducible SU(2) ASD bundle.</td></tr>
+<tr><td>≥8</td><td>The preceding argument no longer excludes infinitesimally irreducible Sp(2) connections; it does not prove existence.</td></tr></table>
+<p>This gives a correspondence of smooth coarse moduli in charges 4–7 with the SU(2) smooth loci, but not an equality of moduli stacks or VW invariants. The complementary trivial block has an Sp(1) gauge stabilizer.</p>
+
+<h2>4. Computing the extra deformation data</h2>
+<p>At E=F⊕O² the adjoint bundle decomposes explicitly:</p>
+<pre>ad(E) ≅ Sym²(E)
+      ≅ Sym²(F) ⊕ (F⊗C²) ⊕ (O⊗Sym²(C²)).</pre>
+<p>The first summand is the SU(2) deformation problem. The second describes mixing between the blocks; the third records the unbroken Sp(1). Serre duality, Riemann–Roch, and H¹(O)=0 give the following dimensions over C.</p>
+<table><tr><th>k</th><th>SU(2) tangent H¹(Sym²F)</th><th>Additional H¹(F⊗C²)</th><th>H⁰(ad E)</th><th>H²(ad E)</th></tr>
+<tr><td>4</td><td>10</td><td>0</td><td>3</td><td>3</td></tr>
+<tr><td>5</td><td>14</td><td>2</td><td>3</td><td>3</td></tr>
+<tr><td>6</td><td>18</td><td>4</td><td>3</td><td>3</td></tr>
+<tr><td>7</td><td>22</td><td>6</td><td>3</td><td>3</td></tr></table>
+<p>In formulas, h¹(F)=k−4 and h¹(ad E)=6k−14. Subtracting the three infinitesimal gauge symmetries and three obstruction dimensions gives the index 6k−20. These data identify a specific residual gauge problem to compute; they do not determine its numerical contribution.</p>
+
+<h2>5. Where the coefficient computation remains unfinished</h2>
+<p>The low-charge empty-locus statements do <strong>not</strong> imply a<sub>Sp(2),1</sub>,…,a<sub>Sp(2),7</sub> vanish. Point-like instantons and other compactification strata can contribute. SU(2) demonstrates this directly: its smooth irreducible bundles require k≥4, whereas the generalized series already has nonzero coefficients at k=2 and k=3.</p>
+<p>To turn the reduction into coefficients, one must evaluate the VW weight of the residual Sp(1) problem above and of the small-instanton boundary in a fixed orthosymplectic compactification. It is insufficient to multiply the SU(2) series by an arbitrary stabilizer factor or use H<sub>3k−10</sub> because it has a matching dimension.</p>
+<p><a href="https://arxiv.org/html/2503.20667v1">Bu, §6.5</a> supplies a definition using self-dual Higgs complexes, but the inspected formulas do not supply this K3 computation. The point-quiver calculation in §6.1.9 is a different moduli problem and cannot be substituted for the K3 coefficient. A relevant geometric lead is <a href="https://www.mpim-bonn.mpg.de/de/node/14178/index.html">Lin–Yamagishi’s work on duality involutions</a>: the ordinary sheaf moduli can carry a duality involution, but one must identify its symplectic component and boundary contributions before extracting our invariant.</p>
+<p><strong>Current outcome:</strong> reproducible rank-one calibration, a proved smooth low-charge reduction under the stated assumptions, and explicit deformation dimensions. The unresolved task is the weighted boundary/stabilizer calculation, not the expansion of a known Sp(2) generating function.</p>
+</html>

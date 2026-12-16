@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A first coefficient test for Sp(2) and SO(5)₊ on K3</title>
+<style>
+body {max-width: 48rem; margin: 3rem auto 5rem; padding: 0 1.2rem; color:#1b3040; font: 1.04rem/1.6 system-ui,sans-serif}
+h1,h2 {line-height:1.17; letter-spacing:-.025em} h2 {margin-top:1.9rem; font-size:1.35rem}
+header {color:#006452; font-weight:600} a {color:#08645d; text-underline-offset:.14em}
+.math {font: 1.15rem/1.65 Georgia,serif; overflow-wrap:anywhere; margin:.6rem 0 1rem .6rem}
+aside {background:#eaf6f2; border-left:4px solid #007562; padding:.8rem 1rem}
+aside p:first-child {margin-top:0} aside p:last-child {margin-bottom:0}
+sub,sup {line-height:0} footer {margin-top:2rem; border-top:1px solid #ccd9df; padding-top:1rem; font-size:.94rem}
+@media print {body{font-size:10.5pt;margin:0 auto}h2{break-after:avoid}aside,.math{break-inside:avoid}}
+</style>
+<header>Vafa–Witten theory on K3 &nbsp; / &nbsp; 14 December 2026</header>
+<h1>A first coefficient test for Sp(2) and SO(5)₊</h1>
+<p>The aim is to test duality against independent geometric counts. In the global two-function problem below, charge three is the first order at which the combined coefficients obey a constraint. The argument uses a proposed normalization and analytic hypotheses. It computes no physical instanton count.</p>
+<aside>
+<p>Let <i>a</i> and <i>b</i> be the Sp(2) and SO(5)₊ coefficients respectively, in the conventions below. Define</p>
+<div class="math">L(x) = 872x₀ − 222x₁ + 12x₂ + x₃.</div>
+<p><strong>The conditional prediction is L(b) = 4096 L(a).</strong> One can reserve the SO(5)₊ charge-three count for the independent check</p>
+<div class="math">b₃ = 4096 L(a) − 872b₀ + 222b₁ − 12b₂.</div>
+</aside>
+<h2>What we must count first</h2>
+<p>The <a href="su2-reproduction-and-sp2-audit.html">SU(2) audit</a> established the reference value 30 by the <a href="https://arxiv.org/pdf/1702.08488#page=22">Tanaka–Thomas prescription, §5.1</a>. A candidate rule for symplectic groups still needs to give (¼, 0, 30) at Sp(1) = SU(2) for charges 0, 1 and 2, after one independently justified conversion to that convention. These three values are separate from the <i>a</i> and <i>b</i> above.</p>
+<p>Start at charge one. The <a href="sp2-hall-sector-research.html">provisional model in §5</a> gave −6. Check which boundary objects are allowed by the chosen stability condition and how their symmetries and Higgs fields are weighted. <a href="https://arxiv.org/html/2503.20667v1#S6.SS5">Bu, §6.5</a> supplies a candidate definition using self-dual complexes. The provisional calculation has yet to be derived from that definition. In particular, a singular sheaf with a generically nondegenerate form need not be isomorphic to its derived dual.</p>
+<p>The zero on the reference side has a quick explanation. On K3 the canonical bundle is trivial, so a Higgs field is an endomorphism and preserves the destabilizing filtration. A semistable Higgs pair therefore has a semistable underlying sheaf. For rank two, trivial determinant and charge one, Riemann–Roch gives χ(E) = 3. Equality of reduced Hilbert polynomials with a rank-one factor would require its Euler characteristic to be 3/2. Hence E would be stable, so its endomorphisms and its second Ext group each have dimension one by simplicity and Serre duality. But Riemann–Roch gives χ(E,E) = 8 − 4 = 4, exceeding 2 − dim Ext¹(E,E) ≤ 2. Such E cannot exist.</p>
+<h2>Assumptions for the duality test</h2>
+<p>Choose the dual global forms as in <a href="https://arxiv.org/html/1305.0318">Aharony–Seiberg–Tachikawa, §3.3</a>. Use the symmetric choice in <a href="https://arxiv.org/pdf/0802.2047#page=8">Wu, equations (4.8)–(4.13)</a>. Wu leaves the normalization open. For χ(K3) = 24, rank two, one long and one short simple root, this choice gives both weights −12, both central parameters 72 and both shifts 9/2.</p>
+<div class="math">q = exp(2πiτ), &nbsp; Wτ = −1/(2τ)<br>
+Z<sub>Sp(2)</sub> = q<sup>−9/2</sup> A(q), &nbsp; Z<sub>SO(5)₊</sub> = q<sup>−9/2</sup> B(q)<br>
+A(q) = ∑<sub>k≥0</sub> a<sub>k</sub> q<sup>k</sup>, &nbsp; B(q) = ∑<sub>k≥0</sub> b<sub>k</sub> q<sup>k</sup>.</div>
+<p>Use half the zero-flux sector for Sp(2) and the sum over all magnetic fluxes in H²(K3, ℤ/2) for SO(5)₊. The relative factor must be fixed before testing. No assumption of equal counts within classes of fluxes is needed.</p>
+<div class="math">P(q) = ∏<sub>m≥1</sub> (1−q<sup>m</sup>)¹² (1−q<sup>2m</sup>)¹²<br>
+η(τ)¹² η(2τ)¹² = q<sup>3/2</sup> P(q)<br>
+f(τ) = q⁻³ P(q) A(q), &nbsp; g(τ) = q⁻³ P(q) B(q).</div>
+<p>Assume f and g are weight-zero modular functions on Γ₀(2), holomorphic in the upper half-plane and meromorphic at the cusps, with the displayed nonnegative integer charge expansions. The proposed global law in these variables is <strong>f(Wτ) = g(τ)/4096</strong>. The two cusps ∞ and 0 are exchanged by W, so f has poles of order at most three at each. An interior pole or a nonholomorphic contribution would require revisiting the argument.</p>
+<h2>Derivation</h2>
+<p>Use the <a href="https://people.math.harvard.edu/~elkies/tower2_1.html">coordinate on the modular curve X₀(2)</a></p>
+<div class="math">h(τ) = Δ(τ)/Δ(2τ) = q⁻¹ ∏<sub>m≥1</sub> (1+q<sup>m</sup>)⁻²⁴, &nbsp; Δ = η²⁴.</div>
+<p>The weight-12 transformation of Δ gives invariance under Γ₀(2) and h(Wτ) = 4096/h(τ). The product has no zeros or poles in the upper half-plane. It has a simple pole at ∞ and a simple zero at 0. A meromorphic function with one simple pole on a compact Riemann surface has degree one, so h is a coordinate. The pole bounds now give</p>
+<div class="math">f = ∑<sub>j=−3,…,3</sub> c<sub>j</sub> h<sup>j</sup>, &nbsp; g = 4096 ∑<sub>j=−3,…,3</sub> c<sub>j</sub> (4096/h)<sup>j</sup>.</div>
+<p>To isolate the same unknown c₀ from both series use</p>
+<div class="math">D = −q d(log h)/dq = 1 + 24 ∑<sub>m≥1</sub> m q<sup>m</sup>/(1+q<sup>m</sup>).</div>
+<p>For j ≠ 0 the constant term of D h<sup>j</sup> vanishes because D h<sup>j</sup> = −(q/j) d(h<sup>j</sup>)/dq. For j = 0 it equals one. Hence the constant terms of Df and Dg are c₀ and 4096c₀. Through degree three the expansions are</p>
+<div class="math">D = 1 + 24q + 24q² + 96q³ + O(q⁴)<br>
+P = 1 − 12q + 42q² + 56q³ + O(q⁴)<br>
+DP = 1 + 12q − 222q² + 872q³ + O(q⁴).</div>
+<p>Extracting the coefficient of q³ from DPA and DPB gives exactly the stated relation. Through charge two, the three negative powers of q in f determine c₃, c₂, c₁ successively, and those in g determine c₋₃, c₋₂, c₋₁ independently. Charge three probes the shared c₀. This proves the first constraint for these global functions. Extra input on individual flux sectors could give other tests.</p>
+<footer>The <a href="sp2-so5-first-test.py">exact Python check</a> expands all seven basis pairs and finds ranks 2, 4, 6, 7 through charges 0, 1, 2, 3 respectively. A match would test one consequence of the hypotheses. A mismatch would require checking the counts, normalization, analytic assumptions and proposed duality law.</footer>
+</html>

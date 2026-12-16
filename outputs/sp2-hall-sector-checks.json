@@ -1,0 +1,63 @@
+{
+  "status": "Verified trivial-bundle Higgs Hall model; physical VW identification unresolved.",
+  "variable": "t counts half the fundamental rank for Sp; it is NOT instanton q.",
+  "zero_charge_model_by_symplectic_rank": {
+    "0": "1",
+    "1": "1/4",
+    "2": "5/32",
+    "3": "15/128",
+    "4": "195/2048",
+    "5": "663/8192",
+    "6": "4641/65536",
+    "7": "16575/262144",
+    "8": "480675/8388608",
+    "9": "1762475/33554432",
+    "10": "13042315/268435456",
+    "11": "48612265/1073741824",
+    "12": "729183975/17179869184"
+  },
+  "sp2_zero_charge_hall_value": "5/32",
+  "checks": {
+    "direct_flag_sum_equals_log_formula_through_rank": 8,
+    "rational_L_values": [
+      "2",
+      "3",
+      "5/4",
+      "7/3"
+    ],
+    "weyl_sum_checked_through_rank": 7,
+    "weyl_values": [
+      "1/4",
+      "5/32",
+      "15/128",
+      "195/2048",
+      "663/8192",
+      "4641/65536",
+      "16575/262144"
+    ],
+    "rank_one_zero_charge_matches_SU2": true
+  },
+  "provisional_one_point_model": {
+    "status": "WITHDRAWN as evidence for physical coefficients: direct local audit disagrees with this historical ansatz; see sp2-compactification-audit.html.",
+    "rank_series": "24*(1-t)^(1/4)",
+    "values_by_rank": {
+      "0": "24",
+      "1": "-6",
+      "2": "-9/4",
+      "3": "-21/16",
+      "4": "-231/256",
+      "5": "-693/1024",
+      "6": "-4389/8192"
+    },
+    "physical_SU2_charge_one_coefficient": "0",
+    "model_SU2_charge_one_coefficient": "-6",
+    "physical_calibration_passed": false,
+    "ordinary_GL_control_has_zero_rank_two_charge_one_term": true
+  },
+  "literature_comparison": {
+    "Sp2_matrix_integral_D4_D6": "9/64",
+    "Sp2_QM_bulk_index_N4_N8": "5/32",
+    "difference": "1/64",
+    "warning": "Neither is identified here with the compact K3 physical VW coefficient."
+  }
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sp(2) research: zero-charge Hall calculation and boundary audit</title>
+<style>body{max-width:940px;margin:48px auto;padding:0 24px;font:17px/1.65 Georgia,serif;color:#18212b;background:#fafaf7}h1,h2,h3{font-family:system-ui,sans-serif;line-height:1.25}h2{margin-top:36px;font-size:23px}h3{font-size:18px}a{color:#185e83}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid #cbd1d6;padding:10px;text-align:left}pre{white-space:pre-wrap;background:#eef1f2;padding:16px;font:15px/1.65 ui-monospace,monospace}.status{border-left:4px solid #b07a25;padding:12px 18px;background:#fff6e6}.result{border-left:4px solid #36785c;padding:12px 18px;background:#edf6ef}@media print{body{margin:0;max-width:none;background:white}pre,table{break-inside:avoid}h2,h3{break-after:avoid}}</style>
+<h1>Sp(2): a zero-charge calculation and a failed boundary calibration</h1>
+<p>Research continuation, 11 December 2026. Compact Sp(n) means USp(2n); the algebraic groups below are Sp(2n,C). The variable t counts symplectic rank n. It is <strong>not</strong> the instanton variable q.</p>
+<p class="status"><strong>Project status:</strong> The physical compact-K3 Sp(2)/SO(5) partition functions remain undetermined. This pass derives an exact regularized Hall value for the trivial-bundle Higgs sector, 5/32 in rank two. A proposed one-point extension fails the known SU(2) calibration. The latter is recorded as a provisional model calculation, not as an established K3 invariant or a contradiction in the cited literature.</p>
+<p>Earlier work: <a href="sp2-coefficient-progress.html">smooth low-charge reduction to SU(2)</a> and <a href="sp2-so5-research.html">duality and flux analysis</a>. Computation: <a href="sp2-hall-sector-checks.py">exact Python script</a> and <a href="sp2-hall-sector-checks.json">results</a>.</p>
+
+<p class="status"><strong>Subsequent audit:</strong> the provisional charge-one values −6 and −9/4 below are withdrawn as evidence for physical coefficients: a direct local weighted-flag calculation disagrees with that ansatz. See the <a href="sp2-compactification-audit.html">correction and symplectic-sheaf analysis</a>. The separate zero-charge model calculation is unaffected.</p>
+<h2>1. A sector that can actually be calculated</h2>
+<p>On K3, K<sub>S</sub>≅O and H¹(O)=0. A Higgs field on the trivial symplectic bundle O<sup>2n</sup> is a constant skew-adjoint matrix. Its classical moduli stack is</p>
+<pre>X_n = [sp_(2n) / Sp_(2n)].</pre>
+<p>This is a smooth stack of dimension zero, so its numerical Behrend function is 1. Its naive stack motive has a pole at the Euler-characteristic limit: simply assigning weight 1 to the trivial connection is not the calculation.</p>
+<p>We use the self-dual epsilon subtraction of <a href="https://arxiv.org/html/2503.20667v1">Bu, equation (4.1.3.1), with numerical integration (4.2.5.1)</a>. In this particular sector it is a sum over Higgs-invariant isotropic flags, weighted by binomial coefficients (−1/2 choose m). For a flag with Levi GL(a₁)×⋯×GL(aₘ)×Sp(2r), the stack of matrices preserving it is [Lie(P)/P]. The affine factors from the unipotent radical cancel. This makes the integrated flag sum explicitly computable.</p>
+<p>Let L denote the affine-line motive, and define</p>
+<pre>a_j(L) = [gl_j/GL_j]
+       = L^(j(j+1)/2) / ∏_(i=1)^j (L^i−1),
+
+b_j(L) = [sp_(2j)/Sp_(2j)]
+       = L^(j(j+1)) / ∏_(i=1)^j (L^(2i)−1),
+
+A(t,L)=Σ_(j≥0) a_j(L)t^j,    B(t,L)=Σ_(j≥0) b_j(L)t^j.
+
+C(t,L) = B(t,L) A(t,L)^(−1/2).</pre>
+<p>The variable in A records the dimension of an isotropic subspace: its hyperbolic completion adds twice that dimension to the symplectic bundle. Thus it is consistent with t counting half the total rank.</p>
+
+<h2>2. Cancelling the poles before taking Euler characteristics</h2>
+<p>Writing Q=L⁻¹, the formal q-binomial identities give</p>
+<pre>A(t,L)=∏_(j≥0)(1−tQ^j)^(−1),
+B(t,L)=∏_(j≥0)(1−tQ^(2j))^(−1).
+
+log C(t,L)
+  = Σ_(m≥1) (t^m/m) [1/(1−Q^(2m))−1/(2(1−Q^m))]
+  = Σ_(m≥1) t^m / [2m(1+Q^m)].</pre>
+<p>Every coefficient on the last line is regular at L=1. Consequently the Euler-specialized rank series is</p>
+<pre>C(t,1) = exp(Σ_(m≥1) t^m/(4m))
+       = (1−t)^(−1/4)
+       = 1 + t/4 + 5t²/32 + 15t³/128 + 195t⁴/2048 + …</pre>
+<p class="result"><strong>Verified model result:</strong> the regularized trivial-bundle Higgs Hall value is 1/4 for Sp(1) and 5/32 for Sp(2). This is an all-rank identity at instanton charge zero, not an all-charge partition function.</p>
+<p>For rank two the calculation can also be inspected without infinite products:</p>
+<pre>C₂(L) = b₂ − (a₁b₁)/2 − a₂/2 + 3a₁²/8
+      = L²(3L²+4L+3) / [8(L²+1)(L+1)²].
+
+C₂(1) = 5/32.</pre>
+<p>The first expression lists all possible isotropic-flag types. It shows explicitly where the subtraction of reducible configurations enters.</p>
+
+<h2>3. How this can represent the mathematical zero-charge sector</h2>
+<p>Here is a geometric reduction under explicit stability assumptions. Take a Picard-rank-one projective K3 and a self-dual geometric stability condition at B=0, with ω²&gt;2, normalized so O has phase 0. Use the phase-zero category of the usual tilted construction. An object E of positive rank with c₁=0 in this category has H⁰(E)=F, a slope-zero semistable torsion-free sheaf, and H¹(E)=T, a zero-dimensional sheaf. Thus</p>
+<pre>[E]=[F]−[T],      c₂(E)=c₂(F)+length(T).</pre>
+<p>At c₂(E)=0, Bogomolov nonnegativity forces T=0 and c₂(F)=0. Picard rank one makes the slope-zero stable factors have c₁=0. Equality in the discriminant bound, simple connectivity, and H¹(O)=0 then force F≅O<sup>r</sup>. The same nonnegativity applies to the flag factors. Under this specified stability construction the zero-charge calculation therefore reduces to the stacks and flags above.</p>
+<p>The tilted-heart construction is in <a href="https://arxiv.org/html/math/0307164">Bridgeland, Stability conditions on K3 surfaces</a>. Applying it here is a working derivation, with the self-dual and permissibility hypotheses explicitly retained. The identification with the <em>physical</em> compact-K3 VW normalization is an additional problem. Agreement at Sp(1) is a necessary test, not a proof of that identification.</p>
+
+<h2>4. Independent checks</h2>
+<p>The script verifies the direct flag expansion against the regular logarithmic formula through rank 8 at four rational values of L. It also checks the specialized coefficients by a separate finite Weyl-group calculation through rank 7.</p>
+<p>For the signed-permutation Weyl group W(C<sub>n</sub>), a Weyl element is elliptic precisely when all its signed cycles are negative. Each negative cycle contributes 2 to det(1−w). Summing over the signs gives</p>
+<pre>(1/|W(C_n)|) Σ_(det(1−w)≠0) 1/det(1−w)
+  = (1/n!) Σ_(π∈S_n) 4^(−number_of_cycles(π))
+  = (1/4)(5/4)⋯(n−3/4)/n!.</pre>
+<p>For n=2 the three elliptic Weyl elements have determinants 4, 2, and 2. Their contribution is (1/8)(1/4+1/2+1/2)=5/32. This independently checks the algebraic value, without identifying the Weyl sum with the K3 path integral.</p>
+
+<h2>5. Provisional charge-one boundary model: calibration fails</h2>
+<p><strong>This section is conditional.</strong> A natural derived boundary object is O<sup>2n</sup>⊕k(x)[−1]. The shifted point has rank zero and adds one to c₂. Using the expected orthosymplectic Ext-quiver, the multiplicity group of the point is O(1), while the trivial block has group Sp(2n). The cross-deformation space is its fundamental representation V=C<sup>2n</sup>. Its quadratic moment map is u↦u⊗u in sp(V)*≅Sym²V, whose zero locus has reduced support u=0.</p>
+<p>Introduce the provisional critical potential W(u,φ)=⟨φ,μ(u)⟩, together with the two smooth coordinates of x. If the self-dual local model, orientation, dimensional reduction, and globalization all identify this with the relevant Higgs-complex stratum, its integrated motive would be</p>
+<pre>B_(n,1)(L) = [K3] L^(−n−1) b_n(L).</pre>
+<p>In the convention for motives used here [B O(1)]=1; replacing it with an ad hoc factor 1/2 changes the calculation. Since a hyperbolic factor has even c₂, the charge-one Hall subtraction in this proposed model would give</p>
+<pre>C_one_point(t,L) = [K3] L^(−1) B(t/L,L) A(t,L)^(−1/2).
+
+B(t/L,L)/B(t,L) → (1−t)^(1/2) as L→1.
+
+C_one_point(t,1) = 24(1−t)^(1/4)
+                = 24 − 6t − (9/4)t² − …</pre>
+<p>The Sp(1) result would be −6, while the known physical SU(2) charge-one coefficient is 0. Therefore this provisional model cannot be adopted unchanged as the physical VW counting prescription. In particular <strong>−9/4 is not being reported as the Sp(2) VW coefficient</strong>.</p>
+<p>A control calculation with ordinary GL multiplicities has doubled arrows (u,v) and moment equation uv=0. Its reduced zero-locus motive is 2L<sup>m</sup>−1. The resulting one-point logarithmic contribution is proportional to 2−A(t/L,L)/A(t,L)=1+t, so it has no rank-two charge-one term. This control passes the vanishing test, but does not validate the self-dual extension.</p>
+<p><a href="https://arxiv.org/html/2307.07789">Arbarello–Saccà, §§3–4</a> provides the ordinary K3 formality and local quiver framework. That does not, by itself, establish the self-dual, oriented, global critical model assumed above. The failure may reflect a missing step in that model or a genuine distinction between the Higgs-complex invariant and physical VW theory. This investigation has not resolved which.</p>
+
+<h2>6. A separate physical check that matters in rank two</h2>
+<p>The number 5/32 also occurs in pure supersymmetric Yang–Mills quantum-mechanical bulk indices. But the corresponding zero-dimensional D=4,6 matrix integral for the same rank-two symplectic Lie algebra is 9/64. For SU(2) both constructions instead give 1/4. See <a href="https://arxiv.org/abs/hep-th/0004076">Krauth–Staudacher, Table 1</a>, and <a href="https://arxiv.org/html/1704.08285">Hwang–Yi, Twisted Partition Functions and H-Saddles</a>, which explains the distinction using additional holonomy saddles.</p>
+<p>These are different reduced physical models. Neither number is automatically the compact-K3 VW coefficient. Their disagreement is concrete evidence that a rank-one match cannot select the correct reduction or regularization in rank two. No K3 identification is asserted here.</p>
+
+<h2>7. What is established and what remains</h2>
+<table><tr><th>Item</th><th>Status</th></tr>
+<tr><td>Trivial-bundle Higgs Hall value 5/32 for Sp(2)</td><td>Explicit working derivation; exact algebra and independent Weyl-sum checks completed.</td></tr>
+<tr><td>Reduction of a specified mathematical zero-charge sector to that model</td><td>Argument supplied with stability hypotheses retained.</td></tr>
+<tr><td>Physical compact-K3 zero-charge coefficient</td><td>Unresolved identification; 5/32 is not asserted unconditionally.</td></tr>
+<tr><td>One-point self-dual model</td><td>Conditional derivation; fails the physical SU(2) calibration.</td></tr>
+<tr><td>Positive-charge Sp(2) coefficients and S-duality test</td><td>Unresolved.</td></tr></table>
+<p>The next decisive task is to establish the correct comparison between self-dual Higgs-complex counting and the physical VW compactification, starting at charge one in rank one. Expanding a rank-two modular ansatz before resolving that comparison would hide the failure rather than solve it. The project remains incomplete; the progress is an explicit solvable sector and a concrete calibration test that constrains the proposed counting prescription.</p>
+</html>

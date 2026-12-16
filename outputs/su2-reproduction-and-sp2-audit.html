@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Source audit and direct SU(2) charge-two reproduction</title>
+<style>body{max-width:960px;margin:48px auto;padding:0 24px;font:17px/1.65 Georgia,serif;color:#18212b;background:#fafaf7}h1,h2,h3{font-family:system-ui,sans-serif;line-height:1.25}h2{margin-top:36px;font-size:23px}a{color:#185e83}pre{white-space:pre-wrap;background:#eef1f2;padding:16px;font:15px/1.65 ui-monospace,monospace}.status{border-left:4px solid #b07a25;padding:12px 18px;background:#fff6e6}.result{border-left:4px solid #36785c;padding:12px 18px;background:#edf6ef}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:9px;border-bottom:1px solid #ccc}</style>
+<h1>Source audit and direct SU(2) charge-two reproduction</h1>
+<p>11 December 2026. This note supersedes the earlier claims that the Sp(2) product prescription had been calibrated or physically tested. No further Sp(2) coefficient calculation is undertaken here.</p>
+<p class="result"><strong>Completed:</strong> the SU(2) coefficient 30 is reconstructed from Joyce–Song pair strata and the semistable extraction rule, with an explicit check against the virtual-localization comparison. It is not supplied as an input or extracted from an eta series.</p>
+<p class="status"><strong>Audit finding:</strong> the earlier work conflated strict form-preserving morphisms, Gómez–Sols tensor morphisms, and the fixed-determinant convention in Tanaka–Thomas. These have different stabilizers. The classical splitting can be retained as a deduction for a precisely specified strict-pair category; its transport to a counting invariant was not established. The value 15/2 is set aside.</p>
+<h2>1. Published inputs and conventions</h2>
+<p>Use a Picard-rank-one polarized projective K3 S, X=K_S≅S×C, and the positive Tanaka–Thomas invariant, without the q⁻² shift. The calculation below reconstructs <a href="https://arxiv.org/pdf/1702.08488#page=22">Tanaka–Thomas v4, §5.1, equations (5.18) and Lemma 5.19, pp.22–23</a>. The classification and Behrend signs are published inputs; the arithmetic and extraction are carried out below.</p>
+<p>Their fixed-determinant convention retains scalar automorphisms, as Remark 5.10 explicitly explains. Their equation (5.16) also records a center/sign normalization difference from the original physics partition function. We do not silently identify those conventions. In particular, “30” throughout this note means the stated Tanaka–Thomas normalization.</p>
+<h2>2. What is counted</h2>
+<p>Introduce a Joyce–Song section s of a sufficiently positive twist of the spectral sheaf on X. Stability requires that s not lie in a proper subsheaf having the same reduced Hilbert polynomial. This supplies a pair moduli problem from which the generalized sheaf invariant is extracted; it is not naive division by the order of an automorphism group.</p>
+<p>Write β for the class of I_p, α=2β for rank two and c₂=2, and</p>
+<pre>m := h⁰(I_p(n)) = χ(I_p(n)),       n≫0;
+χ(α(n))=2m;       e(S)=24.</pre>
+<p>The result is independent of m. The fixed spectral sheaves are extensions of I_p by I_q. For p≠q the relevant Ext¹ vanishes, so the extension is split. For p=q, the extension space on X has two horizontal directions and one vertical direction:</p>
+<pre>Ext¹_X(i_*I_p,i_*I_p) ≅ T_pS ⊕ C_vertical.</pre>
+<p>Projectivizing and taking Higgs-scaling fixed points yields P(T_pS) and one vertical point. The vertical case is the nonzero nilpotent Higgs field. These give the following direct Euler calculation; the ambient pair Behrend weight on this fixed locus is +1.</p>
+<table><tr><th>Stratum</th><th>Euler calculation</th><th>Contribution</th></tr>
+<tr><td>I_p⊕I_q, p≠q</td><td>Unordered distinct points: (24²−24)/2=276. Each point supplies P^(m−1).</td><td>276m²</td></tr>
+<tr><td>I_p⊕I_p</td><td>Independent sections modulo GL₂ give Gr(2,m); its Euler characteristic is binomial(m,2).</td><td>24 binomial(m,2)=12m²−12m</td></tr>
+<tr><td>Non-split horizontal self-extensions</td><td>P(TS) has Euler characteristic 2·24; the section quotient has Euler characteristic m.</td><td>48m</td></tr>
+<tr><td>Vertical self-extension / nilpotent Higgs</td><td>Base S; the section quotient again has Euler characteristic m.</td><td>24m</td></tr></table>
+<p>For the last two rows, the sections have dimension 2m, with an excluded m-dimensional subspace. Projectivizing gives Euler characteristic 2m−m=m. The remaining free additive-group quotient has affine-line fibres and does not change this Euler characteristic.</p>
+<pre>P_α(n) = 276m² + (12m²−12m) + 48m + 24m
+       = 288m²+60m.</pre>
+<h2>3. Extracting 30, rather than inserting it</h2>
+<p>The rank-one invariant is e(S)=24. The Joyce–Song extraction rule for this divisibility-two class is</p>
+<pre>P_α(n) = (2m) vw_α + (1/2)m² vw_β².</pre>
+<p>Consequently our independently assembled pair count gives</p>
+<pre>vw_α = [288m²+60m − (1/2)m²·24²]/(2m)
+     = 60m/(2m)
+     = 30.</pre>
+<p>The quadratic term counts the reducible rank-one contribution and is removed by the prescribed generalized-counting identity. This is precisely the information missing from an ordinary Euler characteristic of a coarse sheaf moduli space.</p>
+<p>A useful failure check: omit the vertical Higgs row and the same extraction yields (60m−24m)/(2m)=18. Thus reproducing only zero-Higgs sheaves does not reproduce the invariant. The splitting 24+6 in the modular/multiple-cover expression is not the same decomposition as these pair strata.</p>
+<h2>4. Check against actual virtual localization</h2>
+<p><a href="https://arxiv.org/pdf/1806.02657#page=19">Maulik–Thomas v3, Proposition 7.8</a> relates weighted pair counts to reduced virtual-localization pair counts by a negative logarithm. This is a theorem specific to the K3 setting, not an inference from a classical product decomposition.</p>
+<p>Let z track multiples of β, and denote the uncorrected weighted pair counts by P̃. Here P̃_β=(-1)^m·24m and P̃_(2β)=288m²+60m. Expand only to the necessary order:</p>
+<pre>−log(1+P̃_β z+P̃_(2β) z²+…) =
+  −P̃_β z + [−P̃_(2β)+(1/2)P̃_β²] z²+… .</pre>
+<p>Therefore</p>
+<pre>P_(2β)^perp = −(288m²+60m)+(1/2)(24m)² = −60m.</pre>
+<p>The K3 virtual-pair definition has P_(2β)^perp=(-1)^(2m−1)(2m) VW_(2β)=−2m VW_(2β), giving VW_(2β)=30. This confirms the same number via the published bridge to virtual localization. It does not reproduce the proof of that comparison theorem, which is explicitly a cited input.</p>
+<h2>5. Audit of the earlier splitting argument</h2>
+<h3>What survives at the level of geometry</h3>
+<p><a href="https://arxiv.org/html/math/0103150#S5">Gómez–Sols, Definition 5.4</a> confirms the inequality used earlier: P_A+P_(A⊥)≤P_E for isotropic subsheaves. For rank two and saturated rank-one A, A⊥=A, so this is ordinary Gieseker semistability. These steps were correct.</p>
+<p>Here is a tightened check of the rank-four charge-two splitting, with <em>strict</em> form-preserving morphisms and an O-valued alternating form specified throughout:</p>
+<ol>
+<li>Symplectic semistability implies slope semistability of E and E**; positive-degree subsheaves are excluded by the isotropic test. The source gives this implication in the proof of Proposition 5.7. A degree-zero slope-semistable sheaf has at most its rank in global sections, so h²(E)=h⁰(E*)≤4.</li>
+<li>Riemann–Roch gives χ(E)=6, hence h⁰(E)≥2. Choose s:O→E. Pairing with s has image J⊂O. For A=O·s the stability inequality reads P_E+P_(O/J)≤P_E, forcing J=O.</li>
+<li>Thus pairing with s is surjective. Locally a companion section produces a hyperbolic plane, and G=A⊥/A is torsion-free of rank two with determinant O and c₂=2. Lifting a saturated line in G to an isotropic rank-two subsheaf of E shows that G is Gieseker semistable.</li>
+<li>Tanaka–Thomas Lemma 5.19, applied with zero Higgs field, expresses G as an extension of point ideals. Each point ideal has H¹=0, so H¹(G)=0. Serre duality also gives Ext¹(G,O)=0.</li>
+<li>The sequences 0→O→A⊥→G→0 and 0→A⊥→E→O→0 therefore split. A companion section with pairing one yields the orthogonal splitting E≅O²⊕G.</li>
+<li>H⁰(G)=0 makes the trivial summand intrinsic: it is generated by all global sections. In flat strict-pair families, h⁰(E)=2 and h¹(E)=0 give base change, so the same construction is relative.</li>
+</ol>
+<p>The converse also passes the stated check. The above G has G*=O² and embeds in O² with length-two quotient Q. In E=O⊗U⊕G⊂O⁴, a saturated degree-zero isotropic subsheaf comes from a constant subspace L; define d(L) as the length of its image in Q. For a line in U the defects are 0 and 2. For a line outside U both defects are at least 1. For a Lagrangian plane d(L)≥1 because U is nondegenerate. Thus d(L)+d(L⊥)≥2. Negative-degree subsheaves satisfy the inequality in its leading term; positive degree is impossible.</p>
+<p><strong>Audit status:</strong> this is a checked deduction under the stated hypotheses, not a theorem located in the literature or an independent peer review. Its correct stack formulation uses the strict-form rank-two stack as the second factor. It says nothing by itself about a virtual count.</p>
+<h3>The actual convention error</h3>
+<p>Gómez–Sols Remark 5.3 explicitly warns: “Note that the categories are not equivalent”. Its tensor isomorphisms can rescale the form. Strict isometries require the additional condition α=1. The paper constructs a coarse moduli space, which does not distinguish these stabilizer conventions. I did not preserve that distinction in the earlier stack and integration claims.</p>
+<p>At F=I_p⊗C², strict isometries form SL₂; the scalar-allowing convention has GL₂. At E=O⊗U⊕I_p⊗W, strict automorphisms form SL₂×SL₂, whereas the scalar-allowing ones are pairs (g_U,g_W)∈GL₂×GL₂ with det g_U=det g_W. Their dimensions are six and seven, respectively.</p>
+<p>Separately, Tanaka–Thomas fixes the isomorphism class of the determinant while retaining scalar automorphisms. That is not the same as choosing a determinant trivialization and requiring every morphism to preserve it. In particular, its pair-extraction rule cannot be transported to a bare strict-form stack without a comparison. Changing a stack, rigidifying scalars, and inserting a finite-center normalization are not interchangeable operations.</p>
+<h2>6. What is withdrawn or remains conditional</h2>
+<table><tr><th>Earlier assertion</th><th>Audited status</th></tr>
+<tr><td>The GS stability inequality reduces to Gieseker stability in rank two.</td><td>Verified against the source and saturation argument.</td></tr>
+<tr><td>The charge-two object splits in the strict-pair model.</td><td>The derivation survives with the explicit hypotheses and category above.</td></tr>
+<tr><td>The GS stack can be treated as the strict-pair stack, then assigned TT's count.</td><td>Incorrect convention identification; withdrawn.</td></tr>
+<tr><td>Using 30 as an input calibrated the proposed Sp(2) integration.</td><td>Unsupported. It did not test the integration rule.</td></tr>
+<tr><td>15/2 is evidence for a physical Sp(2) coefficient.</td><td>Set aside. The multiplication is arithmetic for an assumed measure, not a derived invariant.</td></tr>
+<tr><td>The smooth index comparison rules out the boundary prescription.</td><td>Withdrawn as a physical inference. No comparison of the relevant boundary obstruction theories was established.</td></tr>
+<tr><td>The illustrative equivariant ratio computed a physical correction.</td><td>It did not. It is only a diagnostic expression and supplies no numerical evidence.</td></tr>
+<tr><td>SU(2), c₂=2 equals 30 in the specified TT convention.</td><td>Reproduced above from the actual pair prescription and its K3 virtual comparison.</td></tr></table>
+<p>The same Joyce–Song procedure checks the rank-two zero-charge normalization: with m=χ(O(n)), the pair count is binomial(m,2)+m. Subtracting m²/2 and dividing by 2m yields 1/4. This is an SU(2) check only.</p>
+<p>The <a href="su2-joyce-song-audit.py">exact reproduction script</a> and <a href="su2-joyce-song-audit.json">results</a> verify both extractions, parity signs, zero-charge normalization and the missing-Higgs failure check. They test arithmetic, not the published geometric theorems. The earlier research reports have been marked as superseded where these convention and inference errors matter.</p>
+</html>

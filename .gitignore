@@ -1,0 +1,18 @@
+# Local copies of papers, paper extracts, scratch files and environments
+/work/*
+!/work/bu-charge-investigation.md
+!/work/duality-investigation.md
+!/work/k3-main.md
+!/work/strict-rank1-investigation.md
+!/work/bundle-model.py
+!/work/render-model.py
+
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.lake/
+*.olean
+*.ilean

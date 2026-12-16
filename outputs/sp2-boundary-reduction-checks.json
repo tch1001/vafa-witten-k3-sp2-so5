@@ -1,0 +1,14 @@
+{
+  "scope": "Local intrinsic Behrend weight, not an integrated Sp(2) VW coefficient.",
+  "potential_identity": "Tr(Z[X,Y]) = 2 det([x,y,z]) in the H,E,F basis",
+  "hessian_ranks": {
+    "vertex": 0,
+    "rank_one_point": 4
+  },
+  "critical_scheme_Behrend": -1,
+  "SL2_quotient_Behrend": 1,
+  "extra_trivial_Sp1_Higgs_stack_Behrend": 1,
+  "Sp2_split_boundary_Higgs_stack_Behrend": 1,
+  "SU2_charge_two_reference": "30",
+  "warning": "The reference 30 is from the established K3 formula, not derived from the local weight alone."
+}

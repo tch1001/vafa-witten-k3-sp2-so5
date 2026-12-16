@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sp(2)/SO(5) on K3: research findings</title>
+<style>body{max-width:900px;margin:48px auto;padding:0 24px;font:17px/1.65 Georgia,serif;color:#18212b;background:#fafaf7}h1,h2,h3{font-family:system-ui,sans-serif;line-height:1.25}h1{font-size:32px}h2{margin-top:36px;font-size:23px}h3{font-size:18px}a{color:#185e83}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid #cbd1d6;padding:10px;text-align:left}pre{white-space:pre-wrap;background:#eef1f2;padding:16px;font:15px/1.65 ui-monospace,monospace}.status{border-left:4px solid #b07a25;padding:12px 18px;background:#fff6e6}.small{font-size:14px;color:#48545e}@media print{body{margin:0;max-width:none;background:white}pre,table{break-inside:avoid}h2,h3{break-after:avoid}}</style>
+<h1>Sp(2)/SO(5) Vafa–Witten theory on K3</h1>
+<p class="small">Research pass completed 11 December 2026. Sources, deductions, conditional calculations, and unresolved questions are distinguished below.</p>
+<p class="status"><strong>Status:</strong> No partition function or new S-duality theorem has been established. This investigation supplies a precise global-form correction, an analysis of the classical localization locus, an explicit flux transform, and reproducible consistency checks. The main unresolved input is an independently defined and computed set of geometric coefficients.</p>
+
+<p><strong>Follow-up:</strong> <a href="sp2-coefficient-progress.html">SU(2) coefficient calibration and the low-charge Sp(2) reduction</a> supplies the next calculation. Full Sp(2) coefficients remain unresolved.</p>
+
+<p><strong>Latest continuation:</strong> <a href="sp2-hall-sector-research.html">zero-charge Hall calculation and boundary calibration audit</a>. This adds an explicit model value but does not establish the physical partition function.</p>
+<h2>1. The theory must be specified more precisely</h2>
+<p>Use compact Sp(2)=USp(4)=Spin(5), with complexification Sp(4,C). The dual theory is SO(5)<sub>+</sub>. SO(5)<sub>−</sub> is a distinct choice of allowed line operators/discrete theta angle; it is self-dual in this rank. The distinction cannot be absorbed by shifting the continuous theta angle by 2π. Both SO(5) theories have integral instanton number on a spin four-manifold, unlike the familiar SO(3) situation. These statements follow from <a href="https://arxiv.org/html/1305.0318">Aharony–Seiberg–Tachikawa, §§3 and 6</a>.</p>
+<p>For K3 let L=H²(X,Z), with its even unimodular intersection form, and v∈L/2L. Set q₂(v)=ṽ²/2 mod 2 for an integral lift ṽ. The two adjoint theories weight sectors respectively by 1 and (−1)<sup>q₂(v)</sup>. Here q₂ is a quadratic form, distinct from the expansion variable q=exp(2πiτ).</p>
+
+<h2>2. What can be deduced from the equations</h2>
+<p><strong>Classical statement, not a new novelty claim.</strong> Work on smooth compact hyperkähler K3, with its complex orientation and the usual real compact-gauge contour. Let (A,B,C) solve the unperturbed Vafa–Witten equations. The integrated square identity in <a href="https://arxiv.org/html/hep-th/9408074">Vafa–Witten, §2.4</a> has curvature term involving R and W⁺. Both vanish for this metric. Its remaining terms are nonnegative norms, forcing</p>
+<pre>F_A⁺ = 0,   ∇_A B = 0,   D_A C = 0,
+[C,B] = 0,   and the components of B commute.</pre>
+<p>K3 has a parallel basis ω₁,ω₂,ω₃ of self-dual two-forms. Write B=Σ bᵢωᵢ. Then D_A bᵢ=0. Thus b₁,b₂,b₃,C lie in the Lie algebra h_A of the stabilizer of A, and commute. If h_A=0 (an infinitesimally irreducible connection), B=C=0. This works for any compact semisimple gauge group; it is not specific to rank one.</p>
+<p><strong>Explicit exception.</strong> On the trivial Sp(2) bundle choose A=0 and commuting elements b₁,b₂,b₃,c in a Cartan subalgebra. Then B=Σ bᵢωᵢ and C=c solve the equations for arbitrary such constants. Setting the other scalar fields to zero is consistent. This already gives a noncompact family of solutions with nonzero extra fields. Gauge equivalence identifies some parameters, but does not eliminate their norms.</p>
+<p>A nontrivial version takes an ASD connection on a rank-two symplectic bundle E and uses E⊗C², with symplectic form ε_E⊗I₂. Its centralizer contains SO(2). A parallel generator T of that subgroup allows B=ωT, C=cT. This construction is conditional only on the existence of the chosen ASD E, and is an explicit substitution into the equations.</p>
+<p><strong>Consequence:</strong> an instanton interpretation on the irreducible locus does not justify dropping reducible strata or taking an ordinary Euler characteristic of the entire noncompact solution space. Regularization, compactification, and stabilizer weights matter.</p>
+
+<h2>3. Wu’s prediction and its normalization ambiguity</h2>
+<p><a href="https://arxiv.org/pdf/0802.2047">Wu, equations (4.7)–(4.13)</a>, proposes flux transformations but explicitly does not determine all normalization constants. The symmetric choice in (4.13), specialized to rank two and χ(K3)=24, gives</p>
+<pre>n_g = 2, r_long = r_short = 1,
+w_long = w_short = −12, w = −24,
+c = č = 72, s = š = 9/2.
+
+E(τ) = η(τ)¹² η(2τ)¹²,     Ẑ_v(τ) = E(τ) Z_v(τ).</pre>
+<p>These are a <strong>conditional normalization choice</strong>, not established values for Bu’s invariants. The usual modular weight in this convention is w/2=−12.</p>
+<p>The specialized sector prediction is</p>
+<pre>Ẑᶜ_u(−1/(2τ)) = 2⁻¹¹ Σ_v (−1)^(u·v) Ẑᵇ_v(τ).
+
+Ẑ_Sp(2) = Ẑᶜ_0/2,       Ẑ_SO(5)+ = Σ_v Ẑᵇ_v,
+Ẑ_Sp(2)(−1/(2τ)) = 2⁻¹² Ẑ_SO(5)+(τ).</pre>
+<p>The superscripts retain the C₂/B₂ root-data bookkeeping. Since η transforms by η(−1/z)=√(−iz)η(z),</p>
+<pre>E(−1/(2τ)) = 2⁶ τ¹² E(τ),
+Z_Sp(2)(−1/(2τ)) = 2⁻¹⁸ τ⁻¹² Z_SO(5)+(τ).</pre>
+<p>The final prefactor is therefore conditional on the symmetric normalization above. It is not legitimate to import a prefactor from SU(2)/SO(3). Under this choice the unhatted series have a q<sup>−9/2</sup> shift and change sign under τ→τ+1; their hatted counterparts are periodic.</p>
+
+<h2>4. Exact flux arithmetic</h2>
+<p><strong>Calculation in this research pass.</strong> The mod-two K3 quadratic space is of plus type and dimension 22. There are three quadratic classes: zero, nonzero q₂=0, and q₂=1. Their sizes are</p>
+<pre>N₀ = 1,
+N_even = 2²¹+2¹⁰−1 = 2,098,175,
+N_odd  = 2²¹−2¹⁰   = 2,096,128.</pre>
+<p>For functions constant on these classes, write z=(z₀,z_even,z_odd), where entries are values per sector, not class sums. The Fourier transform becomes</p>
+<pre>           [ 1   2098175   2096128 ]
+M = 1/2048 [ 1      1023     −1024 ] .
+           [ 1     −1025      1024 ]
+
+M² = I.</pre>
+<p>The class-constant assumption must be justified for a chosen invariant; otherwise the full 2²²-sector law applies. To derive the rows, use the quadratic Gauss sum Σ_v(−1)^(q₂(v)+u·v)=2¹¹(−1)^q₂(u), and subtract the zero vector from the even class. An independent enumeration of all 4,194,304 vectors in eleven hyperbolic planes reproduces every entry. Exact rational arithmetic verifies M²=I.</p>
+<p>In these variables the global functions are z₀/2 and z₀+N_even z_even+N_odd z_odd. This explains the normalized global factor 2⁻¹² directly.</p>
+
+<h2>5. Why imposing duality does not compute the invariants</h2>
+<p><strong>Constructive demonstration.</strong> Define the modular function</p>
+<pre>h(τ) = (η(τ)/η(2τ))²⁴.
+h(τ+1)=h(τ),       h(−1/(2τ))=4096/h(τ).</pre>
+<p>For any constant three-vector a and positive integer m, set</p>
+<pre>z_a,m(τ) = a h(τ)^m + M a (4096/h(τ))^m.</pre>
+<p>Then z_a,m is T-periodic and z_a,m(−1/(2τ))=M z_a,m(τ), simply because M²=I. Thus infinitely many formal functions satisfy the hatted covariance. They are <strong>not</strong> computed Vafa–Witten functions. Pole bounds reduce this freedom but require independent geometric input.</p>
+<p>For example, under the extra assumptions that the B₂ and C₂ sector functions are identified, that the three-class reduction holds, that the functions are holomorphic in the upper half-plane, and that their poles at both Γ₀(2) cusps have order at most three, the general Laurent-polynomial ansatz is</p>
+<pre>z(τ) = c + Σ_(m=1..3) [ a_m h(τ)^m + M a_m (4096/h(τ))^m ],
+Mc=c.</pre>
+<p>There are eleven free complex coefficients: three for each a_m and two for c, since M has a two-dimensional +1 eigenspace. This is a conditional finite reconstruction problem, not a uniquely selected answer. Independent leading coefficients would turn it into something testable.</p>
+<p>The companion Python script checks m=1,2,3 at four upper-half-plane points using 500 eta-product factors. Its largest scaled numerical discrepancy is below 10⁻¹². This checks the algebra and implementation, not S-duality of geometric invariants.</p>
+
+<h2>6. The mass-deformation route</h2>
+<p>Applying the nilpotent-orbit centralizer rules of <a href="https://arxiv.org/html/1506.03222">Bourget–Troost, §3</a> to the four-dimensional fundamental of Sp(4,C) gives:</p>
+<table><tr><th>Partition</th><th>Centralizer, up to its stated compact form</th><th>Massive vacua on R⁴</th></tr><tr><td>4</td><td>O(1)</td><td>1</td></tr><tr><td>2+1+1</td><td>O(1) × Sp(1)</td><td>2</td></tr><tr><td>2+2</td><td>O(2), identity component U(1)</td><td>0; massless branch</td></tr><tr><td>1+1+1+1</td><td>Sp(2)</td><td>3</td></tr></table>
+<p>The handoff’s six massive vacua plus a massless branch is consistent with the R⁴ semiclassical count. It does not establish six eta-function contributions on K3. On R³×S¹, disconnected centralizers and Wilson lines alter counts: <a href="https://arxiv.org/html/1511.03116">Bourget–Troost, §2.3, Table 3</a> gives ten massive vacua for Spin(5) and SO(5)₊, seven for SO(5)₋. Those compactified counts must not be substituted for the R⁴ count.</p>
+
+<h2>7. Literature findings and the actual gap</h2>
+<p><a href="https://arxiv.org/html/2503.20667v1#S6.SS5">Bu, §6.5</a> defines numerical and motivic invariants of self-dual Higgs complexes; §6.5.7 gives local constancy in stability on K3 and abelian surfaces. This is a definition and wall-crossing framework, not an explicit Sp(2)/SO(5) K3 duality computation. Its orthogonal construction uses O(n); passing to the oriented SO(5) problem and matching flux sectors and stabilizers is an additional task.</p>
+<p><strong>Two useful algebraic deductions.</strong> On K3, a Higgs field on an ordinary simple stable object E is an endomorphism because K_X is trivial. If End(E)=C, it is λ·id. The orthogonal/symplectic condition makes it skew-adjoint, hence λ=−λ and λ=0. Thus the Higgs field vanishes on this simple stable locus. This does not handle all principal-stable objects or strictly semistable strata.</p>
+<p>Also O(5,C)≅SO(5,C)×μ₂, with g↦((det g)g,det g). Since H¹(K3,Z₂)=0, there is no nontrivial determinant μ₂-torsor on K3. On the bundle locus the O(5) groupoid therefore differs from the oriented SO(5) groupoid by a Bμ₂ stabilizer factor, rather than new determinant sectors. The effect of that factor on Bu’s numerical integration convention still needs to be checked; no numerical factor of two is assumed here.</p>
+<p><a href="https://arxiv.org/abs/2512.24275">Bu’s subsequent proper-moduli-space paper</a>, published in 2026, supplies candidate compactifications by semistable orthosymplectic complexes. Properness alone does not identify the invariant with the physical Vafa–Witten partition function.</p>
+<p>Targeted searches covered Sp(2), Sp(4), USp, SO(5), B₂/C₂, non-simply-laced, orthosymplectic, K3 and Vafa–Witten combinations. The INSPIRE citation query returned seven citing records for Wu and three for Bu’s 2025 paper; these lists are incomplete indexes, not exhaustive literature certificates. No explicit compact-K3 Sp(2)/SO(5) generating series with an independent duality check was located. Novelty therefore remains <strong>plausible but unverified</strong>.</p>
+<p><a href="https://arxiv.org/html/1301.1977">Tan’s related 4d–2d construction</a> contains orthogonal/symplectic instanton relations on ALE spaces such as R⁴/Z_k. Those are relevant background but do not by themselves supply the desired compact-K3 coefficients.</p>
+
+<h2>8. Research decision</h2>
+<p>The useful next objective is an independent calculation of low-instanton coefficients for a specified orthosymplectic invariant, together with the matching to SO(5)₊ flux sectors. It requires fixing the compactification, treatment of reducibles, orientation/global-group factors, and normalization. The most concrete alternatives are (a) extracting coefficients from the orthosymplectic moduli construction, or (b) deriving the gravitational and flux-dependent contributions of all mass-deformed branches, including the U(1) branch.</p>
+<p>Do not label a modularly fitted eta-function expression a duality test. Do not label a Lean proof of such an identity a proof that its coefficients are Vafa–Witten invariants. The finite Fourier algebra and explicit eta identities are already suitable formalization targets; the geometric identification is the unresolved research content.</p>
+<p class="small">Companion artifacts: <a href="sp2-so5-checks.py">reproducible Python checks</a> · <a href="sp2-so5-checks.json">recorded results</a>. The script uses only the Python standard library and writes its JSON receipt alongside itself.</p>
+</html>

@@ -1,0 +1,85 @@
+{
+  "status": "Deformation-complex calculations only; no physical VW coefficient computed.",
+  "inputs": "Ext tables and map ranks are justified in the HTML derivation, not proved by this script.",
+  "cases": {
+    "rank_one_boundary": {
+      "A": [
+        4,
+        8,
+        4
+      ],
+      "B": [
+        1,
+        2,
+        3
+      ],
+      "map_ranks": [
+        1,
+        0,
+        0
+      ],
+      "fiber_cohomology": [
+        3,
+        8,
+        6,
+        3
+      ],
+      "Euler": -2
+    },
+    "rank_two_boundary": {
+      "A": [
+        12,
+        8,
+        12
+      ],
+      "B": [
+        6,
+        2,
+        4
+      ],
+      "map_ranks": [
+        6,
+        0,
+        1
+      ],
+      "fiber_cohomology": [
+        6,
+        8,
+        13,
+        3
+      ],
+      "Euler": 8
+    },
+    "mixed_block": {
+      "A": [
+        4,
+        0,
+        4
+      ],
+      "B": [
+        4,
+        0,
+        0
+      ],
+      "map_ranks": [
+        4,
+        0,
+        0
+      ],
+      "fiber_cohomology": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "Euler": 4
+    }
+  },
+  "mixed_representation_euler": "(a^2-b^2)^2",
+  "rank_one_fixed_determinant_dimensions": [
+    3,
+    8,
+    3,
+    0
+  ]
+}

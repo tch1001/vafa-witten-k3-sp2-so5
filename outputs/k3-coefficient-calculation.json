@@ -1,0 +1,98 @@
+{
+  "status": "No Sp(2) Vafa-Witten coefficient has been computed by this script.",
+  "conventions": "K3, k=c2(fundamental), q-shift removed; positive SU(2) normalization.",
+  "hilbert_scheme_euler": [
+    1,
+    24,
+    324,
+    3200,
+    25650,
+    176256,
+    1073720,
+    5930496,
+    30178575,
+    143184000,
+    639249300,
+    2705114880,
+    10914317934,
+    42189811200,
+    156883829400,
+    563116739584,
+    1956790259235,
+    6599620022400,
+    21651325216200,
+    69228721526400,
+    216108718571250,
+    659641645039360,
+    1971466420726656,
+    5776331152550400,
+    16610409114771900,
+    46925988716146176,
+    130362155499200220,
+    356418628326241024,
+    959788304511313500,
+    2547447689037081600,
+    6668597583531616856
+  ],
+  "su2_vw": {
+    "0": "1/4",
+    "1": "0",
+    "2": "30",
+    "3": "3200",
+    "4": "176337",
+    "5": "5930496",
+    "6": "143184800",
+    "7": "2705114880",
+    "8": "84379635225/2",
+    "9": "563116739584",
+    "10": "6599620066464",
+    "11": "69228721526400",
+    "12": "659641645307790"
+  },
+  "sp2_smooth_reducible_deformations": [
+    {
+      "k": 4,
+      "bundle": "F direct-sum O^2",
+      "h1_F": 0,
+      "su2_tangent_complex_dimension": 10,
+      "additional_tangent_complex_dimension": 0,
+      "stabilizer_complex_dimension": 3,
+      "h2_adjoint": 3,
+      "h1_adjoint": 10
+    },
+    {
+      "k": 5,
+      "bundle": "F direct-sum O^2",
+      "h1_F": 1,
+      "su2_tangent_complex_dimension": 14,
+      "additional_tangent_complex_dimension": 2,
+      "stabilizer_complex_dimension": 3,
+      "h2_adjoint": 3,
+      "h1_adjoint": 16
+    },
+    {
+      "k": 6,
+      "bundle": "F direct-sum O^2",
+      "h1_F": 2,
+      "su2_tangent_complex_dimension": 18,
+      "additional_tangent_complex_dimension": 4,
+      "stabilizer_complex_dimension": 3,
+      "h2_adjoint": 3,
+      "h1_adjoint": 22
+    },
+    {
+      "k": 7,
+      "bundle": "F direct-sum O^2",
+      "h1_F": 3,
+      "su2_tangent_complex_dimension": 22,
+      "additional_tangent_complex_dimension": 6,
+      "stabilizer_complex_dimension": 3,
+      "h2_adjoint": 3,
+      "h1_adjoint": 28
+    }
+  ],
+  "checks": {
+    "product_equals_divisor_sum_recurrence_through_degree": 30,
+    "su2_first_six_reference_values_match": true
+  }
+}

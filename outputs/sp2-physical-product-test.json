@@ -1,0 +1,55 @@
+{
+  "verdict": "Product and full surface deformation complexes fail the virtual-index comparison. The numerical value 15/2 is neither confirmed nor excluded.",
+  "index_comparison": [
+    {
+      "k": 2,
+      "full_surface_Euler": 8,
+      "product_surface_Euler": 4,
+      "difference": 4
+    },
+    {
+      "k": 3,
+      "full_surface_Euler": 2,
+      "product_surface_Euler": 0,
+      "difference": 2
+    },
+    {
+      "k": 4,
+      "full_surface_Euler": -4,
+      "product_surface_Euler": -4,
+      "difference": 0
+    },
+    {
+      "k": 5,
+      "full_surface_Euler": -10,
+      "product_surface_Euler": -8,
+      "difference": -2
+    },
+    {
+      "k": 6,
+      "full_surface_Euler": -16,
+      "product_surface_Euler": -12,
+      "difference": -4
+    },
+    {
+      "k": 7,
+      "full_surface_Euler": -22,
+      "product_surface_Euler": -16,
+      "difference": -6
+    }
+  ],
+  "omitted_root_weights": [
+    "a+b",
+    "a-b",
+    "-a+b",
+    "-a-b"
+  ],
+  "diagnostic_ratio": "(a^2-b^2)^2 / (((m+a)^2-b^2)*((m-a)^2-b^2))",
+  "diagnostic_limits_a_equals_c_m_b_equals_zero": {
+    "0": "0",
+    "1/2": "1/9",
+    "2": "16/9",
+    "3": "81/64"
+  },
+  "warning": "No physical integration contour, compactification comparison, or boundary residue was derived. The diagnostic ratio must not be treated as a correction to 15/2."
+}

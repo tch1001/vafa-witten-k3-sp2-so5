@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sp(2) charge-two boundary: deformation calculation</title>
+<style>body{max-width:940px;margin:48px auto;padding:0 24px;font:17px/1.65 Georgia,serif;color:#18212b;background:#fafaf7}h1,h2{font-family:system-ui,sans-serif;line-height:1.25}h2{margin-top:36px;font-size:23px}a{color:#185e83}pre{white-space:pre-wrap;background:#eef1f2;padding:16px;font:15px/1.65 ui-monospace,monospace}.status{border-left:4px solid #b07a25;padding:12px 18px;background:#fff6e6}table{border-collapse:collapse;width:100%}td,th{padding:8px;text-align:left;border-bottom:1px solid #ccc}</style>
+<h1>Sp(2) charge-two boundary: an explicit deformation calculation</h1>
+<p class="status"><strong>Superseding source audit:</strong> see <a href="su2-reproduction-and-sp2-audit.html">the audit and direct SU(2) reproduction</a>. Earlier stack identifications conflated scalar-allowing tensor morphisms with strict isometries; the physical index inference is withdrawn. The value 15/2 is set aside. Historical calculations below are not an established physical Sp(2) count.</p>
+<p>11 December 2026. Continuation of the <a href="sp2-compactification-audit.html">compactification audit</a>. Here Sp(2) means USp(4), with complexification Sp(4,C).</p>
+<p class="status"><strong>Status:</strong> this note derives deformation-complex data for one boundary family, including four mixed obstruction-target directions. It does not compute its VW localization weight, classify the full charge-two locus, or determine a physical Sp(2) coefficient. All new calculations below are our derivations, rather than formulas quoted from the cited papers.</p>
+<h2>1. Boundary and complex</h2>
+<p>Let S be a projective K3, p∈S, I=I<sub>p</sub>, and U,W two-dimensional symplectic vector spaces. Put E=(O⊗U)⊕(I⊗W), with the alternating form induced from O⊗(U⊕W). This has c₂(E)=2. On a Picard-rank-one K3 its Gómez–Sols semistability was checked in the preceding note. The notation I⊗W means two direct-sum copies of I. In contrast, I² below always means the <em>ideal product</em>, of colength three.</p>
+<p><a href="https://arxiv.org/html/2103.04117">Franco, §3</a> defines the symplectic deformation complex as the shifted cone</p>
+<pre>Δ = Cone(A → B)[−1],
+A = R𝓗om(E,E),
+B = LΛ²(DE) = R𝓗om(LΛ²E,O),    DE=R𝓗om(E,O),
+δ = (1−θ) ∘ (1⊗φ_ad).</pre>
+<p>His results identify H¹ of its derived global sections with first-order deformations and give H² as an obstruction target. They do not identify this entire complex with a VW perfect obstruction theory. That distinction becomes essential below.</p>
+<h2>2. Derived exterior powers and Ext groups</h2>
+<p>Locally I=(x,y) has resolution R→R², with differential (−y,x). Its derived exterior square is the Koszul complex with cohomology k(p) in degree zero. Its derived symmetric square is the presentation complex for the ideal product I². Consequently, up to harmless one-dimensional factors at p,</p>
+<pre>LΛ²I ≃ k(p),       LSym²I ≃ I²,
+LΛ²E ≃ O⊗Λ²U ⊕ I⊗(U⊗W)
+        ⊕ I²⊗Λ²W ⊕ k(p)⊗Sym²W.</pre>
+<p>The basic global Ext dimensions follow from 0→I→O→k(p)→0, the colength-three sequence for I², Serre duality, and Ext¹(I,I)=T<sub>p</sub>S.</p>
+<table><tr><th>RHom</th><th>h⁰</th><th>h¹</th><th>h²</th></tr>
+<tr><td>(O,O)</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>(I,O)</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>(O,I)</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>(I,I)</td><td>1</td><td>2</td><td>1</td></tr>
+<tr><td>(I²,O)</td><td>1</td><td>2</td><td>0</td></tr>
+<tr><td>(k(p),O)</td><td>0</td><td>0</td><td>1</td></tr></table>
+<p>Thus Hⁱ(A) has dimensions (12,8,12), and Hⁱ(B) has dimensions (6,2,4), for i=0,1,2.</p>
+<h2>3. The map, not just its Euler characteristic</h2>
+<p>The ranks of δ on cohomology are (6,0,1). In degree zero, varying the two diagonal alternating forms and the cross pairing gives surjectivity; its kernel is sp(U)⊕sp(W), of dimension six.</p>
+<p>In degree one, the source is T<sub>p</sub>S⊗End(W), while the target is a two-dimensional trivial representation of Sp(W). Equivariance kills the trace-free summand. The trace summand describes moving p while preserving the displayed alternating pair, so it also lies in the kernel.</p>
+<p>In degree two, Serre duality identifies the dual map with H⁰(LΛ²E)→Hom(E,E). The three-dimensional torsion summand k(p)⊗Sym²W maps to zero because the endomorphism sheaf is torsion-free. The O⊗Λ²U summand has nonzero image. Hence the rank is one.</p>
+<p>The long exact sequence therefore gives</p>
+<pre>(h⁰Δ,h¹Δ,h²Δ,h³Δ) = (6,8,13,3).
+χ(Δ) = 6−8+13−3 = 8.</pre>
+<p>This agrees with the K-theoretic Riemann–Roch value 20−6c₂(E)=8. That agreement alone would not determine the individual groups or the maps.</p>
+<h2>4. Isolating the mixed term</h2>
+<p>Write F=I⊗W. The cross component of A→B is</p>
+<pre>R𝓗om(O⊗U,F) ⊕ R𝓗om(F,O⊗U)
+             → R𝓗om((O⊗U)⊗F,O).</pre>
+<p>The map from the second summand is an isomorphism, using the nondegenerate form on U. It can be cancelled in the homotopy fiber, even though the form on F degenerates at p. The resulting mixed complex is F⊗U*, with U*≅U. Thus, after derived global sections,</p>
+<pre>Δ_mixed ≃ RΓ(I)⊗(U⊗W),
+Hⁱ(Δ_mixed) = 0 for i≠2,
+H²(Δ_mixed) ≅ U⊗W ≅ C⁴.</pre>
+<p>This is more information than a dimension count: it identifies the stabilizer representation. If the maximal-torus weights of U and W are ±a and ±b, its equivariant Euler polynomial is</p>
+<pre>e(U⊗W) = (a+b)(a−b)(−a+b)(−a−b)
+         = (a²−b²)².</pre>
+<p class="status">This polynomial is a representation-theoretic result, <strong>not an established multiplicative VW correction</strong>. A localization formula would still need a compatible obstruction theory, Higgs extension, moving/fixed decomposition, integration prescription and treatment of stabilizers. The variables a,b are torus parameters, not instanton charges.</p>
+<h2>5. Mandatory rank-one calibration</h2>
+<p>For the rank-two sheaf F=I⊗W alone, the same calculation gives A dimensions (4,8,4), B dimensions (1,2,3), and map ranks (1,0,0). Therefore</p>
+<pre>H•(Δ_F):                  (3,8,6,3),
+Ext•(F,F)_0, fixed det.:   (3,8,3,0).</pre>
+<p>Both have the correct first-order tangent dimension eight, and both Euler characteristics equal −2. But they are not quasi-isomorphic. Franco's displayed obstruction target contains extra higher-degree data relative to the familiar fixed-determinant sheaf complex. This is compatible with its stated role as an obstruction target; it need not be a minimal obstruction space. It does not prove that a suitable perfect obstruction theory cannot exist.</p>
+<p>The full rank-four calculation splits into the trivial Sp(1) block (3,0,3,0), the rank-one boundary block (3,8,6,3), and the mixed term (0,0,4,0). These sum to (6,8,13,3), providing a second check.</p>
+<h2>6. Consequence for the coefficient calculation</h2>
+<p><strong>Subsequent progress:</strong> the <a href="sp2-boundary-reduction.html">SU(2)-calibrated reduction</a> proves a local classical splitting and computes intrinsic Higgs-stack Behrend weight +1. The four mixed obstruction-target directions do not impose independent local equations. This does not yet supply a global VW integration prescription.</p>
+<p>Multiplying the known positive-convention SU(2) charge-two coefficient 30 by the trivial-sector Hall weight 1/4 would give 15/2. That multiplication has no justification here: the cross complex is nonzero, the 30 counts a whole rank-one moduli problem rather than this single family, and the Hall weight is not yet identified with the physical compact-K3 prescription. <strong>15/2 is not a proposed Sp(2) coefficient.</strong></p>
+<p>The immediate missing construction is a numerical counting theory for the degenerating symplectic/Higgs pairs that recovers the familiar SU(2) count and explains how the extra higher-degree terms enter or disappear. Dimensions of an obstruction target do not determine its obstruction map or a virtual cycle. Even after that construction, one must classify and integrate the other charge-two strata. This calculation resolves the mixed deformation data at the chosen boundary, not those outstanding steps.</p>
+<p>The <a href="sp2-charge-two-checks.py">reproducible arithmetic checks</a> and <a href="sp2-charge-two-checks.json">results</a> verify the long-exact-sequence dimensions, Euler characteristics, block sum and character polynomial. The script takes the mathematically derived Ext tables and map ranks as inputs; it does not independently prove the geometry or compute a physical invariant.</p>
+<p>Sources: <a href="https://arxiv.org/html/2103.04117">Franco, Deformation theory of orthogonal and symplectic sheaves</a>; <a href="https://arxiv.org/abs/math/0103150">Gómez–Sols, Stable tensors and moduli space of orthogonal sheaves</a>; <a href="https://arxiv.org/abs/1702.08488">Tanaka–Thomas, Vafa–Witten invariants for projective surfaces II: semistable case</a>. The K3 convention and earlier withdrawn model values are documented in the preceding reports.</p>
+</html>

@@ -1,0 +1,27 @@
+{
+  "status": "Audit and algebraic boundary geometry; not VW coefficients.",
+  "rank_one_provisional_model": {
+    "old_ansatz_per_K3": "-6",
+    "direct_weighted_flag_model_per_point": "-3/4",
+    "direct_weighted_flag_model_per_K3": "-18",
+    "physical_SU2_charge_one": "0",
+    "conclusion": "Earlier -6 and -9/4 are withdrawn as evidence for physical coefficients; model compatibility unresolved."
+  },
+  "symplectic_sheaf_example": {
+    "E": "O^2 direct-sum I_p^2",
+    "rank": 4,
+    "c2": 2,
+    "condition": "Gomez-Sols symplectic semistability on a Picard-rank-one K3",
+    "underlying_Gieseker_semistable": false,
+    "finite_field": "F_3",
+    "isotropic_lines_checked": 40,
+    "isotropic_planes_checked": 40,
+    "defect_counts": {
+      "rank_1_total_defect_2": 8,
+      "rank_1_total_defect_3": 32,
+      "rank_2_total_defect_2": 16,
+      "rank_2_total_defect_4": 24
+    },
+    "warning": "Finite-field enumeration checks the linear algebra; the report supplies the characteristic-zero proof."
+  }
+}
