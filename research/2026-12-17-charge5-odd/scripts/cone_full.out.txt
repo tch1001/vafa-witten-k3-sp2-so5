@@ -1,0 +1,7 @@
+coefficient field: ZZ/32003
+ambient dim 17, scheme dim 13, codim 4
+components of the chart: 1
+   dim 13, degree 26: ideal(y2*g1-2*y1*g2-y3*g3,x2*g1-2*x1*g2-x3*g3,g3*a22*b11-g3*a21*b12-g3*a12*b21+g3*a11*b22-2*x2*y1+2*x1*y2,g2*a22*b11-g2*a21*b12-g2*a12*b21+g2*a11*b22-x3*y2+x2*y3,g1*a22*b11-g1*a21*b12-g1*a12*b21+g1*a11*b22-2*x3*y1+2*x1*y3,g1*a12*b11-g1*a11*b12+2*g2*a12*b21+g3*a22*b21-2*g2*a11*b22-g3*a21*b22+x3*y2-x2*y3,x3*y1*a12*b11-x1*y3*a12*b11-16001*x3*y2*a22*b11+16001*x2*y3*a22*b11-x3*y1*a11*b12+x1*y3*a11*b12+16001*x3*y2*a21*b12-16001*x2*y3*a21*b12-16001*x3*y2*a12*b21+16001*x2*y3*a12*b21+x2*y1*a22*b21-x1*y2*a22*b21+16001*x3*y2*a11*b22-16001*x2*y3*a11*b22-x2*y1*a21*b22+x1*y2*a21*b22)
+radical? true
+   cone component: support dim 13, multiplicity 1, support ideal(y2*g1-2*y1*g2-y3*g3,x2*g1-2*x1*g2-x3*g3,g3*a22*b11-g3*a21*b12-g3*a12*b21+g3*a11*b22-2*x2*y1+2*x1*y2,g2*a22*b11-g2*a21*b12-g2*a12*b21+g2*a11*b22-x3*y2+x2*y3,g1*a22*b11-g1*a21*b12-g1*a12*b21+g1*a11*b22-2*x3*y1+2*x1*y3,g1*a12*b11-g1*a11*b12+2*g2*a12*b21+g3*a22*b21-2*g2*a11*b22-g3*a21*b22+x3*y2-x2*y3,x3*y1*a12*b11-x1*y3*a12*b11-16001*x3*y2*a22*b11+16001*x2*y3*a22*b11-x3*y1*a11*b12+x1*y3*a11*b12+16001*x3*y2*a21*b12-16001*x2*y3*a21*b12-16001*x3*y2*a12*b21+16001*x2*y3*a12*b21+x2*y1*a22*b21-x1*y2*a22*b21+16001*x3*y2*a11*b22-16001*x2*y3*a11*b22-x2*y1*a21*b22+x1*y2*a21*b22)
+cpu .470904

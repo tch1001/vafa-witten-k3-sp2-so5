@@ -1,0 +1,13 @@
+load "conelib.m2"; load "model.m2";
+kk = if #scriptCommandLine > 1 then ZZ/(value scriptCommandLine#1) else ZZ/32003;
+<< "coefficient field: ZZ/" << char kk << endl;
+R = modelRing kk; J = modelIdeal R;
+<< "ambient dim " << numgens R << ", scheme dim " << dim J << ", codim " << codim J << endl;
+mp = minimalPrimes J;
+<< "components of the chart: " << #mp << endl;
+scan(mp, P -> << "   dim " << dim P << ", degree " << degree P << ": " << toString P << endl);
+<< "radical? " << (radical J == J) << endl;
+t0 = cpuTime();
+cd = coneData J;
+scan(cd, d -> << "   cone component: support dim " << d#0 << ", multiplicity " << d#1 << ", support " << toString d#2 << endl);
+<< "cpu " << cpuTime() - t0 << endl;

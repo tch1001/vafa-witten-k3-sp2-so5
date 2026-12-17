@@ -1,0 +1,15 @@
+type A, line with c != 0, T != 0 (expect smooth x quadric... weight 2): dim 13, degree 2, linear forms 3, other generators of degrees {2}, quadric of rank 4
+type A, K = W (x) u, c != 0, T = 0 (weight 3: cubic): dim 13, degree 3, linear forms 3, other generators of degrees {3}
+type A, Lagrangian L, c = 0, T != 0 (weight 3): dim 13, degree 5, linear forms 1, other generators of degrees {2, 2, 2, 2, 2}
+type A, nilpotent type, c = 0, T null (weight 3): dim 13, degree 5, linear forms 1, other generators of degrees {2, 2, 2, 2, 2}
+type A, S' (x) P, rank-one I (weight 4 by hand): dim 13, degree 10, linear forms 0, other generators of degrees {2, 2, 2, 2, 2, 2}
+type C, C0: i = v2 (x) rho, rho of rank 2 (weight 1): dim 13, degree 1, linear forms 4, other generators of degrees {}
+type C, F1 (weight 1): dim 13, degree 1, linear forms 4, other generators of degrees {}
+type C, F0: rank-one I, Phi invertible (weight 2): dim 13, degree 2, linear forms 3, other generators of degrees {2}, quadric of rank 4
+type C, S_0 + (non-locally-free S_--): i = v2 (x) phi (x) w, phi not isotropic (weight 2): dim 13, degree 2, linear forms 3, other generators of degrees {2}, quadric of rank 4
+defect on E_{p,w} at p, fixed point (G = E11): dim 13, degree 1, linear forms 4, other generators of degrees {}
+defect on E_{p,w} at p, general point: dim 13, degree 1, linear forms 4, other generators of degrees {}
+defect on E_{p,w} at q != p, general point: dim 13, degree 1, linear forms 4, other generators of degrees {}
+defect on E_{p,w} at q != p, c = 0: dim 13, degree 1, linear forms 4, other generators of degrees {}
+two points, both defects of rank one: dim 13, degree 2, linear forms 3, other generators of degrees {2}, quadric of rank 4
+two points, one defect of rank one: dim 13, degree 1, linear forms 4, other generators of degrees {}

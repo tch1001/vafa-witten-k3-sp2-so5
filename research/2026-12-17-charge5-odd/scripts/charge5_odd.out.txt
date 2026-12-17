@@ -1,0 +1,75 @@
+1. Finite-field counts over S_0 (x) P, primes [3, 5, 7, 11, 13, 17, 19, 23]
+   [ok] one defect (charge 4): counts are polynomials in p (eighth prime reproduced), no pole at q = 1
+        class 00000: limit 1    weight 1
+        class 00001: limit 2    weight 2
+        total: 3 at weight 1, 5 with the weights; one-flag objects contribute 0
+   [ok] two defects at two points: counts are polynomials in p (eighth prime reproduced), no pole at q = 1
+        class 00000: limit 0    weight 1
+        class 00001: limit 4    weight 1
+        class 00010: limit 8    weight 2
+        total: 12 at weight 1, 20 with the weights; one-flag objects contribute 8
+   [ok] two defects at one point, Q = k^2: counts are polynomials in p (eighth prime reproduced), no pole at q = 1
+        class 00110: limit 1/2  weight 4
+        class 01000: limit 0    weight 2
+        class 11000: limit 0    weight 2
+        class 11010: limit 1    weight 3
+        class 11100: limit 2    weight 3
+        total: 7/2 at weight 1, 11 with the weights; one-flag objects contribute 2
+   [ok] two defects at one point, Q curvilinear (per direction): counts are polynomials in p (eighth prime reproduced), no pole at q = 1
+        class 00111: limit 3    weight 2
+        class 01000: limit 1    weight 1
+        class 01100: limit 1    weight 1
+        class 11000: limit 0    weight 1
+        class 11001: limit 0    weight 2
+        class 11011: limit 0    weight 2
+        class 11100: limit 0    weight 1
+        class 11101: limit 0    weight 2
+        total: 5 at weight 1, 8 with the weights; one-flag objects contribute 2
+   [ok] one defect: 3 per point at weight 1 (1 + 2), 5 with weight 2 on the rank-one defects
+   [ok] two points: 12 per pair at weight 1, 20 with the weights
+   [ok] one point: 7/2 + 2*5 = 27/2 at weight 1, 11 + 2*8 = 27 with the weights
+
+2. Charge 4 (class v_0 + v_-): bundles S_0 + S, and one defect on S_0 (x) P
+   [ok] rule weights: 276 + 24*5 = 396
+   [ok] weight 1 everywhere: 276 + 24*3 = 348
+   [ok] bundle closure only: e(M_10) = 324
+
+3. Charge 5 (class 2 v_-)
+   [ok] M(v_--): 13248 + 1224 = 14472 not locally free, 11178 locally free
+   [ok] stable sheaves of class 2v_-: 176904 - 2*52326 - 4*324 = 70956
+   [ok] slope-stable bundles (all symplectic): 70956 - 48 - 22356 = 48552
+        stratum                                            weight 1       rule
+        slope-stable bundles                                  48552      48552
+        S_0 + S_--, both bundles                              11178      11178
+        S_1 + S_2, both bundles, distinct                     37950      37950
+        S (x) P and its self-extensions, S a bundle             621        690
+        one defect on S_0 + S                                 26496      26496
+        one defect on the unstable bundles E_{p,w}             1128       1128
+        two defects on S_0 (x) P at two points                 3312       5520
+        two defects on S_0 (x) P at one point                   324        648
+        total                                                129561     132162
+   [ok] charge 5 odd: 129561 at weight 1, 132162 with the rule weights
+   [ok] orthogonal sums add up to e(M(v_--)) + C(324,2) = 77976
+   [ok] strictly semistable part is uniform: 324*(1/4 + 4/2) + C(48,2)*3 = 4113
+
+4. Bridge (solver of the shift-fit note)
+        shift 6, odd(4) = 324, even(5) = 129408: odd(5) predicted 131019
+        shift 6, odd(4) = 324, even(5) = 128256: odd(5) predicted 129867
+        shift 6, odd(4) = 348, even(5) = 129408: odd(5) predicted 132555
+        shift 6, odd(4) = 348, even(5) = 128256: odd(5) predicted 131403
+        shift 6, odd(4) = 396, even(5) = 129408: odd(5) predicted 135627
+        shift 6, odd(4) = 396, even(5) = 128256: odd(5) predicted 134475
+   [ok] shift 6 predicts 131019 from odd(4) = 324 and even(5) = 129408
+   [ok] shift 6 predicts 135627 from the rule values 396 and 129408; the rule count is 132162, 3465 short
+   [ok] shift 6 predicts 131403 from the weight-1 values 348 and 128256; the weight-1 count is 129561, 1842 short
+   [ok] neither count equals any shift-6 prediction
+        with odd(5) supplied as data:
+        rule                                 s=6 fails | s=25/4 fails | s=13/2 fits, 1 free | s=7 fits, 2 free
+        weight 1                             s=6 fails | s=25/4 fails | s=13/2 fits, 1 free | s=7 fits, 2 free
+        odd(4) = 324, rule at charge 5       s=6 fails | s=25/4 fails | s=13/2 fits, 1 free | s=7 fits, 2 free
+        odd(4) = 324, weight 1 at charge 5   s=6 fails | s=25/4 fails | s=13/2 fits, 1 free | s=7 fits, 2 free
+   [ok] every reading fails at shifts 6 and 25/4
+
+21 checks, 0 failed
+a_odd(4) = 396 (rule), 348 (weight 1), 324 (bundle closure)
+a_odd(5) = 132162 (rule), 129561 (weight 1)

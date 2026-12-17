@@ -1,0 +1,7 @@
+coefficient field: ZZ/32003
+quadric cone in 3 variables, expect 0: Eu = 0, polar multiplicities {2, 2}  (.0584924 s)
+quadric cone in 4 variables, expect 2: Eu = 2, polar multiplicities {2, 2, 2}  (.103751 s)
+quadric cone in 5 variables, expect 0: Eu = 0, polar multiplicities {2, 2, 2, 2}  (.150094 s)
+cone over P1 x P2, expect 2: Eu = 2, polar multiplicities {3, 4, 3, 0}  (.222852 s)
+3x3 determinant, expect 3: Eu = 3, polar multiplicities {3, 6, 12, 12, 6, 0, 0, 0}  (10.9973 s)
+Z_T = {rank N <= 1, lambda N = 0}, hand value 3: Eu = 3, polar multiplicities {5, 10, 12, 8, 4, 0}  (12.2929 s)
