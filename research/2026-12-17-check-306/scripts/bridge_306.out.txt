@@ -1,0 +1,37 @@
+bridge code: shift_scan.py (Dec 16 shift derivation)
+================================================================================================
+Shift 9/2: every charge-4 number is fixed by the data through charge 2
+   X_3 = 119/4, a_even(4) = 1035/8, a_odd(4) = 1059/8, odd - even = 3
+   a_even(4) = (732) X_0 + (72) X_1 + (2) X_2 + (12) eps
+   [ok] at 9/2 the bridge needs a_even(4) = 1035/8, and it does not depend on kappa or on X_3
+   [ok] a_even(4) = 306 is inconsistent with shift 9/2
+   306 at shift 9/2 would need, changing one input alone:  X_2 = 1533/16 (rule: 15/2)  or  X_0 = 97/244 (rule: 5/32)
+================================================================================================
+Shift 5: one free number, a_even(4) and X_3 are tied
+   a_even(4) = (-15) X_0 + (3/4) X_2 + (1/32) X_3 - (32) kappa + (1023/32) eps
+   [ok] a_even(4) = 306 is consistent with shift 5 on its own
+   with 306:  X_3 = 9943,  a_odd(4) = 322,  odd - even = 16
+   [ok] then X_3 = 32 * 306 + 151 = 9943 (not 2400) and a_odd(4) = 322
+   [ok] 306 together with X_3 = 2400 is inconsistent with shift 5
+   [ok] shift 5 with X_3 = 2400 needs a_even(4) = 2249/32
+================================================================================================
+Shift 11/2 and 6: charge 4 is no longer predicted
+   s = 11/2: with X_3 = 2400 the bridge leaves 2 free numbers; a_even(4) is free; with 306 imposed: consistent, 1 left
+   [ok] s = 11/2: 306 and 2400 are compatible, as inputs
+      adding strict rule, a_odd(4) = -5838: consistent, 0 free left, X_4 = -182035455/32
+      adding bundles only, a_odd(4) = 276: consistent, 0 free left, X_4 = 18308097/32
+   s = 6: with X_3 = 2400 the bridge leaves 3 free numbers; a_even(4) is free; with 306 imposed: consistent, 2 left
+   [ok] s = 6: 306 and 2400 are compatible, as inputs
+      adding strict rule, a_odd(4) = -5838: consistent, 1 free left, X_4 = free
+      adding bundles only, a_odd(4) = 276: consistent, 1 free left, X_4 = free
+================================================================================================
+Other ways of counting the even class (none is the repo's rule), and what each would mean
+   repo rule                      a_even(4) = 306   shift 9/2: inconsistent  shift 5: X_3 = 9943
+   stable pairs with weight 1/2   a_even(4) = 168   shift 9/2: inconsistent  shift 5: X_3 = 5527
+   coarse Sym^2                   a_even(4) = 300   shift 9/2: inconsistent  shift 5: X_3 = 9751
+   Hilb^2                         a_even(4) = 324   shift 9/2: inconsistent  shift 5: X_3 = 10519
+   trivial symmetry only          a_even(4) = 24    shift 9/2: inconsistent  shift 5: X_3 = 919
+================================================================================================
+ALL 8 CHECKS PASSED.
+306 rules out shift 9/2 on the even class alone; shift 5 would need X_3 = 9943;
+the rule's 2400 and 306 can stand together only from shift 11/2 up, where the bridge does not predict them.

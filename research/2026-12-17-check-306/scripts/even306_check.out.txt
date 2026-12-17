@@ -1,0 +1,112 @@
+================================================================================================
+A. Riemann-Roch bookkeeping on K3 (chi(O) = 2, bundles with c_1 = 0: chi = 2 rank - c_2)
+   [ok] chi(V) = 2, V self-dual so h^0(V) >= 1: there is always a section
+   [ok] chi(Lambda^2 V) = -4, so h^1 = 4 + 2 h^0 (moduli of dimension 4 where there are no Higgs fields)
+   c_2(V) = 6, even flux:  (c_2 G_plus, c_2 G_minus) in []            (c_2 G_N, colength) in []
+   c_2(V) = 6, odd  flux:  (c_2 G_plus, c_2 G_minus) in [(6, 6)]      (c_2 G_N, colength) in [(6, 0)]
+   c_2(V) = 8, even flux:  (c_2 G_plus, c_2 G_minus) in [(8, 8)]      (c_2 G_N, colength) in [(8, 0)]
+   c_2(V) = 8, odd  flux:  (c_2 G_plus, c_2 G_minus) in [(6, 10)]     (c_2 G_N, colength) in [(6, 1)]
+   [ok] charge 3: nothing in the even class, one type (6,6) in the odd class (the repo's statement)
+   [ok] charge 4, even class: only (8,8) and the extension type (8, colength 0)
+   [ok] charge 4, odd class: only (6,10) and the extension type (6, colength 1)
+   [ok] even class: no bundle with c_2 = 0, 2, 4, 6, so no sheaves with point defects at charge 4 (unlike the odd class)
+   [ok] odd class for contrast: the charge-3 bundle plus two defect points reaches c_2 = 8
+   [ok] dim M(G) = c_2(G) - 6: a point at 6, a surface at 8, a fourfold at 10
+   [ok] for v = H on a quartic: c_2(End_0 S) = 4 c_2 - H^2 = 8
+   [ok] its Mukai vector is (2, H, 1): primitive, square H^2 - 2*2*1 = 0, so M is a K3 surface, e(M) = 24
+   [ok] stable: Lambda^2 V = W + G_plus + G_minus, chi = 0 - 2 - 2, h^0 = 0, tangent space of dimension 4
+   [ok] split: Lambda^2(O^2 + G) = O + G^2 + G, chi = 2 - 6, h^0 = h^2 = 1, h^1 = 6 = dim(P (x) T) + dim T
+================================================================================================
+B. Model 1 (bundle side): critical locus of f = z (p1 ^ p2) on so(P) x P x P, group O(P), over F_p
+   action of m in O(P):  z -> det(m) z,  p_i -> det(m) m p_i   (the element (m, det m) of SO(5))
+   [ok] p =  3, split       form: |O(P)(F_p)| = 2(p - 1) = 4
+   [ok] p =  3, anisotropic form: |O(P)(F_p)| = 2(p + 1) = 8
+   p =  3: masses  stable 8   non-split 4   split 9/8   |  flag masses  0  4  3/2
+   [ok] p =  3: Hessian ranks: 2 at stable and non-split points (smooth, dim 3 of 5), 4 on the Higgs line, 0 at the origin
+   [ok] p =  3: flags: none on stable points, exactly one on every non-split point, two on split points (split form only)
+   [ok] p =  3: stabilisers: order 2 at stable points (the residual mu_2), trivial at non-split points, SO(P) on the Higgs line, O(P) at the origin
+   [ok] p =  5, split       form: |O(P)(F_p)| = 2(p - 1) = 8
+   [ok] p =  5, anisotropic form: |O(P)(F_p)| = 2(p + 1) = 12
+   p =  5: masses  stable 24   non-split 6   split 25/24   |  flag masses  0  6  5/4
+   [ok] p =  5: Hessian ranks: 2 at stable and non-split points (smooth, dim 3 of 5), 4 on the Higgs line, 0 at the origin
+   [ok] p =  5: flags: none on stable points, exactly one on every non-split point, two on split points (split form only)
+   [ok] p =  5: stabilisers: order 2 at stable points (the residual mu_2), trivial at non-split points, SO(P) on the Higgs line, O(P) at the origin
+   [ok] p =  7, split       form: |O(P)(F_p)| = 2(p - 1) = 12
+   [ok] p =  7, anisotropic form: |O(P)(F_p)| = 2(p + 1) = 16
+   p =  7: masses  stable 48   non-split 8   split 49/48   |  flag masses  0  8  7/6
+   [ok] p =  7: Hessian ranks: 2 at stable and non-split points (smooth, dim 3 of 5), 4 on the Higgs line, 0 at the origin
+   [ok] p =  7: flags: none on stable points, exactly one on every non-split point, two on split points (split form only)
+   [ok] p =  7: stabilisers: order 2 at stable points (the residual mu_2), trivial at non-split points, SO(P) on the Higgs line, O(P) at the origin
+   [ok] p = 11, split       form: |O(P)(F_p)| = 2(p - 1) = 20
+   [ok] p = 11, anisotropic form: |O(P)(F_p)| = 2(p + 1) = 24
+   p = 11: masses  stable 120   non-split 12   split 121/120   |  flag masses  0  12  11/10
+   [ok] p = 11: Hessian ranks: 2 at stable and non-split points (smooth, dim 3 of 5), 4 on the Higgs line, 0 at the origin
+   [ok] p = 11: flags: none on stable points, exactly one on every non-split point, two on split points (split form only)
+   [ok] p = 13, split       form: |O(P)(F_p)| = 2(p - 1) = 24
+   [ok] p = 13, anisotropic form: |O(P)(F_p)| = 2(p + 1) = 28
+   p = 13: masses  stable 168   non-split 14   split 169/168   |  flag masses  0  14  13/12
+   [ok] p = 13: Hessian ranks: 2 at stable and non-split points (smooth, dim 3 of 5), 4 on the Higgs line, 0 at the origin
+   [ok] p = 13: flags: none on stable points, exactly one on every non-split point, two on split points (split form only)
+   fitted from p = 3, 5, 7, 11 (per centre of mass, i.e. per point G of M):
+      stable points        F0 = -1 + q^2
+      non-split points     F0 = 1 + q        F1 = 1 + q
+      split points         F0 = (q^2)/(q^2 - 1)   F1 = (q)/(q - 1)
+   [ok] the fits are  q^2 - 1,  q + 1,  q + 1,  q^2/(q^2-1),  q/(q-1)
+   [ok] the fits predict the independent count at p = 13
+   Milnor fibre {z (p1 ^ p2) = 1}: point counts [(2, 6), (3, 48), (5, 480), (7, 2016), (11, 13200), (13, 26208)]
+      interpolating polynomial: q - q^2 - q^3 + q^4,  value at q = 1: 0
+   [ok] Milnor fibre at the origin has Euler number 0 (polynomial q^4 - q^3 - q^2 + q)
+   Behrend weight of the quotient stack: nu = (-1)^(dim O_2) (-1)^(5+2) (1 - e(Milnor fibre)).
+      Morse-Bott point with Hessian rank r: e(Milnor fibre) = e(S^(r-1)), so nu = (-1)^r.
+      nu = {'stable': '1', 'nonsplit': '1', 'splitz': '1', 'split0': '1'}
+   [ok] all intrinsic weights are +1 on the three strata
+================================================================================================
+C. Model 2 (spinor side): rank-2 quadratic space U, commuting self-adjoint A, B, skew Phi commuting with both
+   = orthogonal length-two sheaves on the affine plane, with Higgs field.  Group O(U), both forms.
+   p = 3: F0 masses {'pair_rational': '36', 'pair_conjugate': '36', 'nonsplit': '36', 'split': '81/8'}
+          F1 masses {'pair_rational': '0', 'pair_conjugate': '0', 'nonsplit': '36', 'split': '27/2'}
+   [ok] p = 3: pairs of distinct points: mass 1 each: 36 rational pairs + 36 conjugate pairs = p^4 - p^2, no flags
+   [ok] p = 3: per point of the plane the punctual strata agree with model 1 (non-split, split, and their flags)
+   [ok] p = 3: pairs per centre of mass agree with model 1 (p^2 - 1)
+   p = 5: F0 masses {'pair_rational': '300', 'pair_conjugate': '300', 'nonsplit': '150', 'split': '625/24'}
+          F1 masses {'pair_rational': '0', 'pair_conjugate': '0', 'nonsplit': '150', 'split': '125/4'}
+   [ok] p = 5: pairs of distinct points: mass 1 each: 300 rational pairs + 300 conjugate pairs = p^4 - p^2, no flags
+   [ok] p = 5: per point of the plane the punctual strata agree with model 1 (non-split, split, and their flags)
+   [ok] p = 5: pairs per centre of mass agree with model 1 (p^2 - 1)
+   p = 7: F0 masses {'pair_rational': '1176', 'pair_conjugate': '1176', 'nonsplit': '392', 'split': '2401/48'}
+          F1 masses {'pair_rational': '0', 'pair_conjugate': '0', 'nonsplit': '392', 'split': '343/6'}
+   [ok] p = 7: pairs of distinct points: mass 1 each: 1176 rational pairs + 1176 conjugate pairs = p^4 - p^2, no flags
+   [ok] p = 7: per point of the plane the punctual strata agree with model 1 (non-split, split, and their flags)
+   [ok] p = 7: pairs per centre of mass agree with model 1 (p^2 - 1)
+================================================================================================
+D. Calibration: the same counting with SL_2 (strict Sp(1) at charge two).  Expected total 30 on K3.
+   p = 3: F0 {'pair_rational': '6', 'pair_conjugate': '3', 'nonsplit': '4', 'split': '9/8'}   F1 {'pair_rational': '12', 'pair_conjugate': '0', 'nonsplit': '4', 'split': '3/2'}
+   [ok] p = 3: rational pair: q/(q-1) with two flags; conjugate pair: q/(q+1) with none; non-split: 1 with one flag; split: q^2/(q^2-1) with flag mass q/(q-1)
+   p = 5: F0 {'pair_rational': '15', 'pair_conjugate': '10', 'nonsplit': '6', 'split': '25/24'}   F1 {'pair_rational': '30', 'pair_conjugate': '0', 'nonsplit': '6', 'split': '5/4'}
+   [ok] p = 5: rational pair: q/(q-1) with two flags; conjugate pair: q/(q+1) with none; non-split: 1 with one flag; split: q^2/(q^2-1) with flag mass q/(q-1)
+   p = 7: F0 {'pair_rational': '28', 'pair_conjugate': '21', 'nonsplit': '8', 'split': '49/48'}   F1 {'pair_rational': '56', 'pair_conjugate': '0', 'nonsplit': '8', 'split': '7/6'}
+   [ok] p = 7: rational pair: q/(q-1) with two flags; conjugate pair: q/(q+1) with none; non-split: 1 with one flag; split: q^2/(q^2-1) with flag mass q/(q-1)
+================================================================================================
+E. Assembly on a surface M with e(M) = 24
+   e(M) = 24,  e(pairs of distinct points) = 276 + 0 = 276,  e(P(T_M)) = 48
+   [ok] e(Sym^2 M minus diagonal) = 276, e(P(T_M)) = 48, e(M) = 24
+   stable pairs      : 276
+   non-split         : e(P(T_M)) * (1 - 1/2) = 24
+   split             : e(M) * lim [q^2/(q^2-1) - q/(2(q-1))] = e(M) * 1/4 = 6
+   a_even(4) = 276 + 24 + 6 = 306
+   [ok] the three terms are 276, 24, 6 and the total is 306
+   calibration (SL_2): pairs 0 + non-split 24 + split 6 = 30   (repo and Vafa-Witten: 30)
+   [ok] SL_2 calibration returns 30, the strict Sp(1) value at charge two
+   universal form:  a_even(4) = e(e-1)/2 + (5/4) e   for a surface with Euler number e
+   [ok] e(e-1)/2 + 5e/4 at e = 24 is 306
+   other conventions, for comparison only (none of them is the repo's rule):
+      repo rule ([B mu_2] = 1)                             306
+      stable pairs divided by their mu_2 (orbifold count)  168
+      Euler number of the coarse space Sym^2 M             300
+      Euler number of the resolution Hilb^2 M              324
+      bundles with trivial symmetry only                   24
+   shift 9/2 needs 1035/8 = 129.375, shift 5 with X_3 = 2400 needs 2249/32 = 70.281
+   [ok] no listed convention gives 1035/8 or 2249/32
+   weight on a stable pair that would give 1035/8 with the diagonal terms kept: 265/736
+================================================================================================
+ALL 56 CHECKS PASSED in 2 s.   a_even(4) = 276 + 24 + 6 = 306

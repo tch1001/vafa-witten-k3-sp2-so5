@@ -1,0 +1,68 @@
+================================================================================================
+1. Brute-force groupoid counts of the defect strata, both forms of O(2), from the definition of d(L)
+   p = 3, split       type i  : objects 14312, with l1 equality 1512, with l2 equality 1512, fixed 171, unstable 158
+   [ok] p = 3, split, type (i): counts agree with the closed forms
+   p = 3, split       type ii : objects 9630, with l1 equality 990, with l2 equality 990, fixed 117, unstable 54
+   [ok] p = 3, split, type (ii): counts agree with the closed forms
+   p = 3, split       type iii: objects 1170, with l1 equality 130, with l2 equality 130, fixed 14, unstable 26
+   [ok] p = 3, split, type (iii): counts agree with the closed forms
+   p = 3, anisotropic type i  : objects 14472, with l1 equality 0, with l2 equality 0, fixed 169, unstable 0
+   [ok] p = 3, anisotropic, type (i): counts agree with the closed forms
+   p = 3, anisotropic type ii : objects 9684, with l1 equality 0, with l2 equality 0, fixed 117, unstable 0
+   [ok] p = 3, anisotropic, type (ii): counts agree with the closed forms
+   p = 3, anisotropic type iii: objects 1196, with l1 equality 0, with l2 equality 0, fixed 14, unstable 0
+   [ok] p = 3, anisotropic, type (iii): counts agree with the closed forms
+   p = 5, split       type i  : objects 608376, with l1 equality 24312, with l2 equality 24312, fixed 963, unstable 622
+   [ok] p = 5, split, type (i): counts agree with the closed forms
+   p = 5, split       type ii : objects 487100, with l1 equality 19100, with l2 equality 19100, fixed 775, unstable 250
+   [ok] p = 5, split, type (ii): counts agree with the closed forms
+   p = 5, split       type iii: objects 20212, with l1 equality 868, with l2 equality 868, fixed 32, unstable 62
+   [ok] p = 5, split, type (iii): counts agree with the closed forms
+   p = 5, anisotropic type i  : objects 609000, with l1 equality 0, with l2 equality 0, fixed 961, unstable 0
+   [ok] p = 5, anisotropic, type (i): counts agree with the closed forms
+   p = 5, anisotropic type ii : objects 487350, with l1 equality 0, with l2 equality 0, fixed 775, unstable 0
+   [ok] p = 5, anisotropic, type (ii): counts agree with the closed forms
+   p = 5, anisotropic type iii: objects 20274, with l1 equality 0, with l2 equality 0, fixed 32, unstable 0
+   [ok] p = 5, anisotropic, type (iii): counts agree with the closed forms
+   p = 7, split       type i  : objects 7840752, with l1 equality 160752, with l2 equality 160752, fixed 3251, unstable 1598
+   [ok] p = 7, split, type (i): counts agree with the closed forms
+   p = 7, split       type iii: objects 139878, with l1 equality 3078, with l2 equality 3078, fixed 58, unstable 114
+   [ok] p = 7, split, type (iii): counts agree with the closed forms
+   p = 7, anisotropic type i  : objects 7842352, with l1 equality 0, with l2 equality 0, fixed 3249, unstable 0
+   [ok] p = 7, anisotropic, type (i): counts agree with the closed forms
+   p = 7, anisotropic type iii: objects 139992, with l1 equality 0, with l2 equality 0, fixed 58, unstable 0
+   [ok] p = 7, anisotropic, type (iii): counts agree with the closed forms
+================================================================================================
+2. Euler numbers per base point (q -> 1)
+   objects mod O(2):  lim [ N_split / (2(q-1)) + N_aniso / (2(q+1)) ] = N_split'(1)/2 + N_aniso(1)/4
+   object-flag pairs: lim [ 2 N_eq / (2(q-1)) ] = N_eq'(1)
+   [ok] type (i): the split counts vanish at q = 1 (free torus action)
+   type i  : torus quotient 58, reflection-fixed 8, objects (58 + 8)/2 = 33, flags 26
+   [ok] type (ii): the split counts vanish at q = 1 (free torus action)
+   type ii : torus quotient 15, reflection-fixed 1, objects (15 + 1)/2 = 8, flags 7
+   [ok] type (iii): the split counts vanish at q = 1 (free torus action)
+   type iii: torus quotient 21, reflection-fixed 3, objects (21 + 3)/2 = 12, flags 9
+   [ok] the six stratum numbers are 58, 26, 15, 7, 21, 9 (as in the note, now from independent code)
+   [ok] the reflection-fixed numbers are 8, 1, 3 (hand-derived in the note, machine-checked here)
+================================================================================================
+3. Two of the Behrend weights, as far as arithmetic goes
+   tangent space of Quot: cyclic Q: 10 - 2 + 4 = 12 = dim Quot;  Q = k_p^2: 10 - 4 + 8 = 14 > 12
+   [ok] cyclic defect points are smooth points of Quot (dim 12), so the stack weight is (-1)^11 = -1
+   [ok] a smooth (1,1) section of P^2 x P^1 has q^2 + 2q + 1 points, Euler number 4
+   Euler obstruction at the vertex of the Segre cone: 6 - 4 = 2;  stack weight (-1)^(dim O_2) * 2 = -2
+   [ok] this reproduces the weight -2 used for type (iii) (if the Quot chart is the whole local model there)
+================================================================================================
+4. Assembly, with the pieces this script does not reach taken from the note
+   bundles           324 - 48 = 276          (taken from the note)
+   cyclic defects    A = -[276 (33 - 26/2) + 48 (8 - 7/2)] = -5736
+   repeated point    B = -2 * 24 (12 - 9/2) = -360
+   fixed vertices    C = -18                  (taken from the note, not checked)
+   a_odd(4) = 276 + (-5736) + (-360) + (-18) = -5838
+   [ok] A = -5736, B = -360, and with the note's 276 and -18 the total is -5838
+   odd - even = -5838 - 306 = -6144      (the duality bridge wants 3 at shift 9/2 and 16 at shift 5)
+   with an unknown weight w on the 48 limit points instead of -2: odd - even = -6144 + 48 (w + 2)
+================================================================================================
+ALL 25 CHECKS PASSED in 43 s.
+Reached by script: the nine stratum numbers, A and B given the weights -1 and -2.
+Not reached: the bundle count 276, the fixed-point term C, the weight at the 48 limit points,
+and whether the Quot chart is the whole local model (the weights themselves).
