@@ -1,0 +1,23 @@
+ok   x^2 = h starts q^-1 - 24 + 276 q - 2048 q^2 + 11202 q^3
+ok   t starts q^-1 + 0 + 4372 q
+ok   shift 6, rule: D(5) = 64 D(4) + 459 = 6219
+ok   shift 6, weight 1: D(5) = 64 D(4) + 459 = 3147
+ok   shift 6, bundle closure: D(5) = 64 D(4) + 459 = 1611
+
+ok   shift 13/2, rule: D(6) predicted = 456918 (quoted by the last note: 456918)
+       D(7) = 76552993/4, D(8) = 534025362
+ok   shift 13/2, weight 1: D(6) predicted = 232518 (quoted by the last note: 232518)
+       D(7) = 47543233/4, D(8) = 396944802
+ok   shift 7, rule: D(6) predicted = 336056 (quoted by the last note: 336056)
+       D(7) = 34085310, D(8) = 1653660124
+ok   shift 7, weight 1: D(6) predicted = 159608 (quoted by the last note: 159608)
+       D(7) = 17678430, D(8) = 996305596
+
+shift 13/2: D(6) = 12 D(5) + 4330 D(4) + 139992 D(3)
+ok     linear form reproduces rule
+ok     linear form reproduces weight 1
+shift 7: D(6) = 64 D(5) + 1836 D(4) + -4096 D(3)
+ok     linear form reproduces rule
+ok     linear form reproduces weight 1
+
+0 failed

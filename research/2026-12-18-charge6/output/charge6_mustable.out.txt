@@ -1,0 +1,70 @@
+
+A: odd flux class, charge 4, class (2, 1), n = 1
+   R2_0^1 + R2_1^1              e(T) =       276  fibre e =    0  sigma =   0   b_2i = []
+   R2_0^2 + pt^1                e(T) =        24  fibre e =    1  sigma =   1   b_2i = [1]
+ok   odd charge 4 (primitive): no slope-stable bundle; e-sum = e(K3) = 24 and sigma-sum = L(1) = 24
+
+B: even flux class, charge 4, class (2, 0), n = 1
+   R2_0^2                       e(T) =        24  fibre e =    1  sigma =   1   b_2i = [1]
+   R2_0^1,1                     e(T) =       276  fibre e =    0  sigma =   0   b_2i = []
+ok   even charge 4 (class 2 w_0, not primitive): e-sum = 24, sigma-sum = 24
+
+C: even flux class, charge 5, class (2, 1), n = 5
+   R2_0^1 + R2_1^1              e(T) =     49152  fibre e =    2  sigma =   0   b_2i = [1, 1]
+   R2_0^2 + pt^1                e(T) =       576  fibre e =    5  sigma =   1   b_2i = [1, 1, 2, 1]
+   R2_0^1,1 + pt^1              e(T) =      6624  fibre e =    4  sigma =   0   b_2i = [1, 2, 1]
+   e(U) = e(K3^[5]) - e-sum = 48576;  L(5) - sigma-sum = 48576
+ok   even charge 5 (primitive): slope-stable bundles 48,576 (earlier note) from the e-sum
+ok   even charge 5: Lefschetz count gives the same 48,576 (all are symplectic at charge 5)
+
+D: odd flux class, charge 5, class (2, 2), n = 5
+   R2_1^2                       e(T) =       276  fibre e =    2  sigma =   2   b_2i = [1, 0, 1]
+   R2_1^1,1                     e(T) =     37950  fibre e =    2  sigma =   0   b_2i = [1, 1]
+   R2_0^1 + R2_2^1              e(T) =     11178  fibre e =    2  sigma =   0   b_2i = [1, 1]
+   R2_0^1 + R2_1^1 + pt^1       e(T) =      6624  fibre e =    4  sigma =   0   b_2i = [1, 2, 1]
+   R2_0^2 + pt^2                e(T) =        24  fibre e =    8  sigma =   2   b_2i = [1, 1, 3, 2, 1]
+   R2_0^2 + pt^1,1              e(T) =       276  fibre e =    8  sigma =   0   b_2i = [1, 2, 3, 2]
+   e(U) = e(K3^[5]) - e-sum = 48552;  L(5) - sigma-sum = 48552
+ok   odd charge 5 (class 2 v_1, NOT primitive): e-sum reproduces the earlier 48,552 slope-stable bundles
+ok   odd charge 5 (not primitive): Lefschetz count also gives 48,552
+
+E: odd flux class, charge 6, class (2, 3), n = 9
+   R4_2^1 + pt^1                e(T) =   1165248  fibre e =    4  sigma =   0   b_2i = [1, 1, 1, 1]
+   R2_1^1 + R2_2^1              e(T) =   3085128  fibre e =    4  sigma =   0   b_2i = [1, 1, 1, 1]
+   R2_1^2 + pt^1                e(T) =      6624  fibre e =    9  sigma =   1   b_2i = [1, 1, 2, 2, 2, 1]
+   R2_1^1,1 + pt^1              e(T) =    910800  fibre e =   12  sigma =   0   b_2i = [1, 2, 3, 4, 2]
+   R2_0^1 + R2_3^1              e(T) =    177400  fibre e =    4  sigma =   0   b_2i = [1, 1, 1, 1]
+   R2_0^1 + R2_2^1 + pt^1       e(T) =    268272  fibre e =   12  sigma =   0   b_2i = [1, 2, 3, 4, 2]
+   R2_0^1 + R2_1^1 + pt^2       e(T) =      6624  fibre e =   24  sigma =   0   b_2i = [1, 2, 4, 6, 6, 4, 1]
+   R2_0^1 + R2_1^1 + pt^1,1     e(T) =     76176  fibre e =   32  sigma =   0   b_2i = [1, 3, 6, 10, 9, 3]
+   R2_0^2 + pt^3                e(T) =        24  fibre e =   34  sigma =   4   b_2i = [1, 1, 3, 4, 7, 7, 7, 3, 1]
+   R2_0^2 + pt^2,1              e(T) =       552  fibre e =   48  sigma =   2   b_2i = [1, 2, 5, 8, 12, 11, 7, 2]
+   R2_0^2 + pt^1,1,1            e(T) =      2024  fibre e =   56  sigma =   0   b_2i = [1, 3, 7, 13, 16, 12, 4]
+   n = 9, e(K3^[9]) = 143184000, L(9) = 5373952
+   boundary e-sum = 34656848, boundary sigma-sum = 7824
+   slope-stable locally free sheaves e(U)      = 108527152
+   self-dual ones e(U^fix) = L(9) - sigma-sum  = 5366128
+   orthogonal ones (rigid (x) rigid)            = 523776
+   slope-stable SYMPLECTIC bundles, charge 6   = 4842352
+
+F: even flux class, charge 6, class (2, 2), n = 9
+   R4_1^1 + pt^1                e(T) =   1165824  fibre e =    4  sigma =   0   b_2i = [1, 1, 1, 1]
+   R2_1^2                       e(T) =      2048  fibre e =    3  sigma =   3   b_2i = [1, 0, 1, 0, 1]
+   R2_1^1,1                     e(T) =   2096128  fibre e =    4  sigma =   0   b_2i = [1, 1, 1, 1]
+   R2_0^1 + R2_2^1              e(T) =   1165824  fibre e =    4  sigma =   0   b_2i = [1, 1, 1, 1]
+   R2_0^1 + R2_1^1 + pt^1       e(T) =   1179648  fibre e =   12  sigma =   0   b_2i = [1, 2, 3, 4, 2]
+   R2_0^2 + pt^2                e(T) =       576  fibre e =   22  sigma =   4   b_2i = [1, 1, 3, 3, 6, 4, 3, 1]
+   R2_0^2 + pt^1,1              e(T) =      6624  fibre e =   24  sigma =   0   b_2i = [1, 2, 4, 6, 6, 4, 1]
+   R2_0^1,1 + pt^2              e(T) =      6624  fibre e =   24  sigma =   0   b_2i = [1, 2, 4, 6, 6, 4, 1]
+   R2_0^1,1 + pt^1,1            e(T) =     76176  fibre e =   32  sigma =   0   b_2i = [1, 3, 6, 10, 9, 3]
+   n = 9, e(K3^[9]) = 143184000, L(9) = 5373952
+   boundary e-sum = 34641280, boundary sigma-sum = 8448
+   slope-stable locally free sheaves e(U)      = 108542720
+   self-dual ones e(U^fix) = L(9) - sigma-sum  = 5365504
+   orthogonal ones (rigid (x) rigid)            = 523776
+   slope-stable SYMPLECTIC bundles, charge 6   = 4841728
+ok   orthogonal count: 2^19 - 2^9 = 523,776
+
+odd minus even, slope-stable symplectic bundles at charge 6: 624
+
+0 failed

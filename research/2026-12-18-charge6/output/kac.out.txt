@@ -1,0 +1,9 @@
+ok   Jordan quiver, d=1..4: A = q
+ok   one vertex no loops, d=1: 1; d=2: 0
+ok   Kronecker, d=(1,1): q+1
+ok   Kronecker, d=(2,2): q+1 (imaginary root)
+ok   Kronecker, d=(1,2): 1 (real root)
+ok   four parallel edges, d=(1,1): q^3+q^2+q+1
+ok   doubled triangle with loops (0,4,1), d=(1,1,1): q^5 (q+1)^2 (q^2+2)
+ok   two loops, d=2: q^5+q^3
+0 failed
