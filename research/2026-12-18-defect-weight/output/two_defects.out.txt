@@ -1,0 +1,46 @@
+== A. local T1 of the pair, and framing directions ==
+SP(1), quotient k^2 (E = m V):  local T1 = 8,  framing directions = 0,  sum = 8
+SP(1), cyclic quotient R/(x^2,y):  local T1 = 6,  framing directions = 2,  sum = 8
+SP(2), quotient k^2, plane of normals not isotropic (e1*, e2*):  local T1 = 8,  framing directions = 4,  sum = 12
+SP(2), quotient k^2, plane of normals isotropic (e1*, e3*):  local T1 = 12,  framing directions = 3,  sum = 15
+SP(2), cyclic quotient R/(x^2,y):  local T1 = 6,  framing directions = 6,  sum = 12
+local T1 + framing directions = framed T1 of monad_complex.py (8, 8; 12, 15, 12)   PASS
+
+== B. framed charts for SP(2), two defects (before dividing by GL(2), dimension of the bundles 12 + 4 = 16) ==
+cyclic quotient R/(x^2,y):  B1 = E_21, i = (e1*, 0), Om = 0
+   tangent cone: dimension 16 in 19 variables, degree 1, generators of degree {1, 1, 1}
+   a linear space of dimension 16: smooth point of the 16-dimensional space.  PASS
+quotient k^2, plane not isotropic:  B = 0, i = (e1*, e2*), Om = 0
+   tangent cone: dimension 16 in 19 variables, degree 1, generators of degree {1, 1, 1}
+   a linear space of dimension 16: smooth point.  PASS
+quotient k^2, plane isotropic:  B = 0, i = (e1*, e3*), Om = 0
+   tangent cone: dimension 16 in 19 variables, degree 5, generators of degree {2, 2, 2, 2, 2}
+   tangent cone has codimension 3, degree 5, resolution
+       0 1 2 3
+total: 1 5 5 1
+    0: 1 . . .
+    1: . 5 5 .
+    2: . . . 1
+   prime, codimension 3, degree 5, five quadrics, Betti numbers 1,5,5,1: the cone over Gr(2,5) times C^9.  PASS
+
+slice {X x Y = z T, T.X = T.Y = 0} in C^10: dim 7, degree 5, prime true, Betti {1, 5, 5, 1}
+Plucker ideal of Gr(2,5):                      dim 7, degree 5, Betti {1, 5, 5, 1}
+image of the Plucker ideal under an explicit linear change of coordinates equals the slice ideal: true
+singular locus of the slice: ideal(z,T3,T2,T1,Y3,Y2,Y1,X3,X2,X1)
+normal cone of the slice:
+   component: support dim 7, multiplicity 1
+   one component of multiplicity 1, so the Behrend function at the vertex is (-1)^7 times the Euler obstruction.  PASS
+
+tangent cone of the full framed equations at the isotropic point: Betti {1, 5, 5, 1}, degree 5, codim 3
+full framed scheme near the isotropic point: dim 16
+
+== C. cyclic quotients whose second covector is not zero modulo the first ==
+cyclic, second covector e2* (plane not isotropic):  B1 = E_21, i = (e1*, e2*)
+   tangent cone: dimension 16 in 19 variables, degree 1, generators of degree {1, 1, 1}
+cyclic, second covector e3* (plane isotropic):  B1 = E_21, i = (e1*, e3*)
+   tangent cone: dimension 16 in 19 variables, degree 1, generators of degree {1, 1, 1}
+   both tangent cones are linear of dimension 16: every cyclic point checked is smooth.  PASS
+
+real	0m3.192s
+user	0m3.966s
+sys	0m0.113s

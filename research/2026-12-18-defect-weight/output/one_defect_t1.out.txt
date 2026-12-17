@@ -1,0 +1,48 @@
+== SP(n): rank 2n, alternating form ==
+SP(1)
+   rank 2, form alternating, lambda = {0, 1}, lambda isotropic: true
+   T1 (pair, local) = 3   [of which form-only: 0]   annihilated by the maximal ideal: true
+   Ext^1(E,E) = 3, Ext^2(E,E) = 0, Ext^1(F,R) = 1, Ext^2(F,R) = 1
+   T2 = 1,  T3 = 1,  T1 - T2 + T3 = 3
+SP(2)
+   rank 4, form alternating, lambda = {0, 0, 0, 1}, lambda isotropic: true
+   T1 (pair, local) = 3   [of which form-only: 0]   annihilated by the maximal ideal: true
+   Ext^1(E,E) = 5, Ext^2(E,E) = 0, Ext^1(F,R) = 3, Ext^2(F,R) = 1
+   T2 = 1,  T3 = 1,  T1 - T2 + T3 = 3
+SP(3)
+   rank 6, form alternating, lambda = {0, 0, 0, 0, 0, 1}, lambda isotropic: true
+   T1 (pair, local) = 3   [of which form-only: 0]   annihilated by the maximal ideal: true
+   Ext^1(E,E) = 7, Ext^2(E,E) = 0, Ext^1(F,R) = 5, Ext^2(F,R) = 1
+   T2 = 1,  T3 = 1,  T1 - T2 + T3 = 3
+SP(2), another covector
+   rank 4, form alternating, lambda = {1, 2, 3, 5}, lambda isotropic: true
+   T1 (pair, local) = 3   [of which form-only: 0]   annihilated by the maximal ideal: true
+   Ext^1(E,E) = 5, Ext^2(E,E) = 0, Ext^1(F,R) = 3, Ext^2(F,R) = 1
+   T2 = 1,  T3 = 1,  T1 - T2 + T3 = 3
+
+== SO(N): symmetric form, single length-one defect (a half-charge defect) ==
+SO(3), covector not isotropic
+   rank 3, form symmetric, lambda = {1, 0, 1}, lambda isotropic: false
+   T1 (pair, local) = 2   [of which form-only: 0]   annihilated by the maximal ideal: true
+   Ext^1(E,E) = 4, Ext^2(E,E) = 0, Ext^1(F,R) = 5, Ext^2(F,R) = 0
+   T2 = 3,  T3 = 0,  T1 - T2 + T3 = -1
+SO(3), covector isotropic
+   rank 3, form symmetric, lambda = {0, 0, 1}, lambda isotropic: true
+   T1 (pair, local) = 3   [of which form-only: 1]   annihilated by the maximal ideal: true
+   Ext^1(E,E) = 4, Ext^2(E,E) = 0, Ext^1(F,R) = 5, Ext^2(F,R) = 0
+   T2 = 3,  T3 = 0,  T1 - T2 + T3 = 0
+SO(5), covector not isotropic
+   rank 5, form symmetric, lambda = {1, 0, 0, 0, 1}, lambda isotropic: false
+   T1 (pair, local) = 2   [of which form-only: 0]   annihilated by the maximal ideal: true
+   Ext^1(E,E) = 6, Ext^2(E,E) = 0, Ext^1(F,R) = 7, Ext^2(F,R) = 0
+   T2 = 3,  T3 = 0,  T1 - T2 + T3 = -1
+SO(5), covector isotropic
+   rank 5, form symmetric, lambda = {0, 0, 0, 0, 1}, lambda isotropic: true
+   T1 (pair, local) = 3   [of which form-only: 1]   annihilated by the maximal ideal: true
+   Ext^1(E,E) = 6, Ext^2(E,E) = 0, Ext^1(F,R) = 7, Ext^2(F,R) = 0
+   T2 = 3,  T3 = 0,  T1 - T2 + T3 = 0
+
+== checks ==
+SP(n), n = 1,2,3: T1 = 3, T2 = 1, T3 = 1, no form-only deformations   PASS
+SP(n): Ext^1(E,E) = 2n+1, so 2n-2 sheaf directions do not carry the form   PASS
+SO(N), length-one defect: the only sheaf directions that carry the form move the point (no smoothing)   PASS

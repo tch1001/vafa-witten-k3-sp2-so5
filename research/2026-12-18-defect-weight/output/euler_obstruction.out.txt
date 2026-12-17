@@ -1,0 +1,28 @@
+== Euler obstruction of the cone over Gr(2,5) ==
+q = 2: 2-planes in F_q^5: 155,  those on which the form vanishes: 75
+  PASS  q = 2: count of Gr(2,5) is 1+q+2q^2+2q^3+2q^4+q^5+q^6
+  PASS  q = 2: count of the hyperplane section is 1+q+2q^2+2q^3+q^4+q^5
+q = 3: 2-planes in F_q^5: 1210,  those on which the form vanishes: 400
+  PASS  q = 3: count of Gr(2,5) is 1+q+2q^2+2q^3+2q^4+q^5+q^6
+  PASS  q = 3: count of the hyperplane section is 1+q+2q^2+2q^3+q^4+q^5
+q = 5: 2-planes in F_q^5: 20306,  those on which the form vanishes: 4056
+  PASS  q = 5: count of Gr(2,5) is 1+q+2q^2+2q^3+2q^4+q^5+q^6
+  PASS  q = 5: count of the hyperplane section is 1+q+2q^2+2q^3+q^4+q^5
+chi(Gr(2,5)) = 10, chi(general hyperplane section) = 8, Euler obstruction at the vertex = 2
+  PASS  Euler obstruction of the cone over Gr(2,5) at its vertex is 2
+  PASS  q = 2: complex link count is q^4 + q^6 (two cells, Euler number 2)
+  PASS  q = 3: complex link count is q^4 + q^6 (two cells, Euler number 2)
+  PASS  q = 5: complex link count is q^4 + q^6 (two cells, Euler number 2)
+
+== tally: two defects at one point of a stable SP(n) bundle, the rule's own Behrend weights ==
+SP(1): cyclic 4 x 1, planes not isotropic 1 x 1, isotropic planes 0 x 2:  weight-1 total 5,  Behrend-weighted total 5
+  PASS  SP(1) = SU(2): 5 either way
+SP(2): cyclic 8 x 1, planes not isotropic 2 x 1, isotropic planes 4 x 2:  weight-1 total 14,  Behrend-weighted total 18
+  PASS  SP(2): weight-1 total 14 (the earlier notes' count)
+  PASS  SP(2): Behrend-weighted total 18
+prod (1-q^m)^-4               : [1, 4, 14, 40, 105]
+prod (1-q^m)^-4 (1-q^2m)^-4   : [1, 4, 18, 56, 175]
+  PASS  weight-1 local series starts 1, 4, 14, 40
+  PASS  the simplest product matching 1, 4, 18 is prod (1-q^m)^-4 (1-q^2m)^-4, next term 56 (a guess, one coefficient)
+
+15 checks, all passed

@@ -1,0 +1,65 @@
+== A. One defect (k = 1): tangent-obstruction complex of the monad model ==
+   SP(1):  at the defect sheaf (Omega = 0) (T0,T1,T2,T3) = (0, 4, 1, 1);  at a bundle (Omega = 1): (0, 4, 0, 0)
+   PASS  SP(1) one defect: framed T1 = 2n+2 = 4 = 3 local + 1 framing, T2 = T3 = 1
+   PASS  SP(1) bundle of charge 1: T1 = 2n+2, T2 = T3 = 0 (same T1: the space is smooth across the defect divisor)
+   SP(2):  at the defect sheaf (Omega = 0) (T0,T1,T2,T3) = (0, 6, 1, 1);  at a bundle (Omega = 1): (0, 6, 0, 0)
+   PASS  SP(2) one defect: framed T1 = 2n+2 = 6 = 3 local + 3 framing, T2 = T3 = 1
+   PASS  SP(2) bundle of charge 1: T1 = 2n+2, T2 = T3 = 0 (same T1: the space is smooth across the defect divisor)
+   SP(3):  at the defect sheaf (Omega = 0) (T0,T1,T2,T3) = (0, 8, 1, 1);  at a bundle (Omega = 1): (0, 8, 0, 0)
+   PASS  SP(3) one defect: framed T1 = 2n+2 = 8 = 3 local + 5 framing, T2 = T3 = 1
+   PASS  SP(3) bundle of charge 1: T1 = 2n+2, T2 = T3 = 0 (same T1: the space is smooth across the defect divisor)
+   SP(4):  at the defect sheaf (Omega = 0) (T0,T1,T2,T3) = (0, 10, 1, 1);  at a bundle (Omega = 1): (0, 10, 0, 0)
+   PASS  SP(4) one defect: framed T1 = 2n+2 = 10 = 3 local + 7 framing, T2 = T3 = 1
+   PASS  SP(4) bundle of charge 1: T1 = 2n+2, T2 = T3 = 0 (same T1: the space is smooth across the defect divisor)
+   The framed space for k = 1 is C^2 x {(i, t): i != 0}/C^*, t of weight -2: the total space of O(-2) over P^{2n-1},
+   smooth of dimension 2n + 2, and the defect sheaves are its zero section P^{2n-1}: Euler number 2n per point.
+
+== B. Calibration: SL(N), usual ADHM complex, one defect ==
+   SL(2): (T0,T1,T2) = (0, 4, 0)
+   PASS  SL(2) one defect: T1 = 2N = 4, T2 = 0; defect sheaves form P^1: 2 per point
+   SL(3): (T0,T1,T2) = (0, 6, 0)
+   PASS  SL(3) one defect: T1 = 2N = 6, T2 = 0; defect sheaves form P^2: 3 per point
+   SL(4): (T0,T1,T2) = (0, 8, 0)
+   PASS  SL(4) one defect: T1 = 2N = 8, T2 = 0; defect sheaves form P^3: 4 per point
+   SL(5): (T0,T1,T2) = (0, 10, 0)
+   PASS  SL(5) one defect: T1 = 2N = 10, T2 = 0; defect sheaves form P^4: 5 per point
+   PASS  SL(2) = SP(1): same T1 = 4 in both models; the SP model has an extra T2 = T3 = 1 at the defect
+
+== C. The smoothing family, explicitly ==
+   PASS  the form det((x,y,t), a, b) vanishes when a is the relation (x,y,t): it descends to F_t
+   PASS  at t = 0 it is the restriction of the symplectic form of R^2 to m + R:  w_0 = c f' - c' f
+   PASS  for t != 0, F_t is free on (1,0,0), (0,1,0) and w_t of that basis is t: a symplectic bundle
+   So E = R^{2n-2} + (m + R) deforms to the symplectic bundle R^{2n} with parameter t, and the
+   point can move: a smooth 3-parameter family whose tangent space is all of the local T1 = 3.
+
+== D. The sheaf space against the Uhlenbeck cone C^{2n}/+-1 ==
+   SP(1): (top power of the symplectic form)^2 = 1/4 in coordinates (t = s^2, u): vanishes to order 0 in t
+   PASS  SP(1): the canonical divisor of the sheaf space is (n-1) = 0 times the defect divisor
+   PASS  SP(1): Euler number of the defect divisor is 2n = 2; stringy count of the cone is 2n/n = 2
+   SP(2): (top power of the symplectic form)^2 = s**4/4 in coordinates (t = s^2, u): vanishes to order 1 in t
+   PASS  SP(2): the canonical divisor of the sheaf space is (n-1) = 1 times the defect divisor
+   PASS  SP(2): Euler number of the defect divisor is 2n = 4; stringy count of the cone is 2n/n = 2
+   SP(3): (top power of the symplectic form)^2 = s**8/4 in coordinates (t = s^2, u): vanishes to order 2 in t
+   PASS  SP(3): the canonical divisor of the sheaf space is (n-1) = 2 times the defect divisor
+   PASS  SP(3): Euler number of the defect divisor is 2n = 6; stringy count of the cone is 2n/n = 2
+   Crepant only for n = 1 (SU(2)), where the sheaf count and the stringy count agree (2 and 2).
+   For SP2 the sheaf space has discrepancy 1: sheaf count 4, stringy count 4/2 = 2.
+
+== E. Two coincident defects (k = 2): what the same complex sees ==
+  SP(1), bundles have dimension 2k(n+1) = 8
+   k_p^2 quotient (B = 0), Omega = 0: (T0,T1,T2,T3) = (0, 8, 3, 3),  T1 - T2 + T3 = 8
+   PASS  SP(1), two defects, B = 0: T1 = 8 = dimension: a smooth point (Gieseker space of rank 2, c2 = 2)
+   cyclic quotient (B1 nilpotent), Omega = 0: (T0,T1,T2,T3) = (0, 8, 2, 2),  T1 - T2 + T3 = 8
+   PASS  SP(1), two defects, cyclic: T1 = 8 = dimension: a smooth point
+   a bundle of charge 2 (Omega = 1): (T0,T1,T2,T3) = (0, 8, 0, 0),  T1 - T2 + T3 = 8
+   PASS  SP(1), bundle of charge 2: T1 = 8, T2 = T3 = 0
+  SP(2), bundles have dimension 2k(n+1) = 12
+   k_p^2 quotient (B = 0), plane not isotropic, Omega = 0: (T0,T1,T2,T3) = (0, 12, 3, 3),  T1 - T2 + T3 = 12
+   k_p^2 quotient (B = 0), plane isotropic,     Omega = 0: (T0,T1,T2,T3) = (0, 15, 6, 3),  T1 - T2 + T3 = 12
+   PASS  SP(2), two defects at B = 0: T1 = 12 (not isotropic) and 15 (isotropic), against dimension 12
+   cyclic quotient (B1 nilpotent), Omega = 0: (T0,T1,T2,T3) = (0, 12, 2, 2),  T1 - T2 + T3 = 12
+   PASS  SP(2), two defects, cyclic: T1 = 12 = dimension: a smooth point
+   a bundle of charge 2 (Omega = 1): (T0,T1,T2,T3) = (0, 12, 0, 0),  T1 - T2 + T3 = 12
+   PASS  SP(2), bundle of charge 2: T1 = 12, T2 = T3 = 0
+
+28 checks, all passed
