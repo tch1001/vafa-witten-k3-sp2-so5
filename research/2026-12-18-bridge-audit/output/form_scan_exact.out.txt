@@ -1,0 +1,11 @@
+M0 J=5 n0=1 even      (a,b)=(-95,84): charge 6 predicted 19032348.000, count 19032160, relative difference 9.88e-06
+M0 J=5 n0=1 even      (a,b)=(-95,85): charge 6 predicted 19032042.000, count 19032160, relative difference -6.20e-06
+M1 J=5 n0=1 odd+even  (a,b)=(-74,-5): charge 6 predicted 38120383.000, count 38120096, relative difference 7.53e-06
+M1 J=5 n0=1 odd+even  (a,b)=(-74,-4): charge 6 predicted 38119777.500, count 38120096, relative difference -8.36e-06
+M1 J=5 n0=1 odd       (a,b)=(-76,-43): charge 6 predicted 19088251.000, count 19087936, relative difference 1.65e-05
+M1 J=5 n0=1 odd       (a,b)=(-76,-42): charge 6 predicted 19087952.000, count 19087936, relative difference 8.38e-07
+M1 J=5 n0=1 odd       (a,b)=(-76,-41): charge 6 predicted 19087653.000, count 19087936, relative difference -1.48e-05
+M1 J=5 n0=1 even      (a,b)=(-72,13): charge 6 predicted 19032390.000, count 19032160, relative difference 1.21e-05
+M1 J=5 n0=1 even      (a,b)=(-72,14): charge 6 predicted 19032084.000, count 19032160, relative difference -3.99e-06
+M1 J=5 n0=1 even      (a,b)=(-72,15): charge 6 predicted 19031778.000, count 19032160, relative difference -2.01e-05
+exact fits among the near hits: 0

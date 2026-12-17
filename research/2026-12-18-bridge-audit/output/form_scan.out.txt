@@ -1,0 +1,636 @@
+== level 2: eta(tau)^a eta(2tau)^b * mult * h^-j ; a, b in [-96, 96]
+  M0 J=1 n0=3 tests=3  odd-even           best rel. residual 3.96e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=1 n0=3 tests=3  odd+even           best rel. residual 1.71e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=1 n0=3 tests=3  odd                best rel. residual 1.68e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=1 n0=3 tests=3  odd-even (signed)  best rel. residual 4.38e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=1 n0=3 tests=3  odd+even (signed)  best rel. residual 1.71e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=1 n0=3 tests=3  odd (signed)       best rel. residual 1.69e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=1 n0=4 tests=2  even               best rel. residual 1.18e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=1 n0=4 tests=2  even (signed)      best rel. residual 1.18e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=2 n0=0 tests=5  odd-even           best rel. residual 2.97e-01 at (a,b)=(-94,-96); below 1e-06: 0
+  M0 J=2 n0=0 tests=5  odd+even           best rel. residual 1.49e+00 at (a,b)=(72,96); below 1e-06: 0
+  M0 J=2 n0=0 tests=5  odd                best rel. residual 1.47e+00 at (a,b)=(72,96); below 1e-06: 0
+  M0 J=2 n0=0 tests=5  even               best rel. residual 1.46e+00 at (a,b)=(72,96); below 1e-06: 0
+  M0 J=2 n0=0 tests=5  odd-even (signed)  best rel. residual 5.09e-01 at (a,b)=(78,-96); below 1e-06: 0
+  M0 J=2 n0=0 tests=5  odd+even (signed)  best rel. residual 1.41e+00 at (a,b)=(71,-72); below 1e-06: 0
+  M0 J=2 n0=0 tests=5  odd (signed)       best rel. residual 1.37e+00 at (a,b)=(71,-81); below 1e-06: 0
+  M0 J=2 n0=0 tests=5  even (signed)      best rel. residual 1.37e+00 at (a,b)=(71,-95); below 1e-06: 0
+  M0 J=2 n0=1 tests=4  odd-even           best rel. residual 3.04e-01 at (a,b)=(-73,-96); below 1e-06: 0
+  M0 J=2 n0=1 tests=4  odd+even           best rel. residual 1.50e+00 at (a,b)=(41,85); below 1e-06: 0
+  M0 J=2 n0=1 tests=4  odd                best rel. residual 1.38e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=2 n0=1 tests=4  even               best rel. residual 1.38e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=2 n0=1 tests=4  odd-even (signed)  best rel. residual 6.47e-01 at (a,b)=(55,-96); below 1e-06: 0
+  M0 J=2 n0=1 tests=4  odd+even (signed)  best rel. residual 1.47e+00 at (a,b)=(43,41); below 1e-06: 0
+  M0 J=2 n0=1 tests=4  odd (signed)       best rel. residual 1.41e+00 at (a,b)=(47,-50); below 1e-06: 0
+  M0 J=2 n0=1 tests=4  even (signed)      best rel. residual 1.40e+00 at (a,b)=(48,-71); below 1e-06: 0
+  M0 J=2 n0=2 tests=3  odd-even           best rel. residual 3.17e-01 at (a,b)=(-52,-96); below 1e-06: 0
+  M0 J=2 n0=2 tests=3  odd+even           best rel. residual 1.28e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=2 n0=2 tests=3  odd                best rel. residual 1.22e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=2 n0=2 tests=3  even               best rel. residual 1.24e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=2 n0=2 tests=3  odd-even (signed)  best rel. residual 4.03e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=2 n0=2 tests=3  odd+even (signed)  best rel. residual 1.54e+00 at (a,b)=(96,96); below 1e-06: 0
+  M0 J=2 n0=2 tests=3  odd (signed)       best rel. residual 1.42e+00 at (a,b)=(96,96); below 1e-06: 0
+  M0 J=2 n0=2 tests=3  even (signed)      best rel. residual 1.42e+00 at (a,b)=(96,96); below 1e-06: 0
+  M0 J=2 n0=3 tests=2  odd-even           best rel. residual 3.41e-01 at (a,b)=(-33,-96); below 1e-06: 0
+  M0 J=2 n0=3 tests=2  odd+even           best rel. residual 1.08e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=2 n0=3 tests=2  odd                best rel. residual 1.06e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=2 n0=3 tests=2  even               best rel. residual 1.09e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=2 n0=3 tests=2  odd-even (signed)  best rel. residual 3.55e-01 at (a,b)=(89,-96); below 1e-06: 0
+  M0 J=2 n0=3 tests=2  odd+even (signed)  best rel. residual 1.25e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=2 n0=3 tests=2  odd (signed)       best rel. residual 1.24e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=2 n0=3 tests=2  even (signed)      best rel. residual 1.25e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=2 n0=4 tests=1  even               best rel. residual 2.31e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=2 n0=4 tests=1  even (signed)      best rel. residual 4.97e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=3 n0=0 tests=4  odd-even           best rel. residual 2.93e-01 at (a,b)=(-78,-96); below 1e-06: 0
+  M0 J=3 n0=0 tests=4  odd+even           best rel. residual 1.19e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=3 n0=0 tests=4  odd                best rel. residual 1.17e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=3 n0=0 tests=4  even               best rel. residual 1.20e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=3 n0=0 tests=4  odd-even (signed)  best rel. residual 1.41e-01 at (a,b)=(96,26); below 1e-06: 0
+  M0 J=3 n0=0 tests=4  odd+even (signed)  best rel. residual 1.19e+00 at (a,b)=(77,-96); below 1e-06: 0
+  M0 J=3 n0=0 tests=4  odd (signed)       best rel. residual 1.14e+00 at (a,b)=(76,-96); below 1e-06: 0
+  M0 J=3 n0=0 tests=4  even (signed)      best rel. residual 1.16e+00 at (a,b)=(76,-96); below 1e-06: 0
+  M0 J=3 n0=1 tests=3  odd-even           best rel. residual 2.97e-01 at (a,b)=(-56,-96); below 1e-06: 0
+  M0 J=3 n0=1 tests=3  odd+even           best rel. residual 1.11e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=3 n0=1 tests=3  odd                best rel. residual 1.08e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=3 n0=1 tests=3  even               best rel. residual 1.10e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=3 n0=1 tests=3  odd-even (signed)  best rel. residual 1.21e-01 at (a,b)=(73,-31); below 1e-06: 0
+  M0 J=3 n0=1 tests=3  odd+even (signed)  best rel. residual 1.38e+00 at (a,b)=(96,96); below 1e-06: 0
+  M0 J=3 n0=1 tests=3  odd (signed)       best rel. residual 1.37e+00 at (a,b)=(96,-18); below 1e-06: 0
+  M0 J=3 n0=1 tests=3  even (signed)      best rel. residual 1.37e+00 at (a,b)=(96,-21); below 1e-06: 0
+  M0 J=3 n0=2 tests=2  odd-even           best rel. residual 3.01e-01 at (a,b)=(-34,-96); below 1e-06: 0
+  M0 J=3 n0=2 tests=2  odd+even           best rel. residual 8.95e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M0 J=3 n0=2 tests=2  odd                best rel. residual 7.26e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M0 J=3 n0=2 tests=2  even               best rel. residual 7.41e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M0 J=3 n0=2 tests=2  odd-even (signed)  best rel. residual 4.03e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=3 n0=2 tests=2  odd+even (signed)  best rel. residual 1.31e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=3 n0=2 tests=2  odd (signed)       best rel. residual 1.31e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=3 n0=2 tests=2  even (signed)      best rel. residual 1.32e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=3 n0=3 tests=1  odd-even           best rel. residual 2.90e-01 at (a,b)=(1,-96); below 1e-06: 0
+  M0 J=3 n0=3 tests=1  odd+even           best rel. residual 1.37e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=3 n0=3 tests=1  odd                best rel. residual 1.39e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=3 n0=3 tests=1  even               best rel. residual 1.34e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=3 n0=3 tests=1  odd-even (signed)  best rel. residual 3.08e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=3 n0=3 tests=1  odd+even (signed)  best rel. residual 6.57e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=3 n0=3 tests=1  odd (signed)       best rel. residual 6.56e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=3 n0=3 tests=1  even (signed)      best rel. residual 6.57e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=4 n0=0 tests=3  odd-even           best rel. residual 2.03e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=4 n0=0 tests=3  odd+even           best rel. residual 3.21e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=4 n0=0 tests=3  odd                best rel. residual 2.85e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=4 n0=0 tests=3  even               best rel. residual 2.83e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=4 n0=0 tests=3  odd-even (signed)  best rel. residual 9.72e-02 at (a,b)=(96,-20); below 1e-06: 0
+  M0 J=4 n0=0 tests=3  odd+even (signed)  best rel. residual 1.04e+00 at (a,b)=(89,96); below 1e-06: 0
+  M0 J=4 n0=0 tests=3  odd (signed)       best rel. residual 8.69e-01 at (a,b)=(90,90); below 1e-06: 0
+  M0 J=4 n0=0 tests=3  even (signed)      best rel. residual 8.68e-01 at (a,b)=(90,93); below 1e-06: 0
+  M0 J=4 n0=1 tests=2  odd-even           best rel. residual 1.12e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M0 J=4 n0=1 tests=2  odd+even           best rel. residual 1.75e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=4 n0=1 tests=2  odd                best rel. residual 1.75e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=4 n0=1 tests=2  even               best rel. residual 1.71e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=4 n0=1 tests=2  odd-even (signed)  best rel. residual 1.01e-01 at (a,b)=(65,-94); below 1e-06: 0
+  M0 J=4 n0=1 tests=2  odd+even (signed)  best rel. residual 1.37e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=4 n0=1 tests=2  odd (signed)       best rel. residual 1.36e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=4 n0=1 tests=2  even (signed)      best rel. residual 1.36e+00 at (a,b)=(-17,96); below 1e-06: 0
+  M0 J=4 n0=2 tests=1  odd-even           best rel. residual 3.37e-02 at (a,b)=(-96,96); below 1e-06: 0
+  M0 J=4 n0=2 tests=1  odd+even           best rel. residual 5.96e-02 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=4 n0=2 tests=1  odd                best rel. residual 6.23e-02 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=4 n0=2 tests=1  even               best rel. residual 5.50e-02 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=4 n0=2 tests=1  odd-even (signed)  best rel. residual 1.50e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M0 J=4 n0=2 tests=1  odd+even (signed)  best rel. residual 8.27e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=4 n0=2 tests=1  odd (signed)       best rel. residual 8.27e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=4 n0=2 tests=1  even (signed)      best rel. residual 8.28e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M0 J=5 n0=0 tests=2  odd-even           best rel. residual 3.38e-03 at (a,b)=(-96,96); below 1e-06: 0
+  M0 J=5 n0=0 tests=2  odd+even           best rel. residual 6.09e-02 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=5 n0=0 tests=2  odd                best rel. residual 3.99e-02 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=5 n0=0 tests=2  even               best rel. residual 3.67e-02 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=5 n0=0 tests=2  odd-even (signed)  best rel. residual 4.52e-03 at (a,b)=(75,-96); below 1e-06: 0
+  M0 J=5 n0=0 tests=2  odd+even (signed)  best rel. residual 9.74e-01 at (a,b)=(79,96); below 1e-06: 0
+  M0 J=5 n0=0 tests=2  odd (signed)       best rel. residual 6.50e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M0 J=5 n0=0 tests=2  even (signed)      best rel. residual 6.38e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M0 J=5 n0=1 tests=1  odd-even           best rel. residual 6.91e-04 at (a,b)=(-96,96); below 1e-06: 0
+  M0 J=5 n0=1 tests=1  odd+even           best rel. residual 1.03e-04 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=5 n0=1 tests=1  odd                best rel. residual 4.47e-04 at (a,b)=(-96,-96); below 1e-06: 0
+  M0 J=5 n0=1 tests=1  even               best rel. residual 2.93e-07 at (a,b)=(-95,85); below 1e-06: 2
+  M0 J=5 n0=1 tests=1  odd-even (signed)  best rel. residual 3.22e-03 at (a,b)=(-96,96); below 1e-06: 0
+  M0 J=5 n0=1 tests=1  odd+even (signed)  best rel. residual 2.37e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M0 J=5 n0=1 tests=1  odd (signed)       best rel. residual 1.21e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M0 J=5 n0=1 tests=1  even (signed)      best rel. residual 1.18e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M1 J=1 n0=3 tests=3  odd-even           best rel. residual 3.63e-01 at (a,b)=(-85,96); below 1e-06: 0
+  M1 J=1 n0=3 tests=3  odd+even           best rel. residual 1.70e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=1 n0=3 tests=3  odd                best rel. residual 1.67e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=1 n0=3 tests=3  odd-even (signed)  best rel. residual 1.03e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=1 n0=3 tests=3  odd+even (signed)  best rel. residual 1.71e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=1 n0=3 tests=3  odd (signed)       best rel. residual 1.70e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=1 n0=4 tests=2  even               best rel. residual 1.10e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=1 n0=4 tests=2  even (signed)      best rel. residual 1.26e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=2 n0=0 tests=5  odd-even           best rel. residual 3.00e-01 at (a,b)=(-82,-96); below 1e-06: 0
+  M1 J=2 n0=0 tests=5  odd+even           best rel. residual 1.46e+00 at (a,b)=(55,-91); below 1e-06: 0
+  M1 J=2 n0=0 tests=5  odd                best rel. residual 1.46e+00 at (a,b)=(35,94); below 1e-06: 0
+  M1 J=2 n0=0 tests=5  even               best rel. residual 1.45e+00 at (a,b)=(35,92); below 1e-06: 0
+  M1 J=2 n0=0 tests=5  odd-even (signed)  best rel. residual 4.41e-01 at (a,b)=(72,-42); below 1e-06: 0
+  M1 J=2 n0=0 tests=5  odd+even (signed)  best rel. residual 1.35e+00 at (a,b)=(58,-92); below 1e-06: 0
+  M1 J=2 n0=0 tests=5  odd (signed)       best rel. residual 1.33e+00 at (a,b)=(66,-74); below 1e-06: 0
+  M1 J=2 n0=0 tests=5  even (signed)      best rel. residual 1.34e+00 at (a,b)=(68,-73); below 1e-06: 0
+  M1 J=2 n0=1 tests=4  odd-even           best rel. residual 3.09e-01 at (a,b)=(-60,-96); below 1e-06: 0
+  M1 J=2 n0=1 tests=4  odd+even           best rel. residual 1.44e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=2 n0=1 tests=4  odd                best rel. residual 1.31e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=2 n0=1 tests=4  even               best rel. residual 1.32e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=2 n0=1 tests=4  odd-even (signed)  best rel. residual 5.53e-01 at (a,b)=(49,-33); below 1e-06: 0
+  M1 J=2 n0=1 tests=4  odd+even (signed)  best rel. residual 1.47e+00 at (a,b)=(37,-90); below 1e-06: 0
+  M1 J=2 n0=1 tests=4  odd (signed)       best rel. residual 1.41e+00 at (a,b)=(38,-80); below 1e-06: 0
+  M1 J=2 n0=1 tests=4  even (signed)      best rel. residual 1.40e+00 at (a,b)=(40,-68); below 1e-06: 0
+  M1 J=2 n0=2 tests=3  odd-even           best rel. residual 3.26e-01 at (a,b)=(-39,-96); below 1e-06: 0
+  M1 J=2 n0=2 tests=3  odd+even           best rel. residual 1.20e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=2 n0=2 tests=3  odd                best rel. residual 1.16e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=2 n0=2 tests=3  even               best rel. residual 1.19e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=2 n0=2 tests=3  odd-even (signed)  best rel. residual 1.04e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=2 n0=2 tests=3  odd+even (signed)  best rel. residual 1.54e+00 at (a,b)=(-87,96); below 1e-06: 0
+  M1 J=2 n0=2 tests=3  odd (signed)       best rel. residual 1.52e+00 at (a,b)=(-51,96); below 1e-06: 0
+  M1 J=2 n0=2 tests=3  even (signed)      best rel. residual 1.51e+00 at (a,b)=(-47,96); below 1e-06: 0
+  M1 J=2 n0=3 tests=2  odd-even           best rel. residual 3.62e-01 at (a,b)=(-25,-96); below 1e-06: 0
+  M1 J=2 n0=3 tests=2  odd+even           best rel. residual 9.88e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=2 n0=3 tests=2  odd                best rel. residual 9.71e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=2 n0=3 tests=2  even               best rel. residual 1.00e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=2 n0=3 tests=2  odd-even (signed)  best rel. residual 5.63e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=2 n0=3 tests=2  odd+even (signed)  best rel. residual 1.32e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=2 n0=3 tests=2  odd (signed)       best rel. residual 1.31e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=2 n0=3 tests=2  even (signed)      best rel. residual 1.32e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=2 n0=4 tests=1  even               best rel. residual 1.37e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=2 n0=4 tests=1  even (signed)      best rel. residual 6.62e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=3 n0=0 tests=4  odd-even           best rel. residual 2.94e-01 at (a,b)=(-65,-96); below 1e-06: 0
+  M1 J=3 n0=0 tests=4  odd+even           best rel. residual 1.15e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=3 n0=0 tests=4  odd                best rel. residual 1.13e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=3 n0=0 tests=4  even               best rel. residual 1.16e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=3 n0=0 tests=4  odd-even (signed)  best rel. residual 3.41e-01 at (a,b)=(80,54); below 1e-06: 0
+  M1 J=3 n0=0 tests=4  odd+even (signed)  best rel. residual 1.09e+00 at (a,b)=(72,-96); below 1e-06: 0
+  M1 J=3 n0=0 tests=4  odd (signed)       best rel. residual 9.24e-01 at (a,b)=(72,-96); below 1e-06: 0
+  M1 J=3 n0=0 tests=4  even (signed)      best rel. residual 9.47e-01 at (a,b)=(77,-85); below 1e-06: 0
+  M1 J=3 n0=1 tests=3  odd-even           best rel. residual 2.98e-01 at (a,b)=(-42,-96); below 1e-06: 0
+  M1 J=3 n0=1 tests=3  odd+even           best rel. residual 1.05e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=3 n0=1 tests=3  odd                best rel. residual 9.89e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=3 n0=1 tests=3  even               best rel. residual 1.02e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=3 n0=1 tests=3  odd-even (signed)  best rel. residual 4.29e-01 at (a,b)=(57,38); below 1e-06: 0
+  M1 J=3 n0=1 tests=3  odd+even (signed)  best rel. residual 1.43e+00 at (a,b)=(38,96); below 1e-06: 0
+  M1 J=3 n0=1 tests=3  odd (signed)       best rel. residual 1.40e+00 at (a,b)=(48,96); below 1e-06: 0
+  M1 J=3 n0=1 tests=3  even (signed)      best rel. residual 1.40e+00 at (a,b)=(50,96); below 1e-06: 0
+  M1 J=3 n0=2 tests=2  odd-even           best rel. residual 2.93e-01 at (a,b)=(-10,-96); below 1e-06: 0
+  M1 J=3 n0=2 tests=2  odd+even           best rel. residual 6.83e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M1 J=3 n0=2 tests=2  odd                best rel. residual 4.77e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M1 J=3 n0=2 tests=2  even               best rel. residual 4.83e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M1 J=3 n0=2 tests=2  odd-even (signed)  best rel. residual 1.02e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=3 n0=2 tests=2  odd+even (signed)  best rel. residual 1.37e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=3 n0=2 tests=2  odd (signed)       best rel. residual 1.37e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=3 n0=2 tests=2  even (signed)      best rel. residual 1.37e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=3 n0=3 tests=1  odd-even           best rel. residual 3.42e-01 at (a,b)=(8,-96); below 1e-06: 0
+  M1 J=3 n0=3 tests=1  odd+even           best rel. residual 6.28e-02 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=3 n0=3 tests=1  odd                best rel. residual 6.65e-02 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=3 n0=3 tests=1  even               best rel. residual 5.92e-02 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=3 n0=3 tests=1  odd-even (signed)  best rel. residual 5.58e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=3 n0=3 tests=1  odd+even (signed)  best rel. residual 8.32e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=3 n0=3 tests=1  odd (signed)       best rel. residual 8.32e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=3 n0=3 tests=1  even (signed)      best rel. residual 8.32e-01 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=4 n0=0 tests=3  odd-even           best rel. residual 1.44e-01 at (a,b)=(-2,-96); below 1e-06: 0
+  M1 J=4 n0=0 tests=3  odd+even           best rel. residual 2.35e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=4 n0=0 tests=3  odd                best rel. residual 2.23e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=4 n0=0 tests=3  even               best rel. residual 2.20e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=4 n0=0 tests=3  odd-even (signed)  best rel. residual 1.63e-01 at (a,b)=(91,96); below 1e-06: 0
+  M1 J=4 n0=0 tests=3  odd+even (signed)  best rel. residual 1.08e+00 at (a,b)=(71,-96); below 1e-06: 0
+  M1 J=4 n0=0 tests=3  odd (signed)       best rel. residual 8.89e-01 at (a,b)=(74,-96); below 1e-06: 0
+  M1 J=4 n0=0 tests=3  even (signed)      best rel. residual 8.97e-01 at (a,b)=(74,-96); below 1e-06: 0
+  M1 J=4 n0=1 tests=2  odd-even           best rel. residual 8.08e-02 at (a,b)=(-96,96); below 1e-06: 0
+  M1 J=4 n0=1 tests=2  odd+even           best rel. residual 1.14e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=4 n0=1 tests=2  odd                best rel. residual 1.17e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=4 n0=1 tests=2  even               best rel. residual 1.11e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=4 n0=1 tests=2  odd-even (signed)  best rel. residual 8.31e-02 at (a,b)=(46,-92); below 1e-06: 0
+  M1 J=4 n0=1 tests=2  odd+even (signed)  best rel. residual 1.32e+00 at (a,b)=(16,96); below 1e-06: 0
+  M1 J=4 n0=1 tests=2  odd (signed)       best rel. residual 1.26e+00 at (a,b)=(28,96); below 1e-06: 0
+  M1 J=4 n0=1 tests=2  even (signed)      best rel. residual 1.25e+00 at (a,b)=(28,96); below 1e-06: 0
+  M1 J=4 n0=2 tests=1  odd-even           best rel. residual 2.07e-02 at (a,b)=(-96,96); below 1e-06: 0
+  M1 J=4 n0=2 tests=1  odd+even           best rel. residual 3.15e-03 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=4 n0=2 tests=1  odd                best rel. residual 7.11e-03 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=4 n0=2 tests=1  even               best rel. residual 2.21e-06 at (a,b)=(-96,38); below 1e-06: 0
+  M1 J=4 n0=2 tests=1  odd-even (signed)  best rel. residual 9.94e-02 at (a,b)=(-96,96); below 1e-06: 0
+  M1 J=4 n0=2 tests=1  odd+even (signed)  best rel. residual 1.00e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=4 n0=2 tests=1  odd (signed)       best rel. residual 1.00e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=4 n0=2 tests=1  even (signed)      best rel. residual 1.00e+00 at (a,b)=(96,-96); below 1e-06: 0
+  M1 J=5 n0=0 tests=2  odd-even           best rel. residual 2.04e-03 at (a,b)=(-96,96); below 1e-06: 0
+  M1 J=5 n0=0 tests=2  odd+even           best rel. residual 1.80e-02 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=5 n0=0 tests=2  odd                best rel. residual 1.09e-02 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=5 n0=0 tests=2  even               best rel. residual 8.78e-03 at (a,b)=(-96,-96); below 1e-06: 0
+  M1 J=5 n0=0 tests=2  odd-even (signed)  best rel. residual 3.72e-03 at (a,b)=(60,-90); below 1e-06: 0
+  M1 J=5 n0=0 tests=2  odd+even (signed)  best rel. residual 6.84e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M1 J=5 n0=0 tests=2  odd (signed)       best rel. residual 3.74e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M1 J=5 n0=0 tests=2  even (signed)      best rel. residual 3.66e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M1 J=5 n0=1 tests=1  odd-even           best rel. residual 3.58e-04 at (a,b)=(-96,96); below 1e-06: 0
+  M1 J=5 n0=1 tests=1  odd+even           best rel. residual 5.47e-07 at (a,b)=(-74,-5); below 1e-06: 2
+  M1 J=5 n0=1 tests=1  odd                best rel. residual 2.97e-08 at (a,b)=(-76,-42); below 1e-06: 3
+  M1 J=5 n0=1 tests=1  even               best rel. residual 1.52e-07 at (a,b)=(-72,14); below 1e-06: 3
+  M1 J=5 n0=1 tests=1  odd-even (signed)  best rel. residual 1.84e-03 at (a,b)=(-96,96); below 1e-06: 0
+  M1 J=5 n0=1 tests=1  odd+even (signed)  best rel. residual 1.17e-01 at (a,b)=(-96,96); below 1e-06: 0
+  M1 J=5 n0=1 tests=1  odd (signed)       best rel. residual 5.93e-02 at (a,b)=(-96,96); below 1e-06: 0
+  M1 J=5 n0=1 tests=1  even (signed)      best rel. residual 5.75e-02 at (a,b)=(-96,96); below 1e-06: 0
+  Q1 J=1 n0=0 tests=5  odd-even           best rel. residual 3.21e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=1 n0=0 tests=5  odd+even           best rel. residual 1.68e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=1 n0=0 tests=5  odd                best rel. residual 1.59e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=1 n0=0 tests=5  even               best rel. residual 1.59e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=1 n0=0 tests=5  odd-even (signed)  best rel. residual 4.64e-01 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=1 n0=0 tests=5  odd+even (signed)  best rel. residual 1.70e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=1 n0=0 tests=5  odd (signed)       best rel. residual 1.64e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=1 n0=0 tests=5  even (signed)      best rel. residual 1.64e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=1 n0=1 tests=4  odd-even           best rel. residual 3.04e-01 at (a,b)=(-91,-96); below 1e-06: 0
+  Q1 J=1 n0=1 tests=4  odd+even           best rel. residual 1.60e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=1 n0=1 tests=4  odd                best rel. residual 1.46e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=1 n0=1 tests=4  even               best rel. residual 1.46e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=1 n0=1 tests=4  odd-even (signed)  best rel. residual 3.46e-01 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=1 n0=1 tests=4  odd+even (signed)  best rel. residual 1.63e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=1 n0=1 tests=4  odd (signed)       best rel. residual 1.51e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=1 n0=1 tests=4  even (signed)      best rel. residual 1.50e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=1 n0=2 tests=3  odd-even           best rel. residual 3.16e-01 at (a,b)=(-72,-96); below 1e-06: 0
+  Q1 J=1 n0=2 tests=3  odd+even           best rel. residual 1.37e+00 at (a,b)=(-96,15); below 1e-06: 0
+  Q1 J=1 n0=2 tests=3  odd                best rel. residual 1.28e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=1 n0=2 tests=3  even               best rel. residual 1.29e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=1 n0=2 tests=3  odd-even (signed)  best rel. residual 3.37e-01 at (a,b)=(88,-96); below 1e-06: 0
+  Q1 J=1 n0=2 tests=3  odd+even (signed)  best rel. residual 1.39e+00 at (a,b)=(96,96); below 1e-06: 0
+  Q1 J=1 n0=2 tests=3  odd (signed)       best rel. residual 1.30e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=1 n0=2 tests=3  even (signed)      best rel. residual 1.31e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=1 n0=3 tests=2  odd-even           best rel. residual 3.32e-01 at (a,b)=(-56,-96); below 1e-06: 0
+  Q1 J=1 n0=3 tests=2  odd+even           best rel. residual 1.16e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=1 n0=3 tests=2  odd                best rel. residual 1.15e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=1 n0=3 tests=2  even               best rel. residual 1.17e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=1 n0=3 tests=2  odd-even (signed)  best rel. residual 3.57e-01 at (a,b)=(73,-96); below 1e-06: 0
+  Q1 J=1 n0=3 tests=2  odd+even (signed)  best rel. residual 1.18e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=1 n0=3 tests=2  odd (signed)       best rel. residual 1.17e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=1 n0=3 tests=2  even (signed)      best rel. residual 1.19e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=1 n0=4 tests=1  even               best rel. residual 3.44e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=1 n0=4 tests=1  even (signed)      best rel. residual 3.70e-01 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=2 n0=0 tests=3  odd-even           best rel. residual 2.67e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=2 n0=0 tests=3  odd+even           best rel. residual 7.49e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=2 n0=0 tests=3  odd                best rel. residual 5.54e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=2 n0=0 tests=3  even               best rel. residual 5.56e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=2 n0=0 tests=3  odd-even (signed)  best rel. residual 3.39e-01 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=2 n0=0 tests=3  odd+even (signed)  best rel. residual 1.23e+00 at (a,b)=(96,96); below 1e-06: 0
+  Q1 J=2 n0=0 tests=3  odd (signed)       best rel. residual 1.12e+00 at (a,b)=(96,96); below 1e-06: 0
+  Q1 J=2 n0=0 tests=3  even (signed)      best rel. residual 1.13e+00 at (a,b)=(96,96); below 1e-06: 0
+  Q1 J=2 n0=1 tests=2  odd-even           best rel. residual 1.89e-01 at (a,b)=(-96,96); below 1e-06: 0
+  Q1 J=2 n0=1 tests=2  odd+even           best rel. residual 3.92e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=2 n0=1 tests=2  odd                best rel. residual 3.64e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=2 n0=1 tests=2  even               best rel. residual 3.63e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=2 n0=1 tests=2  odd-even (signed)  best rel. residual 2.95e-01 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=2 n0=1 tests=2  odd+even (signed)  best rel. residual 7.48e-01 at (a,b)=(96,96); below 1e-06: 0
+  Q1 J=2 n0=1 tests=2  odd (signed)       best rel. residual 6.43e-01 at (a,b)=(96,96); below 1e-06: 0
+  Q1 J=2 n0=1 tests=2  even (signed)      best rel. residual 6.43e-01 at (a,b)=(96,96); below 1e-06: 0
+  Q1 J=2 n0=2 tests=1  odd-even           best rel. residual 6.95e-02 at (a,b)=(-96,96); below 1e-06: 0
+  Q1 J=2 n0=2 tests=1  odd+even           best rel. residual 2.59e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=2 n0=2 tests=1  odd                best rel. residual 2.60e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=2 n0=2 tests=1  even               best rel. residual 2.57e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  Q1 J=2 n0=2 tests=1  odd-even (signed)  best rel. residual 1.17e-01 at (a,b)=(96,96); below 1e-06: 0
+  Q1 J=2 n0=2 tests=1  odd+even (signed)  best rel. residual 4.69e-01 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=2 n0=2 tests=1  odd (signed)       best rel. residual 4.70e-01 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=2 n0=2 tests=1  even (signed)      best rel. residual 4.69e-01 at (a,b)=(96,-96); below 1e-06: 0
+  Q1 J=3 n0=0 tests=1  odd-even           best rel. residual 1.04e-04 at (a,b)=(-96,96); below 1e-06: 0
+  Q1 J=3 n0=0 tests=1  odd+even           best rel. residual 6.72e-03 at (a,b)=(-96,96); below 1e-06: 0
+  Q1 J=3 n0=0 tests=1  odd                best rel. residual 3.41e-03 at (a,b)=(-96,96); below 1e-06: 0
+  Q1 J=3 n0=0 tests=1  even               best rel. residual 3.31e-03 at (a,b)=(-96,96); below 1e-06: 0
+  Q1 J=3 n0=0 tests=1  odd-even (signed)  best rel. residual 4.66e-04 at (a,b)=(-96,96); below 1e-06: 0
+  Q1 J=3 n0=0 tests=1  odd+even (signed)  best rel. residual 5.36e-02 at (a,b)=(-96,96); below 1e-06: 0
+  Q1 J=3 n0=0 tests=1  odd (signed)       best rel. residual 2.70e-02 at (a,b)=(-96,96); below 1e-06: 0
+  Q1 J=3 n0=0 tests=1  even (signed)      best rel. residual 2.66e-02 at (a,b)=(-96,96); below 1e-06: 0
+  Q2 J=1 n0=0 tests=4  odd-even           best rel. residual 3.01e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  Q2 J=1 n0=0 tests=4  odd+even           best rel. residual 1.26e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q2 J=1 n0=0 tests=4  odd                best rel. residual 1.25e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q2 J=1 n0=0 tests=4  even               best rel. residual 1.26e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q2 J=1 n0=0 tests=4  odd-even (signed)  best rel. residual 3.39e-01 at (a,b)=(96,-96); below 1e-06: 0
+  Q2 J=1 n0=0 tests=4  odd+even (signed)  best rel. residual 1.29e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q2 J=1 n0=0 tests=4  odd (signed)       best rel. residual 1.29e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q2 J=1 n0=0 tests=4  even (signed)      best rel. residual 1.30e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q2 J=1 n0=1 tests=3  odd-even           best rel. residual 3.05e-01 at (a,b)=(-90,-96); below 1e-06: 0
+  Q2 J=1 n0=1 tests=3  odd+even           best rel. residual 1.22e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q2 J=1 n0=1 tests=3  odd                best rel. residual 1.20e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q2 J=1 n0=1 tests=3  even               best rel. residual 1.22e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q2 J=1 n0=1 tests=3  odd-even (signed)  best rel. residual 3.27e-01 at (a,b)=(96,-96); below 1e-06: 0
+  Q2 J=1 n0=1 tests=3  odd+even (signed)  best rel. residual 1.25e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q2 J=1 n0=1 tests=3  odd (signed)       best rel. residual 1.24e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q2 J=1 n0=1 tests=3  even (signed)      best rel. residual 1.26e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q2 J=1 n0=2 tests=2  odd-even           best rel. residual 3.18e-01 at (a,b)=(-71,-96); below 1e-06: 0
+  Q2 J=1 n0=2 tests=2  odd+even           best rel. residual 1.14e+00 at (a,b)=(-96,-96); below 1e-06: 0
+  Q2 J=1 n0=2 tests=2  odd                best rel. residual 1.09e+00 at (a,b)=(-96,96); below 1e-06: 0
+  Q2 J=1 n0=2 tests=2  even               best rel. residual 1.11e+00 at (a,b)=(-96,96); below 1e-06: 0
+  Q2 J=1 n0=2 tests=2  odd-even (signed)  best rel. residual 3.39e-01 at (a,b)=(89,-96); below 1e-06: 0
+  Q2 J=1 n0=2 tests=2  odd+even (signed)  best rel. residual 1.17e+00 at (a,b)=(96,-96); below 1e-06: 0
+  Q2 J=1 n0=2 tests=2  odd (signed)       best rel. residual 1.13e+00 at (a,b)=(96,96); below 1e-06: 0
+  Q2 J=1 n0=2 tests=2  even (signed)      best rel. residual 1.15e+00 at (a,b)=(96,96); below 1e-06: 0
+  Q2 J=1 n0=3 tests=1  odd-even           best rel. residual 3.35e-01 at (a,b)=(-57,-96); below 1e-06: 0
+  Q2 J=1 n0=3 tests=1  odd+even           best rel. residual 3.34e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  Q2 J=1 n0=3 tests=1  odd                best rel. residual 3.35e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  Q2 J=1 n0=3 tests=1  even               best rel. residual 3.33e-01 at (a,b)=(-96,-96); below 1e-06: 0
+  Q2 J=1 n0=3 tests=1  odd-even (signed)  best rel. residual 3.59e-01 at (a,b)=(75,-96); below 1e-06: 0
+  Q2 J=1 n0=3 tests=1  odd+even (signed)  best rel. residual 3.82e-01 at (a,b)=(96,-96); below 1e-06: 0
+  Q2 J=1 n0=3 tests=1  odd (signed)       best rel. residual 3.83e-01 at (a,b)=(96,-96); below 1e-06: 0
+  Q2 J=1 n0=3 tests=1  even (signed)      best rel. residual 3.81e-01 at (a,b)=(96,-96); below 1e-06: 0
+  Q2 J=2 n0=0 tests=1  odd-even           best rel. residual 1.76e-04 at (a,b)=(-96,96); below 1e-06: 0
+  Q2 J=2 n0=0 tests=1  odd+even           best rel. residual 1.88e-02 at (a,b)=(-96,96); below 1e-06: 0
+  Q2 J=2 n0=0 tests=1  odd                best rel. residual 9.49e-03 at (a,b)=(-96,96); below 1e-06: 0
+  Q2 J=2 n0=0 tests=1  even               best rel. residual 9.32e-03 at (a,b)=(-96,96); below 1e-06: 0
+  Q2 J=2 n0=0 tests=1  odd-even (signed)  best rel. residual 3.88e-04 at (a,b)=(96,96); below 1e-06: 0
+  Q2 J=2 n0=0 tests=1  odd+even (signed)  best rel. residual 1.07e-01 at (a,b)=(-96,96); below 1e-06: 0
+  Q2 J=2 n0=0 tests=1  odd (signed)       best rel. residual 5.39e-02 at (a,b)=(-96,96); below 1e-06: 0
+  Q2 J=2 n0=0 tests=1  even (signed)      best rel. residual 5.31e-02 at (a,b)=(-96,96); below 1e-06: 0
+level 2 near hits (relative residual below 1e-06): 10
+    ('L2', 'M0', 5, 1, 'even', -95, 84, 4.6705809436185885e-07)
+    ('L2', 'M0', 5, 1, 'even', -95, 85, 2.929566970757462e-07)
+    ('L2', 'M1', 5, 1, 'odd+even', -74, -5, 5.466626732756738e-07)
+    ('L2', 'M1', 5, 1, 'odd+even', -74, -4, 6.063230724129472e-07)
+    ('L2', 'M1', 5, 1, 'odd', -76, -43, 5.854053566860912e-07)
+    ('L2', 'M1', 5, 1, 'odd', -76, -42, 2.971815585545049e-08)
+    ('L2', 'M1', 5, 1, 'odd', -76, -41, 5.253444324784278e-07)
+    ('L2', 'M1', 5, 1, 'even', -72, 13, 4.5927355167513807e-07)
+    ('L2', 'M1', 5, 1, 'even', -72, 14, 1.516730094594677e-07)
+    ('L2', 'M1', 5, 1, 'even', -72, 15, 7.619198426002838e-07)
+== level 2, weight -12 only (a + b = -24), family M0: best residuals
+  J=1 n0=3 tests=3  odd-even           best 4.16e-01 at a=-96
+  J=1 n0=3 tests=3  odd+even           best 1.71e+00 at a=-96
+  J=1 n0=3 tests=3  odd                best 1.68e+00 at a=-96
+  J=1 n0=3 tests=3  odd-even (signed)  best 8.87e-01 at a=72
+  J=1 n0=3 tests=3  odd+even (signed)  best 1.71e+00 at a=72
+  J=1 n0=3 tests=3  odd (signed)       best 1.70e+00 at a=72
+  J=1 n0=4 tests=2  even               best 1.18e+00 at a=-96
+  J=1 n0=4 tests=2  even (signed)      best 1.25e+00 at a=72
+  J=2 n0=0 tests=5  odd-even           best 3.08e-01 at a=-96
+  J=2 n0=0 tests=5  odd+even           best 1.51e+00 at a=71
+  J=2 n0=0 tests=5  odd                best 1.48e+00 at a=71
+  J=2 n0=0 tests=5  even               best 1.47e+00 at a=71
+  J=2 n0=0 tests=5  odd-even (signed)  best 5.43e-01 at a=72
+  J=2 n0=0 tests=5  odd+even (signed)  best 1.41e+00 at a=71
+  J=2 n0=0 tests=5  odd (signed)       best 1.37e+00 at a=71
+  J=2 n0=0 tests=5  even (signed)      best 1.37e+00 at a=71
+  J=2 n0=1 tests=4  odd-even           best 3.11e-01 at a=-81
+  J=2 n0=1 tests=4  odd+even           best 1.54e+00 at a=-96
+  J=2 n0=1 tests=4  odd                best 1.39e+00 at a=-96
+  J=2 n0=1 tests=4  even               best 1.39e+00 at a=-96
+  J=2 n0=1 tests=4  odd-even (signed)  best 6.71e-01 at a=57
+  J=2 n0=1 tests=4  odd+even (signed)  best 1.48e+00 at a=48
+  J=2 n0=1 tests=4  odd (signed)       best 1.41e+00 at a=48
+  J=2 n0=1 tests=4  even (signed)      best 1.40e+00 at a=48
+  J=2 n0=2 tests=3  odd-even           best 3.27e-01 at a=-59
+  J=2 n0=2 tests=3  odd+even           best 1.28e+00 at a=-96
+  J=2 n0=2 tests=3  odd                best 1.23e+00 at a=-96
+  J=2 n0=2 tests=3  even               best 1.24e+00 at a=-96
+  J=2 n0=2 tests=3  odd-even (signed)  best 7.79e-01 at a=72
+  J=2 n0=2 tests=3  odd+even (signed)  best 1.55e+00 at a=-96
+  J=2 n0=2 tests=3  odd (signed)       best 1.53e+00 at a=-83
+  J=2 n0=2 tests=3  even (signed)      best 1.51e+00 at a=-79
+  J=2 n0=3 tests=2  odd-even           best 3.55e-01 at a=-39
+  J=2 n0=3 tests=2  odd+even           best 1.08e+00 at a=-96
+  J=2 n0=3 tests=2  odd                best 1.07e+00 at a=-96
+  J=2 n0=3 tests=2  even               best 1.10e+00 at a=-96
+  J=2 n0=3 tests=2  odd-even (signed)  best 3.99e-01 at a=72
+  J=2 n0=3 tests=2  odd+even (signed)  best 1.31e+00 at a=72
+  J=2 n0=3 tests=2  odd (signed)       best 1.31e+00 at a=72
+  J=2 n0=3 tests=2  even (signed)      best 1.32e+00 at a=72
+  J=2 n0=4 tests=1  even               best 2.33e-01 at a=-96
+  J=2 n0=4 tests=1  even (signed)      best 6.57e-01 at a=72
+  J=3 n0=0 tests=4  odd-even           best 2.96e-01 at a=-85
+  J=3 n0=0 tests=4  odd+even           best 1.20e+00 at a=-96
+  J=3 n0=0 tests=4  odd                best 1.19e+00 at a=-96
+  J=3 n0=0 tests=4  even               best 1.21e+00 at a=-96
+  J=3 n0=0 tests=4  odd-even (signed)  best 4.55e-01 at a=72
+  J=3 n0=0 tests=4  odd+even (signed)  best 1.34e+00 at a=66
+  J=3 n0=0 tests=4  odd (signed)       best 1.34e+00 at a=67
+  J=3 n0=0 tests=4  even (signed)      best 1.35e+00 at a=68
+  J=3 n0=1 tests=3  odd-even           best 3.00e-01 at a=-60
+  J=3 n0=1 tests=3  odd+even           best 1.12e+00 at a=-96
+  J=3 n0=1 tests=3  odd                best 1.09e+00 at a=-96
+  J=3 n0=1 tests=3  even               best 1.11e+00 at a=-96
+  J=3 n0=1 tests=3  odd-even (signed)  best 5.39e-01 at a=56
+  J=3 n0=1 tests=3  odd+even (signed)  best 1.44e+00 at a=35
+  J=3 n0=1 tests=3  odd (signed)       best 1.41e+00 at a=46
+  J=3 n0=1 tests=3  even (signed)      best 1.40e+00 at a=47
+  J=3 n0=2 tests=2  odd-even           best 3.05e-01 at a=-34
+  J=3 n0=2 tests=2  odd+even           best 8.95e-01 at a=-96
+  J=3 n0=2 tests=2  odd                best 7.27e-01 at a=-96
+  J=3 n0=2 tests=2  even               best 7.43e-01 at a=-96
+  J=3 n0=2 tests=2  odd-even (signed)  best 7.37e-01 at a=72
+  J=3 n0=2 tests=2  odd+even (signed)  best 1.37e+00 at a=72
+  J=3 n0=2 tests=2  odd (signed)       best 1.36e+00 at a=72
+  J=3 n0=2 tests=2  even (signed)      best 1.37e+00 at a=72
+  J=3 n0=3 tests=1  odd-even           best 3.10e-01 at a=-2
+  J=3 n0=3 tests=1  odd+even           best 1.38e-01 at a=-96
+  J=3 n0=3 tests=1  odd                best 1.41e-01 at a=-96
+  J=3 n0=3 tests=1  even               best 1.36e-01 at a=-96
+  J=3 n0=3 tests=1  odd-even (signed)  best 3.84e-01 at a=72
+  J=3 n0=3 tests=1  odd+even (signed)  best 8.27e-01 at a=72
+  J=3 n0=3 tests=1  odd (signed)       best 8.26e-01 at a=72
+  J=3 n0=3 tests=1  even (signed)      best 8.28e-01 at a=72
+  J=4 n0=0 tests=3  odd-even           best 2.04e-01 at a=-96
+  J=4 n0=0 tests=3  odd+even           best 3.34e-01 at a=-96
+  J=4 n0=0 tests=3  odd                best 3.00e-01 at a=-96
+  J=4 n0=0 tests=3  even               best 2.98e-01 at a=-96
+  J=4 n0=0 tests=3  odd-even (signed)  best 4.54e-01 at a=72
+  J=4 n0=0 tests=3  odd+even (signed)  best 1.26e+00 at a=72
+  J=4 n0=0 tests=3  odd (signed)       best 1.22e+00 at a=72
+  J=4 n0=0 tests=3  even (signed)      best 1.24e+00 at a=72
+  J=4 n0=1 tests=2  odd-even           best 1.13e-01 at a=-96
+  J=4 n0=1 tests=2  odd+even           best 1.83e-01 at a=-96
+  J=4 n0=1 tests=2  odd                best 1.83e-01 at a=-96
+  J=4 n0=1 tests=2  even               best 1.79e-01 at a=-96
+  J=4 n0=1 tests=2  odd-even (signed)  best 1.02e-01 at a=65
+  J=4 n0=1 tests=2  odd+even (signed)  best 1.41e+00 at a=-30
+  J=4 n0=1 tests=2  odd (signed)       best 1.38e+00 at a=31
+  J=4 n0=1 tests=2  even (signed)      best 1.38e+00 at a=31
+  J=4 n0=2 tests=1  odd-even           best 3.42e-02 at a=-96
+  J=4 n0=2 tests=1  odd+even           best 6.13e-02 at a=-96
+  J=4 n0=2 tests=1  odd                best 6.37e-02 at a=-96
+  J=4 n0=2 tests=1  even               best 5.65e-02 at a=-96
+  J=4 n0=2 tests=1  odd-even (signed)  best 1.52e-01 at a=-96
+  J=4 n0=2 tests=1  odd+even (signed)  best 9.95e-01 at a=72
+  J=4 n0=2 tests=1  odd (signed)       best 9.94e-01 at a=72
+  J=4 n0=2 tests=1  even (signed)      best 9.95e-01 at a=72
+  J=5 n0=0 tests=2  odd-even           best 3.41e-03 at a=-96
+  J=5 n0=0 tests=2  odd+even           best 6.34e-02 at a=-96
+  J=5 n0=0 tests=2  odd                best 4.08e-02 at a=-96
+  J=5 n0=0 tests=2  even               best 3.77e-02 at a=-96
+  J=5 n0=0 tests=2  odd-even (signed)  best 1.33e-02 at a=72
+  J=5 n0=0 tests=2  odd+even (signed)  best 9.93e-01 at a=71
+  J=5 n0=0 tests=2  odd (signed)       best 6.54e-01 at a=-96
+  J=5 n0=0 tests=2  even (signed)      best 6.42e-01 at a=-96
+  J=5 n0=1 tests=1  odd-even           best 7.03e-04 at a=-96
+  J=5 n0=1 tests=1  odd+even           best 3.37e-04 at a=-96
+  J=5 n0=1 tests=1  odd                best 5.20e-04 at a=-96
+  J=5 n0=1 tests=1  even               best 1.04e-05 at a=-95
+  J=5 n0=1 tests=1  odd-even (signed)  best 3.27e-03 at a=-96
+  J=5 n0=1 tests=1  odd+even (signed)  best 2.40e-01 at a=-96
+  J=5 n0=1 tests=1  odd (signed)       best 1.23e-01 at a=-96
+  J=5 n0=1 tests=1  even (signed)      best 1.20e-01 at a=-96
+== level 4: eta(tau)^a eta(2tau)^b eta(4tau)^c * columns ; a, b, c in [-48, 48]
+  u^-j, j<1          n0=3 tests=3  odd-even           best 1.29e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<1          n0=3 tests=3  odd+even           best 1.72e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<1          n0=3 tests=3  odd                best 1.71e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<1          n0=3 tests=3  odd-even (signed)  best 1.34e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<1          n0=3 tests=3  odd+even (signed)  best 1.72e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<1          n0=3 tests=3  odd (signed)       best 1.71e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<1          n0=4 tests=2  even               best 1.31e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<1          n0=4 tests=2  even (signed)      best 1.32e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<2          n0=0 tests=5  odd-even           best 7.84e-01 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  u^-j, j<2          n0=0 tests=5  odd+even           best 1.72e+00 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  u^-j, j<2          n0=0 tests=5  odd                best 1.70e+00 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  u^-j, j<2          n0=0 tests=5  even               best 1.71e+00 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  u^-j, j<2          n0=0 tests=5  odd-even (signed)  best 1.44e+00 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  u^-j, j<2          n0=0 tests=5  odd+even (signed)  best 1.73e+00 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  u^-j, j<2          n0=0 tests=5  odd (signed)       best 1.72e+00 at (a,b,c)=(8,20,48); below 1e-06: 0
+  u^-j, j<2          n0=0 tests=5  even (signed)      best 1.71e+00 at (a,b,c)=(8,20,48); below 1e-06: 0
+  u^-j, j<2          n0=1 tests=4  odd-even           best 5.67e-01 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  u^-j, j<2          n0=1 tests=4  odd+even           best 1.71e+00 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  u^-j, j<2          n0=1 tests=4  odd                best 1.67e+00 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  u^-j, j<2          n0=1 tests=4  even               best 1.67e+00 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  u^-j, j<2          n0=1 tests=4  odd-even (signed)  best 1.11e+00 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  u^-j, j<2          n0=1 tests=4  odd+even (signed)  best 1.72e+00 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  u^-j, j<2          n0=1 tests=4  odd (signed)       best 1.71e+00 at (a,b,c)=(-5,-48,-48); below 1e-06: 0
+  u^-j, j<2          n0=1 tests=4  even (signed)      best 1.69e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<2          n0=2 tests=3  odd-even           best 4.01e-01 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  u^-j, j<2          n0=2 tests=3  odd+even           best 1.63e+00 at (a,b,c)=(-48,48,48); below 1e-06: 0
+  u^-j, j<2          n0=2 tests=3  odd                best 1.51e+00 at (a,b,c)=(-48,48,48); below 1e-06: 0
+  u^-j, j<2          n0=2 tests=3  even               best 1.51e+00 at (a,b,c)=(-48,48,48); below 1e-06: 0
+  u^-j, j<2          n0=2 tests=3  odd-even (signed)  best 7.43e-01 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  u^-j, j<2          n0=2 tests=3  odd+even (signed)  best 1.68e+00 at (a,b,c)=(-48,48,48); below 1e-06: 0
+  u^-j, j<2          n0=2 tests=3  odd (signed)       best 1.61e+00 at (a,b,c)=(-48,48,48); below 1e-06: 0
+  u^-j, j<2          n0=2 tests=3  even (signed)      best 1.58e+00 at (a,b,c)=(-48,48,48); below 1e-06: 0
+  u^-j, j<2          n0=3 tests=2  odd-even           best 3.42e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<2          n0=3 tests=2  odd+even           best 1.29e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<2          n0=3 tests=2  odd                best 1.28e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<2          n0=3 tests=2  even               best 1.29e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<2          n0=3 tests=2  odd-even (signed)  best 5.12e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<2          n0=3 tests=2  odd+even (signed)  best 1.33e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<2          n0=3 tests=2  odd (signed)       best 1.33e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<2          n0=3 tests=2  even (signed)      best 1.34e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<2          n0=4 tests=1  even               best 6.04e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<2          n0=4 tests=1  even (signed)      best 7.18e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=0 tests=4  odd-even           best 3.73e-01 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  u^-j, j<3          n0=0 tests=4  odd+even           best 1.35e+00 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  u^-j, j<3          n0=0 tests=4  odd                best 1.32e+00 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  u^-j, j<3          n0=0 tests=4  even               best 1.33e+00 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  u^-j, j<3          n0=0 tests=4  odd-even (signed)  best 9.62e-01 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  u^-j, j<3          n0=0 tests=4  odd+even (signed)  best 1.49e+00 at (a,b,c)=(-9,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=0 tests=4  odd (signed)       best 1.46e+00 at (a,b,c)=(-9,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=0 tests=4  even (signed)      best 1.45e+00 at (a,b,c)=(-9,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=1 tests=3  odd-even           best 3.39e-01 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  u^-j, j<3          n0=1 tests=3  odd+even           best 1.30e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=1 tests=3  odd                best 1.29e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=1 tests=3  even               best 1.31e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=1 tests=3  odd-even (signed)  best 7.99e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=1 tests=3  odd+even (signed)  best 1.41e+00 at (a,b,c)=(48,48,-48); below 1e-06: 0
+  u^-j, j<3          n0=1 tests=3  odd (signed)       best 1.39e+00 at (a,b,c)=(48,48,-48); below 1e-06: 0
+  u^-j, j<3          n0=1 tests=3  even (signed)      best 1.39e+00 at (a,b,c)=(48,48,-48); below 1e-06: 0
+  u^-j, j<3          n0=2 tests=2  odd-even           best 3.26e-01 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  u^-j, j<3          n0=2 tests=2  odd+even           best 1.27e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=2 tests=2  odd                best 1.26e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=2 tests=2  even               best 1.27e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=2 tests=2  odd-even (signed)  best 6.01e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=2 tests=2  odd+even (signed)  best 1.35e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=2 tests=2  odd (signed)       best 1.35e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=2 tests=2  even (signed)      best 1.35e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=3 tests=1  odd-even           best 3.36e-01 at (a,b,c)=(-45,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=3 tests=1  odd+even           best 5.50e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=3 tests=1  odd                best 5.50e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=3 tests=1  even               best 5.50e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=3 tests=1  odd-even (signed)  best 4.60e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=3 tests=1  odd+even (signed)  best 7.74e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=3 tests=1  odd (signed)       best 7.74e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  u^-j, j<3          n0=3 tests=1  even (signed)      best 7.74e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=0 tests=5  odd-even           best 1.08e+00 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=0 tests=5  odd+even           best 1.72e+00 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=0 tests=5  odd                best 1.71e+00 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=0 tests=5  even               best 1.71e+00 at (a,b,c)=(-8,44,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=0 tests=5  odd-even (signed)  best 1.04e+00 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=0 tests=5  odd+even (signed)  best 1.72e+00 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=0 tests=5  odd (signed)       best 1.71e+00 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=0 tests=5  even (signed)      best 1.71e+00 at (a,b,c)=(-8,44,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=1 tests=4  odd-even           best 8.22e-01 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=1 tests=4  odd+even           best 1.70e+00 at (a,b,c)=(-23,-46,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=1 tests=4  odd                best 1.65e+00 at (a,b,c)=(-23,-48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=1 tests=4  even               best 1.63e+00 at (a,b,c)=(-23,-48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=1 tests=4  odd-even (signed)  best 7.29e-01 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=1 tests=4  odd+even (signed)  best 1.71e+00 at (a,b,c)=(-23,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=1 tests=4  odd (signed)       best 1.66e+00 at (a,b,c)=(-23,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=1 tests=4  even (signed)      best 1.64e+00 at (a,b,c)=(-23,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=2 tests=3  odd-even           best 5.86e-01 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=2 tests=3  odd+even           best 1.67e+00 at (a,b,c)=(48,48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=2 tests=3  odd                best 1.59e+00 at (a,b,c)=(48,48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=2 tests=3  even               best 1.56e+00 at (a,b,c)=(48,48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=2 tests=3  odd-even (signed)  best 4.94e-01 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=2 tests=3  odd+even (signed)  best 1.62e+00 at (a,b,c)=(48,48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=2 tests=3  odd (signed)       best 1.50e+00 at (a,b,c)=(48,48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=2 tests=3  even (signed)      best 1.49e+00 at (a,b,c)=(48,48,48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=3 tests=2  odd-even           best 4.21e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=3 tests=2  odd+even           best 1.33e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=3 tests=2  odd                best 1.32e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=3 tests=2  even               best 1.33e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=3 tests=2  odd-even (signed)  best 3.80e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=3 tests=2  odd+even (signed)  best 1.29e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=3 tests=2  odd (signed)       best 1.28e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=3 tests=2  even (signed)      best 1.30e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=4 tests=1  even               best 7.15e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<2     n0=4 tests=1  even (signed)      best 6.06e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=0 tests=4  odd-even           best 6.87e-01 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=0 tests=4  odd+even           best 1.37e+00 at (a,b,c)=(-47,-48,48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=0 tests=4  odd                best 1.36e+00 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=0 tests=4  even               best 1.37e+00 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=0 tests=4  odd-even (signed)  best 4.69e-01 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=0 tests=4  odd+even (signed)  best 1.36e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=0 tests=4  odd (signed)       best 1.34e+00 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=0 tests=4  even (signed)      best 1.35e+00 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=1 tests=3  odd-even           best 5.20e-01 at (a,b,c)=(-48,-30,48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=1 tests=3  odd+even           best 1.47e+00 at (a,b,c)=(28,48,48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=1 tests=3  odd                best 1.42e+00 at (a,b,c)=(-48,48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=1 tests=3  even               best 1.41e+00 at (a,b,c)=(-48,48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=1 tests=3  odd-even (signed)  best 3.87e-01 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=1 tests=3  odd+even (signed)  best 1.31e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=1 tests=3  odd (signed)       best 1.31e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=1 tests=3  even (signed)      best 1.32e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=2 tests=2  odd-even           best 5.11e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=2 tests=2  odd+even           best 1.35e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=2 tests=2  odd                best 1.34e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=2 tests=2  even               best 1.35e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=2 tests=2  odd-even (signed)  best 3.53e-01 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=2 tests=2  odd+even (signed)  best 1.27e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=2 tests=2  odd (signed)       best 1.26e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=2 tests=2  even (signed)      best 1.27e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=3 tests=1  odd-even           best 4.01e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=3 tests=1  odd+even           best 7.72e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=3 tests=1  odd                best 7.71e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=3 tests=1  even               best 7.72e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=3 tests=1  odd-even (signed)  best 3.54e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=3 tests=1  odd+even (signed)  best 5.52e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=3 tests=1  odd (signed)       best 5.52e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  (u+16)^-j, j<3     n0=3 tests=1  even (signed)      best 5.52e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=0 tests=4  odd-even           best 4.75e-01 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=0 tests=4  odd+even           best 1.39e+00 at (a,b,c)=(-28,-47,48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=0 tests=4  odd                best 1.36e+00 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=0 tests=4  even               best 1.37e+00 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=0 tests=4  odd-even (signed)  best 6.68e-01 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=0 tests=4  odd+even (signed)  best 1.46e+00 at (a,b,c)=(-28,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=0 tests=4  odd (signed)       best 1.40e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=0 tests=4  even (signed)      best 1.40e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=1 tests=3  odd-even           best 4.01e-01 at (a,b,c)=(-48,-48,48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=1 tests=3  odd+even           best 1.35e+00 at (a,b,c)=(-48,8,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=1 tests=3  odd                best 1.33e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=1 tests=3  even               best 1.34e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=1 tests=3  odd-even (signed)  best 5.24e-01 at (a,b,c)=(48,-48,48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=1 tests=3  odd+even (signed)  best 1.35e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=1 tests=3  odd (signed)       best 1.34e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=1 tests=3  even (signed)      best 1.35e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=2 tests=2  odd-even           best 3.57e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=2 tests=2  odd+even           best 1.31e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=2 tests=2  odd                best 1.30e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=2 tests=2  even               best 1.31e+00 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=2 tests=2  odd-even (signed)  best 4.16e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=2 tests=2  odd+even (signed)  best 1.31e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=2 tests=2  odd (signed)       best 1.31e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=2 tests=2  even (signed)      best 1.32e+00 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=3 tests=1  odd-even           best 3.42e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=3 tests=1  odd+even           best 6.58e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=3 tests=1  odd                best 6.58e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=3 tests=1  even               best 6.59e-01 at (a,b,c)=(-48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=3 tests=1  odd-even (signed)  best 3.76e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=3 tests=1  odd+even (signed)  best 6.61e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=3 tests=1  odd (signed)       best 6.60e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+  1, 1/u, 1/(u+16)   n0=3 tests=1  even (signed)      best 6.61e-01 at (a,b,c)=(48,-48,-48); below 1e-06: 0
+level 4 near hits (relative residual below 1e-06): 0
+time 214 s

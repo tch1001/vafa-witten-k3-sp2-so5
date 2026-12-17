@@ -1,0 +1,40 @@
+== plain kernel, c = +2^-11 (invariant): tests on odd - even
+   shift 9/2  free numbers 4: charge 4: wants 3, count 42; charge 5: wants 51/2, count 1305; charge 6: wants 166, count 55776  ->  fails
+   shift 5    free numbers 4: charge 4: wants 16, count 42; charge 5: wants 390, count 1305; charge 6: wants 5184, count 55776  ->  fails
+   shift 11/2 free numbers 5: charge 5: wants 3173/2, count 1305; charge 6: wants 41324, count 55776  ->  fails
+   shift 6    free numbers 5: charge 5: wants 3147, count 1305; charge 6: wants 139760, count 55776  ->  fails
+   shift 13/2 free numbers 6: charge 6: wants 232518, count 55776  ->  fails
+   shift 7    free numbers 6: charge 6: wants 159608, count 55776  ->  fails
+   shift 15/2 free numbers 7: no test possible with charges up to 6
+   shift 8    free numbers 7: no test possible with charges up to 6
+   shift 17/2 free numbers 8: no test possible with charges up to 6
+== plain kernel, c = -2^-11 (anti-invariant): tests on odd - even
+   shift 9/2  free numbers 3: charge 3: wants 0, count 1/4; charge 4: wants 0, count 42; charge 5: wants 0, count 1305; charge 6: wants 0, count 55776  ->  fails
+   shift 5    free numbers 4: charge 4: wants -16, count 42; charge 5: wants -378, count 1305; charge 6: wants -5184, count 55776  ->  fails
+   shift 11/2 free numbers 4: charge 4: wants -3, count 42; charge 5: wants -2003/2, count 1305; charge 6: wants -36994, count 55776  ->  fails
+   shift 6    free numbers 5: charge 5: wants -2997, count 1305; charge 6: wants -138768, count 55776  ->  fails
+   shift 13/2 free numbers 5: charge 5: wants -897/2, count 1305; charge 6: wants -206316, count 55776  ->  fails
+   shift 7    free numbers 6: charge 6: wants -136456, count 55776  ->  fails
+   shift 15/2 free numbers 6: charge 6: wants -6554, count 55776  ->  fails
+   shift 8    free numbers 7: no test possible with charges up to 6
+   shift 17/2 free numbers 7: no test possible with charges up to 6
+== twisted kernel, c = +2^-11 (invariant): tests on odd + even
+   shift 9/2  free numbers 4: charge 4: wants 3, count 654; charge 5: wants 51/2, count 257817; charge 6: wants 166, count 38120096  ->  fails
+   shift 5    free numbers 4: charge 4: wants 16, count 654; charge 5: wants 390, count 257817; charge 6: wants 5184, count 38120096  ->  fails
+   shift 11/2 free numbers 5: charge 5: wants 17861/2, count 257817; charge 6: wants 103748, count 38120096  ->  fails
+   shift 6    free numbers 5: charge 5: wants 42315, count 257817; charge 6: wants 1094480, count 38120096  ->  fails
+   shift 13/2 free numbers 6: charge 6: wants 5960622, count 38120096  ->  fails
+   shift 7    free numbers 6: charge 6: wants 17700008, count 38120096  ->  fails
+   shift 15/2 free numbers 7: no test possible with charges up to 6
+   shift 8    free numbers 7: no test possible with charges up to 6
+   shift 17/2 free numbers 8: no test possible with charges up to 6
+== twisted kernel, c = -2^-11 (anti-invariant): tests on odd + even
+   shift 9/2  free numbers 3: charge 3: wants 0, count 1/4; charge 4: wants 0, count 654; charge 5: wants 0, count 257817; charge 6: wants 0, count 38120096  ->  fails
+   shift 5    free numbers 4: charge 4: wants -16, count 654; charge 5: wants -378, count 257817; charge 6: wants -5184, count 38120096  ->  fails
+   shift 11/2 free numbers 4: charge 4: wants -3, count 654; charge 5: wants -2003/2, count 257817; charge 6: wants -36994, count 38120096  ->  fails
+   shift 6    free numbers 5: charge 5: wants -42165, count 257817; charge 6: wants -1064112, count 38120096  ->  fails
+   shift 13/2 free numbers 5: charge 5: wants -15585/2, count 257817; charge 6: wants -2657988, count 38120096  ->  fails
+   shift 7    free numbers 6: charge 6: wants -17309656, count 38120096  ->  fails
+   shift 15/2 free numbers 6: charge 6: wants -2948834, count 38120096  ->  fails
+   shift 8    free numbers 7: no test possible with charges up to 6
+   shift 17/2 free numbers 7: no test possible with charges up to 6

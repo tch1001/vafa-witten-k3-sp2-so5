@@ -1,0 +1,13 @@
+class sizes: zero 1, even nonzero 2098175, odd 2096128
+duality matrix  sum_{v in column class} (-1)^(u.v),  u in row class:
+   zero  [1, 2098175, 2096128]
+   even  [1, 1023, -1024]
+   odd   [1, -1025, 1024]
+Gauss sum: sum_v (-1)^(q(v)+u.v) = 2^11 (-1)^q(u) for all 2^22 classes u: OK
+twisted kernel (-1)^(q(u)+u.v+q(v)), same layout:
+   zero  [1, 2098175, -2096128]
+   even  [1, 1023, 1024]
+   odd   [-1, 1025, 1024]
+both kernels square to 2^22 times the identity (checked on the 3x3 matrices):
+   OK
+eigen-combinations: plain kernel fixes f_o - f_e; twisted kernel fixes f_o + f_e

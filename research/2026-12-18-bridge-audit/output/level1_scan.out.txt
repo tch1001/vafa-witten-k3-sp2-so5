@@ -1,0 +1,33 @@
+== part 1: weight -12 for the full modular group (tau -> -1/tau in place of tau -> -1/(2tau))
+   odd - even, shift 7/2 : numbers taken as input 3 (charges from 0) -> fails (charge 3: wants 0, count 1/4; charge 4: wants 0, count 42; charge 5: wants 0, count 1305)
+   odd - even, shift 4   : numbers taken as input 4 (charges from 0) -> fails (charge 4: wants 6, count 42; charge 5: wants 81, count 1305; charge 6: wants 800, count 55776)
+   odd - even, shift 9/2 : numbers taken as input 4 (charges from 0) -> fails (charge 4: wants -117, count 42; charge 5: wants -17037/2, count 1305; charge 6: wants -266442, count 55776)
+   odd - even, shift 5   : numbers taken as input 5 (charges from 0) -> fails (charge 5: wants 50166, count 1305; charge 6: wants 6567208, count 55776)
+   odd - even, shift 11/2: numbers taken as input 5 (charges from 0) -> fails (charge 5: wants -67419/2, count 1305; charge 6: wants -23346196, count 55776)
+   odd - even, shift 6   : numbers taken as input 6 (charges from 0) -> fails (charge 6: wants 17855808, count 55776)
+   odd - even, shift 13/2: numbers taken as input 6 (charges from 0) -> fails (charge 6: wants -3054986, count 55776)
+   odd - even, shift 7   : numbers taken as input 7, no test possible with charges up to 6
+   odd - even, shift 15/2: numbers taken as input 7, no test possible with charges up to 6
+   odd - even, shift 8   : numbers taken as input 8, no test possible with charges up to 6
+   odd - even, shift 17/2: numbers taken as input 8, no test possible with charges up to 6
+   odd - even, shift 9   : numbers taken as input 9, no test possible with charges up to 6
+   odd - even, shift 19/2: numbers taken as input 9, no test possible with charges up to 6
+   odd - even, shift 10  : numbers taken as input 10, no test possible with charges up to 6
+   odd + even, shift 7/2 : numbers taken as input 3 (charges from 0) -> fails (charge 3: wants 0, count 1/4; charge 4: wants 0, count 654; charge 5: wants 0, count 257817)
+   odd + even, shift 4   : numbers taken as input 4 (charges from 0) -> fails (charge 4: wants 6, count 654; charge 5: wants 81, count 257817; charge 6: wants 800, count 38120096)
+   odd + even, shift 9/2 : numbers taken as input 4 (charges from 0) -> fails (charge 4: wants -117, count 654; charge 5: wants -17037/2, count 257817; charge 6: wants -266442, count 38120096)
+   odd + even, shift 5   : numbers taken as input 5 (charges from 0) -> fails (charge 5: wants 64854, count 257817; charge 6: wants 6765496, count 38120096)
+   odd + even, shift 11/2: numbers taken as input 5 (charges from 0) -> fails (charge 5: wants -640251/2, count 257817; charge 6: wants -44199484, count 38120096)
+   odd + even, shift 6   : numbers taken as input 6 (charges from 0) -> fails (charge 6: wants 144350880, count 38120096)
+   odd + even, shift 13/2: numbers taken as input 6 (charges from 0) -> fails (charge 6: wants -157505570, count 38120096)
+   odd + even, shift 7   : numbers taken as input 7, no test possible with charges up to 6
+   odd + even, shift 15/2: numbers taken as input 7, no test possible with charges up to 6
+   odd + even, shift 8   : numbers taken as input 8, no test possible with charges up to 6
+   odd + even, shift 17/2: numbers taken as input 8, no test possible with charges up to 6
+   odd + even, shift 9   : numbers taken as input 9, no test possible with charges up to 6
+   odd + even, shift 19/2: numbers taken as input 9, no test possible with charges up to 6
+   odd + even, shift 10  : numbers taken as input 10, no test possible with charges up to 6
+
+== part 2: free weight, eta(tau)^e times a quasi-modular form of weight k
+   cases 898212, of which with at least one test 482341; exact fits 0
+time 6 s

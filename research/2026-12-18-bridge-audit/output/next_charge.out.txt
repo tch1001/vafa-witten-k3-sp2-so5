@@ -1,0 +1,5 @@
+shift 15/2 free numbers 7, all used by charges 0..6 (reproduced: True)
+      odd minus even wanted at charge 7: 50392683/4 = 12598170.75 ; at charge 8: 1392731610
+shift 8    free numbers 7, all used by charges 0..6 (reproduced: True)
+      odd minus even wanted at charge 7: 11585229/2 = 5792614.50 ; at charge 8: 1063932144
+shift 17/2 free numbers 8: charge 7 is not fixed either

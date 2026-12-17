@@ -1,0 +1,28 @@
+ok   p96 starts 1, 96, 4752, 161408 (4 per point: 24*4 = 96)
+ok   odd class, charge 6 row 'stable bundle of charge 5, one defect': 48,552 * 96 = 4,660,992
+ok   even class, same row: 48,576 * 96 = 4,663,296
+ok   one point of length 2 or two points: 24*14 + 276*16 = 4752
+ok   charge 5: bundles with defects alone give 48552 <= count 129561
+ok   charge 6: bundles with defects alone give 9503344 <= count 19087936
+ok   log of the defect factor at y = 0.20: 43.3841, asymptotic form 43.3841
+ok   log of the defect factor at y = 0.05: 357.6030, asymptotic form 357.6030
+ok   log of the defect factor at y = 0.01: 2291.9746, asymptotic form 2291.9746
+
+shift   exponent of bridge   exponent of defect gas   bound violated below y ~   i.e. beyond charge ~
+ 4.5    4 pi sqrt(2.25 n)      4 pi sqrt(4 n)           0.2745                    30
+ 5.0    4 pi sqrt(2.50 n)      4 pi sqrt(4 n)           0.1796                    78
+ 5.5    4 pi sqrt(2.75 n)      4 pi sqrt(4 n)           0.1223                    184
+ 6.0    4 pi sqrt(3.00 n)      4 pi sqrt(4 n)           0.0800                    468
+ 6.5    4 pi sqrt(3.25 n)      4 pi sqrt(4 n)           0.0493                    1338
+ 7.0    4 pi sqrt(3.50 n)      4 pi sqrt(4 n)           0.0269                    4843
+ 7.5    4 pi sqrt(3.75 n)      4 pi sqrt(4 n)           0.0104                    34661
+ 8.0    4 pi sqrt(4.00 n)      4 pi sqrt(4 n)           never (allowed)
+
+ok   prod (1 - q^m)^96 starts 1, -96, 4464, -133760
+counts divided by the defect factor, charges 3..6:
+   odd : ['1/4', '324', '97269', '8170112']
+   even: ['0', '306', '98880', '8085568']
+   odd - even: ['1/4', '18', '-1611', '84544']
+   (only a diagnostic: strictly semistable objects do not carry the free defect factor)
+
+failures: 0
