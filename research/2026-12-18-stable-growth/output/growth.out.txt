@@ -1,0 +1,182 @@
+ok   closed formula = stratum engine (stable_bundles.py) for the symplectic bundles, charges 4 to 10, both classes
+ok   closed formula = stratum engine for the self-dual bundles at every charge the engine ran
+
+A. growth
+   stable symplectic bundles s(k), odd class, and the power law (7/32) pi^24 k^23 / 23!
+       k                               s(k)       s(k)/law    s(k)/s(k-1)     exponent
+       5                              48552       0.563438            nan          nan
+       6                            4842352       0.848256      99.735377       25.244
+       7                          188488740       0.952752      38.925039       23.754
+       8                         4211861856       0.987083      22.345430       23.265
+       9                        63887282328       0.997209      15.168418       23.087
+      10                       722655177456       0.999725      11.311409       23.024
+      12                     47891474592176       1.000090       7.398117       23.000
+      16                  35793889336862880       0.999997       4.412263       23.000
+      24              401706747810645179392       1.000000       2.661450       23.000
+      50       8617090966900771209969226128       1.000000       1.591477       23.000
+     100 72285398221725546373014421824721248       1.000000       1.260058       23.000
+     200 606373869805952181322688322002887216077504       1.000000       1.122197       23.000
+     400 5086632695245168913049394302585676668101774272992       1.000000       1.059262       23.000
+ok   s(k)/s(k-1) falls towards 1 (no exponential growth): 1.3 at charge 100, 1.06 at charge 400
+ok   s(k) is within 1 per cent of (7/32) pi^24 k^23 / 23! from charge 10 on, in both classes
+ok   all s(k) > 0 for k = 5 .. 400, both classes
+
+   generating functions at x = e^-t, times (t/pi)^24   (limits: 1/4, 1/32, 7/32, 1/8)
+        t    self-dual   orthogonal   symplectic        pairs
+     0.60   0.25000000   0.03125000   0.21875000   0.12500000
+     0.45   0.25000000   0.03125000   0.21875000   0.12500000
+     0.30   0.25000000   0.03125000   0.21875000   0.12500000
+     0.20   0.25000000   0.03125000   0.21875000   0.12500000
+     0.15   0.24999999   0.03125000   0.21874999   0.12499999
+ok   constants 1/4 (self-dual), 1/32 (orthogonal), 7/32 (symplectic), 1/8 (pairs) to 5 digits
+ok   same constants in the even class
+
+   odd minus even, stable symplectic, charges 4 to 10: 0, -24, 624, -8028, 68544, -434408, 2148528
+ok   it alternates in sign from charge 5 to 10 and is below 3 parts in a million of s(10)
+ok   LF2(z)^2 prod(1 - z^2m)^-96 = prod(1 - z^m)^-48 up to z^59 (two rank 2 pieces with defects = two Hilbert schemes)
+
+B. the stable rows of the tables at charges 4 to 7
+ok   the charge 7 output has 8 tables (charges 4 to 7, odd then even)
+   class  k              total   stable + defects    pairs + defects   strictly semist.      share
+   odd    4                348                  0                276                 72     20.69%
+   odd    5             129561              48552              75624               5385      4.16%
+   odd    6           19087936            9503344            9290368             294224      1.54%
+   odd    7       3198320073/2          884073636          704251080         21670641/2      0.68%
+   even   4                306                  0                276                 30      9.80%
+   even   5             128256              48576              75648               4032      3.14%
+   even   6           19032160            9505024            9292096             235040      1.23%
+   even   7         1598375424          884135808          704315904            9923712      0.62%
+ok   rows "stable bundle + defects" = coefficients of S(x) prod(1-x^m)^-96, charges 4 to 7, both classes
+ok   rows "orthogonal sum + defects" = coefficients of Pairs(x) prod(1-x^m)^-96, charges 4 to 7, both classes
+ok   totals 348, 129,561, 19,087,936, 1,599,160,036.5 (odd) and 306, 128,256, 19,032,160, 1,598,375,424 (even)
+ok   odd minus even: 1/4, 42, 1305, 55,776, 784,612.5
+
+C. the growth bound, rerun
+   y -> 0.  rule, stable families:  Z_odd(iy) >= (11/32) 2^-24 y^24 e^(8 pi/y) (1 + o(1))
+            bridge, shift s:        Z_odd(iy)  = (5/1024)     y^12 e^(pi s/y) (1 + o(1))
+
+   log10 of (bridge value / stable families of the rule) at tau = iy
+         y       s = 6       s = 7     s = 7.5       s = 8     s = 8.5       s = 9      s = 10
+   0.10000      -10.46        2.91        9.60       16.29       22.97       29.66       43.03
+   0.07000      -20.13       -0.83        8.82       18.47       28.12       37.77       57.07
+   0.05000      -33.86       -6.71        6.87       20.44       34.02       47.59       74.75
+   0.03500      -55.31      -16.42        3.02       22.47       41.91       61.35      100.24
+   0.02500      -84.68      -30.18       -2.92       24.33       51.58       78.84      133.34
+   0.01250     -190.15      -81.04      -26.48       28.08       82.64      137.19      246.31
+   0.00625     -404.81     -186.52      -77.38       31.76      140.90      250.04      468.32
+ok   s < 8: the ratio falls without bound as y -> 0, so the stable families alone exceed the bridge value
+   at s = 8 the ratio times y^12 x^-4: 238313, 238313, 238313, 238313, 238313, 238313, 238313;  (5/1024) / ((11/32) 2^-24) = 238313
+ok   s = 8: the bridge value is 2.383e+05 y^-12 times the stable families
+ok   s > 8: the bridge value exceeds them exponentially
+   so at shift 8 the reduced series of the rule would need coefficients growing like k^35, the stable families give k^23;
+   above 8 it would need exponential growth.  Only the strictly semistable families are left to supply it.
+ok   sum_k e(K3^[4k-15]) x^k = x^4 2^-26 y^12 e^(8 pi/y) to 3 digits at y = 0.25, 0.2: all rank 4 sheaves of the class
+   the bridge at shift 8, (5/1024) y^12 e^(8 pi/y), is 5 x 2^16 = 327680 times that; above shift 8 exponentially more
+   counted totals over e(K3^[4k-15]), charges 4 to 7:  odd 14.5000, 0.7351, 0.1333, 0.0379;  even 12.7500, 0.7277, 0.1329, 0.0379
+ok   the counted totals fall from 14.5 to 0.04 times e(K3^[4k-15]) between charges 4 and 7 (both classes: decreasing)
+
+D. the bridge for odd minus even, at weight -w, shift s
+ok   weight -12, shift 8: inputs up to charge 6, predicts D(7) = 11,585,229/2 (charge 7 note)
+ok   weight -12, shift 6: predicts D(5) = 3,147 and shift 13/2: D(6) = 232,518, shift 7: D(6) = 159,608 (earlier notes)
+
+   every weight and shift that predicts something from the five numbers D(3..7) = 1/4, 42, 1305, 55,776, 784,612.5
+   weight  shift  inputs to   predictions (wanted / counted)
+      -12    9/2          3   D(4): 3 / 42; D(5): 51/2 / 1305
+      -12      5          3   D(4): 16 / 42; D(5): 390 / 1305
+      -12   11/2          4   D(5): 3173/2 / 1305; D(6): 41324 / 55776
+      -12      6          4   D(5): 3147 / 1305; D(6): 139760 / 55776
+      -12   13/2          5   D(6): 232518 / 55776; D(7): 47543233/4 / 1569225/2
+      -12      7          5   D(6): 159608 / 55776; D(7): 17678430 / 1569225/2
+      -12   15/2          6   D(7): 50392683/4 / 1569225/2
+      -12      8          6   D(7): 11585229/2 / 1569225/2
+      -24      6          3   D(4): 6 / 42; D(5): 87 / 1305
+      -24   13/2          3   D(4): 19 / 42; D(5): 1215/2 / 1305
+      -24      7          4   D(5): 2044 / 1305; D(6): 63768 / 55776
+      -24   15/2          4   D(5): 6897/2 / 1305; D(6): 174684 / 55776
+      -24      8          5   D(6): 227488 / 55776; D(7): 28127717/2 / 1569225/2
+      -24   17/2          5   D(6): 136398 / 55776; D(7): 70389909/4 / 1569225/2
+      -24      9          6   D(7): 10487079 / 1569225/2
+      -24   19/2          6   D(7): 18490847/4 / 1569225/2
+      -36   15/2          3   D(4): 9 / 42; D(5): 369/2 / 1305
+      -36      8          3   D(4): 22 / 42; D(5): 861 / 1305
+      -36   17/2          4   D(5): 4931/2 / 1305; D(6): 90532 / 55776
+      -36      9          4   D(5): 3714 / 1305; D(6): 210184 / 55776
+      -36   19/2          5   D(6): 217094 / 55776; D(7): 63401743/4 / 1569225/2
+      -36     10          5   D(6): 109696 / 55776; D(7): 33572295/2 / 1569225/2
+      -36   21/2          6   D(7): 33822921/4 / 1569225/2
+      -36     11          6   D(7): 3744160 / 1569225/2
+      -48      9          3   D(4): 12 / 42; D(5): 318 / 1305
+      -48   19/2          3   D(4): 25 / 42; D(5): 2301/2 / 1305
+      -48     10          4   D(5): 2851 / 1305; D(6): 120752 / 55776
+      -48   21/2          4   D(5): 7887/2 / 1305; D(6): 245396 / 55776
+      -48     11          5   D(6): 201768 / 55776; D(7): 17136028 / 1569225/2
+      -48   23/2          5   D(6): 79934 / 55776; D(7): 60809283/4 / 1569225/2
+      -48     12          6   D(7): 13133961/2 / 1569225/2
+ok   no weight in {-12, -24, -36, -48} and no shift fits the counted odd minus even
+
+   crude test of "three kinds of defect": D'(x) = D(x) prod(1 - x^m)^24, weight -12
+   D' = 1/4, 36, 360, 34672, -285768
+      -12    9/2          3   D'(4): 3 / 36; D'(5): 51/2 / 360
+      -12      5          3   D'(4): 16 / 36; D'(5): 390 / 360
+      -12   11/2          4   D'(5): 3029/2 / 360; D'(6): 40712 / 34672
+      -12      6          4   D'(5): 2763 / 360; D'(6): 130400 / 34672
+      -12   13/2          5   D'(6): 195198 / 34672; D'(7): 43601833/4 / -285768
+      -12      7          5   D'(6): 88112 / 34672; D'(7): 14422470 / -285768
+      -12   15/2          6   D'(7): 29652483/4 / -285768
+      -12      8          6   D'(7): 5463029/2 / -285768
+ok   the crude three-defect series fits at no shift either (a real test needs a recount of the defect strata)
+
+   constants as y -> 0, odd class (a_0(0) = 5/32 from the rule):
+   bridge, weight -12:  Z_odd = (5/1024) y^12 e^(pi s/y)
+   four kinds of defect (rule):   Z_odd = C 2^-24 y^24 e^(8 pi/y),  C = 11/32 from the stable families
+   three kinds of defect:         Z_odd = C 2^-24 y^12 e^(6 pi/y),  the bridge at shift 6 would need C = 5 x 2^14 = 81920
+
+E. what the bundle counts suggest: shift 9/2 with the defect factor (eta(tau) eta(2 tau))^-36
+ok   identity: LF2(z) LF2(-z) = prod (1 - x^m)^24 (1 - x^2m)^24 with x = z^2, up to x^60
+ok   pairs, odd minus even = (x^3 / 2) [ prod (1-x^m)^24 (1-x^2m)^24 - LF2(-x) ], charges 3 to 63
+ok   (1/2) pairs + (1/4) (X (x) W), odd minus even = (x^3 / 4) prod (1-x^m)^24 (1-x^2m)^24 exactly
+ok   bridge at shift 9/2: D = 1/4, 3, 51/2, ... = (x^3/4) prod (1-x^m)^24 (1-x^2m)^24 times the defect factor
+   so with weights 1/2 for a pair and 1/4 for X (x) W, the rank 2 part of the bundle counts gives the
+   shift 9/2 function for odd minus even at every charge, if each stable bundle carries the factor (eta eta)^-36.
+   rule, rows without defects, odd minus even, charges 3 to 7: 1/4, -30, 573, -5456, 66813/2
+ok   they equal (x^3/2) prod(1-x^m)^24(1-x^2m)^24 + x^3 LF2(-x) (3/4 - B(x)) - (orthogonal, odd minus even: -24 at charge 7) at charges 3 to 7
+   minus the shift 9/2 form (1/4, -6, 57, -224, -483/2): 0, -24, 516, -5232, 33648
+   the remainder is (x^3/4) prod(...) from the pairs counted 1 and not 1/2, plus x^3 LF2(-x) (3/4 - B(x)) from
+   the stable bundles, the self-extensions and X (x) W: the terms that involve one rank 2 bundle twice.
+   constants: this reading wants B_odd -> 2 a_0(0) = 10/32 times (pi/t)^24;
+   the stable symplectic bundles give 7/32, the pairs 4/32 at weight 1 (2/32 at weight 1/2): 11/32 or 9/32.
+ok   the constants are of the same order (9/32 or 11/32 against 10/32), where the rule with four kinds of defect is off by 2^18
+
+F. the whole bridge at shift 9/2, divided by the defect factor, against the bundle counts
+ok   V- needs 3 numbers and gives the zero flux value at charge 3: a_0(3) = 119/4
+ok   the D found here agrees with the solver of part D (3, 51/2 at charges 4, 5)
+   bridge at shift 9/2, even class, charges 4 to 7: 1035/8, 162915/2, 39760595/4, 583996965
+   bridge at shift 9/2, odd class,  charges 3 to 7: 1/4, 1059/8, 81483, 39761259/4, 2335991565/4
+   counted totals (weight 1), even: 306, 128256, 19032160, 1598375424
+   counted totals (weight 1), odd:  1/4, 348, 129561, 19087936, 3198320073/2
+ok   nothing below charge 3 (charge 4 in the even class), and the totals are far from the counts (1035/8 against 306 at charge 4)
+   divided by the defect factor (eta eta)^-36: bundle level numbers the bridge would want, against
+   self-dual stable bundles + (1/2) pairs from this folder (closed formula; charge 11 is beyond the engine check)
+   class     k       bridge / defects    self-dual + pairs/2     difference   relative    B / law
+   even      4                 1035/8                    138          -69/8  -6.67e-02    0.17804
+   even      5                  76800                  73152           3648   4.75e-02    0.62388
+   even      6                7079870                6996480          83390   1.18e-02    0.86815
+   even      7              271011840              270187392         824448   3.04e-03    0.95892
+   even      8             6027157965             6022314864        4843101   8.04e-04    0.98876
+   even      9            91301611520            91285582208       16029312   1.76e-04    0.99758
+   even     10          1032405831480          1032381244992       24586488   2.38e-05    0.99976
+   even     11          9247696527360          9247750547328      -54019968  -5.84e-06    1.00011
+   odd       4                  987/8                    138         -117/8  -1.19e-01    0.16978
+   odd       5                  76857                  73116           3741   4.87e-02    0.62434
+   odd       6                7079646                6997392          82254   1.16e-02    0.86812
+   odd       7            542023197/2              270176304      1670589/2   3.08e-03    0.95892
+   odd       8             6027163773             6022401936        4761837   7.90e-04    0.98876
+   odd       9            91301593862            91285077120       16516742   1.81e-04    0.99758
+   odd      10          1032405804984          1032383606640       22198344   2.15e-05    0.99976
+   odd      11       36990787248699/4          9247741089378   -177108813/4  -4.79e-06    1.00011
+ok   the two agree to 5% at charge 5, 0.3% at charge 7 and 2 parts in 100,000 at charge 10, and are not equal
+ok   the difference changes sign at charge 11, so it is not a count of further families with positive weights
+ok   leading constants: self-dual 8/32 + pairs at weight 1/2, 2/32 = 10/32 = 2 a_0(0), the constant the bridge wants
+ok   bundle level odd minus even from the bridge: 1/4, -6, 57, -224, -483/2 (part E)
+
+36 checks, 0 failed   (2 s)

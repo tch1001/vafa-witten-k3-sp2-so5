@@ -1,0 +1,82 @@
+1. engine against strata.py (one Kac polynomial per stratum), charges 4 to 7
+   odd  charge 4: boundary e-sum 24, sigma-sum 24 (strata.py)   24, 24 (engine)
+   odd  charge 5: boundary e-sum 127704, sigma-sum 600 (strata.py)   127704, 600 (engine)
+   odd  charge 6: boundary e-sum 34656848, sigma-sum 7824 (strata.py)   34656848, 7824 (engine)
+   odd  charge 7: boundary e-sum 13962504468, sigma-sum 2417652 (strata.py)   13962504468, 2417652 (engine)
+ok   odd class: e-sum and sigma-sum of all boundary strata agree at charges 4 to 7
+   even charge 4: boundary e-sum 24, sigma-sum 24 (strata.py)   24, 24 (engine)
+   even charge 5: boundary e-sum 127680, sigma-sum 576 (strata.py)   127680, 576 (engine)
+   even charge 6: boundary e-sum 34641280, sigma-sum 8448 (strata.py)   34641280, 8448 (engine)
+   even charge 7: boundary e-sum 13963469184, sigma-sum 2409600 (strata.py)   13963469184, 2409600 (engine)
+ok   even class: e-sum and sigma-sum of all boundary strata agree at charges 4 to 7
+
+2. the universal series against product formulas
+ok   r_a, r_b, r_c, r_d (sums over partitions) equal their product formulas up to y^8 at q = 2, 3, 5, -3
+
+3. closed forms for the sigma-sums
+ok   one rank 4 piece + points (380 cases): A(1) = [y^l] prod(1-y^m)^-96, sigma = [y^l] prod(1-y^2m)^-48
+ok   two different rank 2 pieces + points (2002 cases): sigma = 0 always
+ok   one rank 2 piece twice + points (252 cases): sigma = [y^l] prod(1-y^2m)^-48 (g - 1 + B(y)), B = (1-y^2)^24 + sum_k (24 y^k + 48 y^2k)/(1 - y^2k)
+
+4. closed formula for the self-dual slope-stable bundles, all charges
+ok   odd class: closed formula = engine for fix(k), k = 4 .. 24
+ok   even class: closed formula = engine for fix(k), k = 4 .. 24
+ok   odd and even classes have the same L-series; fix differs only through the rank 2 terms
+
+5. the SU(2) world (untwisted rank 2, c_2 = 3): a test of the sigma rule, and one input
+   O^2 + 3 points: e-sum 3200, sigma-sum 2048;  e(K3^[3]) = 3200, L(3) = 2048
+   stable SU(2) bundles with c_2 = 3: Euler number 0 (e-sum), 0 (sigma-sum)
+ok   SU(2), c_2 = 3: the e-sum and the sigma-sum give the same number of stable bundles (all are self-dual)
+
+6. orthogonal slope-stable bundles A (x) B over the flux lattice
+ok   odd class: flux pairs (q(beta), q(alpha+beta)): (1,1) 1047552, (0,0) 1049600, (1,0) 1048576, (0,1) 1048576 = 2^20 -+ 2^10, 2^20, 2^20
+ok   even class: flux pairs (q(beta), q(alpha+beta)): (1,1) 1047552, (0,0) 1049600, (1,0) 1048576, (0,1) 1048576 = 2^20 -+ 2^10, 2^20, 2^20
+ok   orthogonal bundles at charge 6: 2^19 - 2^9 in both classes; at charge 7: 24 (2^20 - 1) odd, 24 x 2^20 even (earlier notes)
+
+7. slope-stable symplectic bundles
+ok   charges 4 to 7, odd class: 0, 48,552, 4,842,352, 188,488,740 (earlier notes)
+ok   charges 4 to 7, even class: 0, 48,576, 4,841,728, 188,496,768 (earlier notes)
+ok   all slope-stable locally free sheaves at charge 7: 28,227,306,732 odd (charge 7 output)
+
+   class    k    n       all slope-stable      self-dual (fix)         orthogonal           SYMPLECTIC       fix / L(n)
+   odd      4    1                      0                    0                  0                    0         0.000000
+   odd      5    5                  48552                48552                  0                48552         0.987793
+   odd      6    9              108527152              5366128             523776              4842352         0.998544
+   odd      7   13            28227306732            213654540           25165800            188488740         0.988811
+   odd      8   17          3134053821840           4803271008          591409152           4211861856         0.948986
+   odd      9   21        195148592595880          72980524728         9093242400          63887282328         0.876110
+   odd     10   25       7815256128230736         825853813488       103198636032         722655177456         0.776904
+   even     4    1                      0                    0                  0                    0         0.000000
+   even     5    5                  48576                48576                  0                48576         0.988281
+   even     6    9              108542720              5365504             523776              4841728         0.998428
+   even     7   13            28226342016            213662592           25165824            188496768         0.988848
+   even     8   17          3134084256480           4803201888          591408576           4211793312         0.948973
+   even     9   21        195147926114304          72980967808         9093251072          63887716736         0.876116
+   even    10   25       7815267524934336         825851566656       103198537728         722653028928         0.776902
+
+   odd minus even, symplectic: 4: 0, 5: -24, 6: 624, 7: -8028, 8: 68544, 9: -434408, 10: 2148528
+ok   no negative number in the table
+
+   sensitivity: if the strata "stable bundle + points" entered with all bundles instead of the self-dual ones
+   odd : self-dual would be 8: -148458144, 9: -1271674780488, 10: -149504441719824   (negative: not possible)
+   even: self-dual would be 8: -149304480, 9: -1271627644544, 10: -149505927966144   (negative: not possible)
+ok   that alternative gives negative numbers at charges 8 to 10 in both classes, so it is ruled out
+ok   and it changes nothing up to charge 7
+
+   self-dual slope-stable bundles fix(k), engine, both classes, k = 11 .. 24
+    11                  7398411953382                  7398421292928
+    12                 54733961933232                 54733929127312
+    13                344947923187368                344948023717440
+    14               1896652013378784               1896651735976512
+    15               9271267483175836               9271268189878656
+    16              40907282872543392              40907281185978912
+    17             164955674855467008             164955678654930816
+    18             614200551633067664             614200543503480512
+    19            2129979889498764843            2129979906122077440
+    20            6929988678441386064            6929988645786144408
+    21           21285621252705455740           21285621314610147072
+    22           62053198744031115024           62053198630323979968
+    23          172497472027314756390          172497472230299147904
+    24          459093424314429783040          459093423961497105728
+
+19 checks, 0 failed   (57 s)
