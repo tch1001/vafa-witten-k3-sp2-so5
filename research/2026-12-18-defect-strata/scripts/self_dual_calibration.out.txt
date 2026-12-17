@@ -1,0 +1,60 @@
+1. Known SU(2) values on K3
+     charges 0..4: 1/4, 0, 30, 3200, 176337
+  [ok] Euler numbers of the Hilbert schemes: 1, 24, 324, 3200, 25650, 176256
+  [ok] known values 1/4, 0, 30, 3200, 176337
+
+2. The self-dual complex model for Sp(1), charges 0 and 1
+  [ok] strata of sl2 by rank and their invariant lines have the stated sizes (p = 3, 5, 7, 11)
+  [ok] charge 0: F0 - F1/2 = L/(2(L+1)) at p = 3, 5, 7, 11
+  [ok] charge 1, per point: F0 - F1/2 = (L^2-2L-2)/(2L(L+1)), split as -1/(2L(L+1)), -1/(2L), (L-1)/(2(L+1))
+  [ok] Milnor fibre counts (L^2-1)L^2, L^2+L, L-1 (p = 3, 5, 7)
+  [ok] normal form near a rank-one point: f = x^2 + z^2 R after a change of variables
+  [ok] Euler numbers of the Milnor fibres 0, 2, 0, so the weight is +1, -1, +1 = (-1)^rank
+     charge 0: 1/4      charge 1 per point: -1/4 + -1/2 + 0 = -3/4, total over K3: -18
+  [ok] model at charge 0 is 1/4, the known value
+  [ok] model at charge 1 is -1/4 - 1/2 + 0 = -3/4 per point, -18 on K3
+  [ok] the known value at charge 1 is 0: the model departs there
+     repo formulas, all ranks: charge 0 [z^n](1-z)^(-1/4) = 1/4, 5/32, 15/128 ;  charge 1  24[z^n](1-z)^(3/4) = -18, -9/4, -15/16
+  [ok] the repo all-rank formulas give 1/4 and -18 at rank one, 5/32 and -9/4 at SP2
+
+3. The same heart without self-duality: quiver with vertices O, P, one arrow O -> P, one loop at P
+     q = 2: A(1,1) = 2, A(2,1) = 0, A(2,2) = 2
+     q = 3: A(1,1) = 3, A(2,1) = 0, A(2,2) = 3
+  [ok] absolutely indecomposable counts are q, 0, q for (rank, charge) = (1,1), (2,1), (2,2)
+  [ok] type A, rank 2: charge 1 gives 24*0 = 0 and charge 2 gives 24*1 + 24/4 = 30, the known values
+
+4. Numerical types: charge = c2(W) + 2 len(Q) + len(C) in the model, c2(W) + len(Q) for sheaves
+     SU(2) charge 0: model [(0, 0, 0)] | sheaves [(0, 0)] | shared [(0, 0, 0)]
+     SU(2) charge 1: model [(0, 0, 1)] | sheaves [] | shared []
+     SU(2) charge 2: model [(0, 0, 2), (0, 1, 0), (2, 0, 0)] | sheaves [(0, 2)] | shared []
+     SU(2) charge 3: model [(0, 0, 3), (0, 1, 1), (2, 0, 1), (3, 0, 0)] | sheaves [(0, 3), (2, 1)] | shared []
+     SU(2) charge 4: model [(0, 0, 4), (0, 1, 2), (0, 2, 0), (2, 0, 2), (2, 1, 0), (3, 0, 1), (4, 0, 0)] | sheaves [(0, 4), (2, 2), (3, 1), (4, 0)] | shared [(4, 0, 0)]
+  [ok] SU(2): the two models share objects only at charge 0 (the trivial bundle) and charge 4 (stable bundles)
+  [ok] SU(2) charge 1: the model has one type of object, the sheaf rule none
+     SO(5) odd class, charge 5: model [(3, 0, 2), (3, 1, 0), (4, 0, 1), (5, 0, 0)] | sheaves [(3, 2), (4, 1), (5, 0)]
+     SO(5) even class, charge 5: model [(4, 0, 1), (5, 0, 0)] | sheaves [(4, 1), (5, 0)]
+  [ok] charge 5: no defect type of the sheaf rule is a type of the model
+
+5. The bridge as one relation for D(n) = odd(n) - even(n), and the counts in hand
+  [ok] shift 6: the prediction for D(5) only involves D(0..4), with coefficients -117504, -3990, -4096, 1836, 64
+     shift 6 needs D(5) = 64 D(4) + 459.
+       rule weights                         D(4) =  90, D(5) counted  2685, needed  6219
+       weight 1                             D(4) =  42, D(5) counted  1305, needed  3147
+       bundle closure at 4, rule at 5       D(4) =  18, D(5) counted  2685, needed  1611
+       bundle closure at 4, weight 1 at 5   D(4) =  18, D(5) counted  1305, needed  1611
+  [ok] targets 6219, 3147, 1611; counts 2685 or 1305: no reading fits
+     D(3) = 1/12 would make (18, 1305) fit, but then D(6) = 158480/3
+  [ok] the D(3) = 1/12 coincidence is dead: it predicts a D(6) with a 3 in the denominator
+     what the next shifts predict for D(6) from the counts in hand:
+       shift 13/2 rule weights                         D(6) = 456918   (X4 fixed: False)
+       shift 13/2 weight 1                             D(6) = 232518   (X4 fixed: False)
+       shift 13/2 bundle closure at 4, rule at 5       D(6) = 145158   (X4 fixed: False)
+       shift 13/2 bundle closure at 4, weight 1 at 5   D(6) = 128598   (X4 fixed: False)
+       shift 7    rule weights                         D(6) = 336056   (X4 fixed: False)
+       shift 7    weight 1                             D(6) = 159608   (X4 fixed: False)
+       shift 7    bundle closure at 4, rule at 5       D(6) = 203864   (X4 fixed: False)
+       shift 7    bundle closure at 4, weight 1 at 5   D(6) = 115544   (X4 fixed: False)
+  [ok] shift 13/2 predicts D(6) = 456918 (rule) or 232518 (weight 1); shift 7 predicts 336056 or 159608
+  [ok] SP2 charge 3: weights (3, 2, 1, 1) and (1, 1, 1, 1) both give 2400
+
+22 checks, 0 failed
