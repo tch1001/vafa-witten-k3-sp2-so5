@@ -1,0 +1,58 @@
+1. The original script
+  [ok] charge5_even.py reruns here with output identical to the recorded one
+  [ok] it reports 47 checks, 0 failed, and 129408 / 128256
+
+2. Symplectic bundles by Mukai vector (even class, xi^2 = 4m, m = -3..3)
+   stable underlying sheaf possible at charges [5, 6]
+   charge 0:  orthogonal sums (m - b1, m - b2) []                     Lagrangian type (m - b, l) []
+   charge 1:  orthogonal sums (m - b1, m - b2) []                     Lagrangian type (m - b, l) []
+   charge 2:  orthogonal sums (m - b1, m - b2) []                     Lagrangian type (m - b, l) []
+   charge 3:  orthogonal sums (m - b1, m - b2) []                     Lagrangian type (m - b, l) []
+   charge 4:  orthogonal sums (m - b1, m - b2) [(0, 0)]               Lagrangian type (m - b, l) [(0, 0)]
+   charge 5:  orthogonal sums (m - b1, m - b2) [(0, 1)]               Lagrangian type (m - b, l) [(0, 1)]
+   charge 6:  orthogonal sums (m - b1, m - b2) [(1, 1), (0, 2)]       Lagrangian type (m - b, l) [(0, 2), (1, 0)]
+  [ok] the list is the same for m = -3..3
+  [ok] charges 0..3: no symplectic bundle of any kind
+  [ok] charge 4: only N1 _|_ N2 with both of class w_m, and Lagrangian type (b, l) = (m, 0); nothing unstable (l = 0)
+  [ok] charge 5: stable sheaves, N _|_ B with classes (w_m, w_(m-1)), and one Lagrangian type (m, 1), unstable by exactly 1
+  [ok] charge 6 is where an unstable bundle first sits under a defect: types (m, 2) and (m-1, 0)
+
+3. The two loopholes of the odd count
+  [ok] double duals of charge 5 - d exist only for d = 0, 1: no defect of length two or more at charge 5
+  [ok] no unstable symplectic bundle at charge <= 4: every double dual of a charge 5 defect sheaf is semistable
+  [ok] the analogue of the missed odd family (a defect on the type (m, 1) bundle) has charge 6, not 5
+  [ok] one-defect sheaf on a charge 4 bundle: unstable iff the defect vanishes on a Lagrangian subbundle; never strictly semistable
+
+4. Defects from the definition, over F_p
+   p =  3:  open 9   incident 4
+   p =  5:  open 25   incident 6
+   p =  7:  open 49   incident 8
+   p = 11:  open 121   incident 12
+   p = 13:  open 169   incident 14
+  [ok] defects on N (x) P: q^2 with a non-degenerate restriction and q + 1 incident ones, at p = 3, 5, 7, 11, 13
+  [ok] Euler numbers 1 and 2 per (N, p): 576 and 1152 over M x S, as in the count
+  [ok] defects on a pair: P^3 mod a sign with two fixed lines, Euler number (4 + (2 + 2))/2 = 4, so 276 * 24 * 4 = 26496
+  [ok] defects on a non-split extension: P^3 minus a line, Euler number 2, so 48 * 24 * 2 = 2304
+
+5. Sum rules
+  [ok] e(K3^[n]), n = 0..5: 1, 24, 324, 3200, 25650, 176256
+  [ok] M_12: 1152 sheaves that are not locally free, 2048 that are
+  [ok] fixed part of the pair stratum is all of it: 24 * 23 * 24 * 2 = 26496 (the free part has Euler number 0)
+  [ok] orthogonal sums: 49152 + 26496 + 1152 = 76800 = e(M_8) e(M_12) = 24 * 3200
+  [ok] non-slope-stable part of M_v: 98304 + 26496 + 2304 + 576 = 127680, so U = 176256 - 127680 = 48576
+  [ok] objects: e(K3^[5]) - e(M_8 x M_12^lf) + e(incidence) = 176256 - 49152 + 1152 = 128256 = sum of the six strata
+  [ok] defect sheaves by double dual: 26496 + 2304 + 1728 = 30528
+  [ok] bundles: 48576 + 49152 = 97728
+
+6. The count, and the one weight that is not 1
+  [ok] the count does not move: 128256 objects, 129408 with the 1152 nodal ones counted twice
+   The 1152 incident sheaves N _|_ N' are nodes of the moduli space with stabiliser mu_2 x mu_2 and no Higgs field.
+   Weight 2 is the Euler obstruction of the node; weight 1 is what a symmetric model Crit(z Q_6) would give.
+   The SU(2) calibration cannot choose: every sheaf it sees has obstructions dual to Higgs fields, these do not.
+   even(5) = 129408 (node twice):  odd - even = 2685 (corrected rule column), 153 (odd at weight 1)
+   even(5) = 128256 (node once):  odd - even = 3837 (corrected rule column), 1305 (odd at weight 1)
+   the bridge at shift 6 wants odd - even = 64 * odd(4) - 19125: {396: 6219, 348: 3147, 324: 1611}
+  [ok] bridge targets at shift 6: 6219, 3147, 1611 for odd(4) = 396, 348, 324
+  [ok] no pairing of the readings meets a target: differences 2685, 153, 3837, 1305
+
+26 checks, 0 failed

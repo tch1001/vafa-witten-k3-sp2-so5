@@ -1,0 +1,6 @@
+   cone component: support dim 9, multiplicity 1, support S9 (degree 8), Eu at 0 = 4
+   cone component: support dim 6, multiplicity 2, support S6 (degree 10), Eu at 0 = 3
+   cone component: support dim 7, multiplicity 1, support S7 (degree 15), Eu at 0 = 3
+Behrend function at the origin: -1 ;  (-1)^15 (1 - chi(Milnor fibre)) with chi = 0 is -1
+cpu 57.6396
+exit 0

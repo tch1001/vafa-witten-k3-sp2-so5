@@ -1,0 +1,3 @@
+normal form identity holds exactly
+Jacobian determinant of the substitution: ((bt+1)^8) / (1+bt)^6
+exit 0
