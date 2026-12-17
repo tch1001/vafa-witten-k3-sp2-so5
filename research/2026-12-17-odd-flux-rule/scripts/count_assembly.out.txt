@@ -1,0 +1,27 @@
+Mukai pairings:
+   v0^2 = -2   (rigid: dim 0)
+   v-^2 = 2   (dim v^2+2 = 4: the fourfold M10)
+   <v0,v-> = 0   (chi(S0,S-) = 0; v0 lies in v-^perp)
+   w^2 = 0   (w = v0 + v- = 2 v0 - pt, primitive, dim 2: a K3 surface of sheaves F'_p)
+
+Euler numbers of the strata (odd class, charge 4, spinor rule):
+   bundles S0 + S-            : 324 - 48 = 276
+   Delta  = S0 + S0'          : 2 * 24 = 48     (non-locally-free limits of bundles)
+   B0     = other defects     : 3 * 24 - 48 = 24     (not limits of bundles)
+
+At a point of Delta: Ext^1(F',F') = 6 , tangent space of the symplectic problem T^1 = 5
+   two smooth 4-dimensional branches meeting in dimension 3 span exactly T^1: transversal.
+   Brill-Noether divisor: m^2 * q(D) = v0^2 = -2 with q(D) a negative even integer  -> [(1, -2)]
+   so m = 1, the quadratic obstruction x*y is nonzero, and the germ is the reduced normal crossing {xy=0} x C^3.
+
+Per odd class at charge 4, and minus the even-class number 306:
+   strict vector rule (charge-4 note)                    -5838    odd - even =  -6144
+   bundles only                                            276    odd - even =    -30
+   spinor rule, limits of bundles only (= e(M10))          324    odd - even =     18
+   spinor rule, all defects, weight 1 on Delta             348    odd - even =     42
+   spinor rule, all defects, repo weight 2 on Delta        396    odd - even =     90
+
+Bridge predictions for odd - even at charge 4 (shift-derivation.md): kappa*(12 + 104*(s - 9/2)) for s < 11/2
+   s = 9/2: 3
+   s = 5: 16
+   None of -6144, -30, 18, 42, 90 equals 3 or 16.

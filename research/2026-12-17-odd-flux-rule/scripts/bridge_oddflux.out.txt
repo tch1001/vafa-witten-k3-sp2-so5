@@ -1,0 +1,39 @@
+========================================================================
+shift s = 9/2: free parameters after repo data through charge 3 (X_3 not imposed): 0
+   bridge value of odd-even at charge 4: 3
+   even(4) = 306: INCONSISTENT (so odd(4) = 396 is not reached)
+   even(4) = 306: INCONSISTENT (so odd(4) = 348 is not reached)
+   even(4) = 306: INCONSISTENT (so odd(4) = 324 is not reached)
+========================================================================
+shift s = 5: free parameters after repo data through charge 3 (X_3 not imposed): 1
+   bridge value of odd-even at charge 4: 16
+   even(4) = 306, odd(4) = 396 [spinor rule, repo weights]: INCONSISTENT
+   even(4) = 306, odd(4) = 348 [spinor rule, weight 1 at Delta]: INCONSISTENT
+   even(4) = 306, odd(4) = 324 [spinor rule, limits of bundles only]: INCONSISTENT
+========================================================================
+shift s = 11/2: free parameters after repo data through charge 3 (X_3 not imposed): 3
+   bridge value of odd-even at charge 4: free
+   even(4) = 306, odd(4) = 396 [spinor rule, repo weights]: consistent, free parameters left 1
+        X_3 : free
+        adding X_3 = 2400: consistent, free parameters left 0; X_4 = 22240257/32, even(5) = 18105/2, odd(5) = 11215, odd-even(5) = 4325/2
+   even(4) = 306, odd(4) = 348 [spinor rule, weight 1 at Delta]: consistent, free parameters left 1
+        X_3 : free
+        adding X_3 = 2400: consistent, free parameters left 0; X_4 = 20667393/32, even(5) = 18105/2, odd(5) = 10639, odd-even(5) = 3173/2
+   even(4) = 306, odd(4) = 324 [spinor rule, limits of bundles only]: consistent, free parameters left 1
+        X_3 : free
+        adding X_3 = 2400: consistent, free parameters left 0; X_4 = 19880961/32, even(5) = 18105/2, odd(5) = 10351, odd-even(5) = 2597/2
+========================================================================
+shift s = 6: free parameters after repo data through charge 3 (X_3 not imposed): 4
+   bridge value of odd-even at charge 4: free
+   even(4) = 306, odd(4) = 396 [spinor rule, repo weights]: consistent, free parameters left 2
+        X_3 : free
+        adding X_3 = 2400: consistent, free parameters left 1; X_4 = free, even(5) = free, odd(5) = free, odd-even(5) = 6219
+   even(4) = 306, odd(4) = 348 [spinor rule, weight 1 at Delta]: consistent, free parameters left 2
+        X_3 : free
+        adding X_3 = 2400: consistent, free parameters left 1; X_4 = free, even(5) = free, odd(5) = free, odd-even(5) = 3147
+   even(4) = 306, odd(4) = 324 [spinor rule, limits of bundles only]: consistent, free parameters left 2
+        X_3 : free
+        adding X_3 = 2400: consistent, free parameters left 1; X_4 = free, even(5) = free, odd(5) = free, odd-even(5) = 1611
+========================================================================
+Summary: below s = 11/2 the bridge fixes odd-even at charge 4 (3 at s = 9/2, 16 at s = 5),
+and none of 90, 42, 18 matches.  From s = 11/2 up the charge-4 difference is a free input.
