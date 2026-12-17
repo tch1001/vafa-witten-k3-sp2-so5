@@ -1,0 +1,43 @@
+================================================================================================
+1. Brute-force counts of planes R in F_q^5, both forms of O(2), against closed forms
+   q = 3, split      : a != 0: 728   a = 0: 442 (special 8)   fixed 14   unstable 26   flags: 26, 104, 0
+   [ok] q = 3, split: all eight counts agree with the closed forms
+   q = 3, anisotropic: a != 0: 728   a = 0: 468 (special 16)   fixed 14   unstable 0   flags: 0, 0, 0
+   [ok] q = 3, anisotropic: all eight counts agree with the closed forms
+   q = 5, split      : a != 0: 15624   a = 0: 4588 (special 24)   fixed 32   unstable 62   flags: 124, 744, 0
+   [ok] q = 5, split: all eight counts agree with the closed forms
+   q = 5, anisotropic: a != 0: 15624   a = 0: 4650 (special 36)   fixed 32   unstable 0   flags: 0, 0, 0
+   [ok] q = 5, anisotropic: all eight counts agree with the closed forms
+   q = 7, split      : a != 0: 117648   a = 0: 22230 (special 48)   fixed 58   unstable 114   flags: 342, 2736, 0
+   [ok] q = 7, split: all eight counts agree with the closed forms
+   q = 7, anisotropic: a != 0: 117648   a = 0: 22344 (special 64)   fixed 58   unstable 0   flags: 0, 0, 0
+   [ok] q = 7, anisotropic: all eight counts agree with the closed forms
+================================================================================================
+2. Euler numbers per point of K3 (q -> 1)
+   [ok] a != 0: the split count vanishes at q = 1 (free torus action)
+   [ok] a = 0: the split count vanishes at q = 1 (free torus action)
+   [ok] special: the split count vanishes at q = 1 (free torus action)
+   a != 0   torus quotient  6, reflection-fixed 0, objects (6 + 0)/2 = 3, flags 3
+   a = 0    torus quotient 15, reflection-fixed 3, objects (15 + 3)/2 = 9, flags 6
+   special  torus quotient  2, reflection-fixed 2, objects (2 + 2)/2 = 2, flags 0
+   D1       torus quotient 13, reflection-fixed 1, objects (13 + 1)/2 = 7, flags 6
+   [ok] a != 0 : 6, 0, 3
+   [ok] a = 0  : 15, 3, 6
+   [ok] special: 2, 2, 0
+   [ok] D1     : 13, 1, 6
+   [ok] the three strata add up to the earlier type (iii) numbers 21, 3, 9
+================================================================================================
+3. Assembly of the repeated-point term with the weights of the local model
+   a != 0   weight -2: objects 3, flags 3, contribution -3
+   D1       weight +1: objects 7, flags 6, contribution 4
+   special  weight +2: objects 2, flags 0, contribution 4
+   per point of K3: 5;  B_new = 24 * 5 = 120   (earlier, weight -2 everywhere: -360)
+   [ok] B_old = -360
+   [ok] B_new = 120
+   fixed planes inside G: 72/4 * (+3) = 54   (earlier 0);   vertices: 24/4 * (-3) = -18 (unchanged)
+   a_odd(4) = 276 + (-5736) + 120 + 54 + (-18) = -5304      (earlier -5838)
+   odd - even = -5304 - 306 = -5610                        (earlier -6144; bridge wants 3 or 16)
+   [ok] a_odd(4) = -5304 and odd - even = -5610
+   if only the 48 points change (w = +2, weight -2 kept on D1 and 0 on fixed planes): -6144 + 48*4 = -5952
+================================================================================================
+ALL 17 CHECKS PASSED.
