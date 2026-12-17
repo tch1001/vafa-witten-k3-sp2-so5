@@ -1,0 +1,197 @@
+local counts (defects.py, local4.py) ...
+ok   local4.py: all of its internal checks pass (26 checks)
+ok   E8 Gram matrix has determinant 1
+ok   orthogonal bundles at charge 6 (rigid (x) rigid): 2^19 - 2^9 in both classes (earlier note), by brute force
+ok   orthogonal bundles at charge 7 (rigid (x) K3 family): 24 (2^20 - 1) odd, 24 x 2^20 even
+
+odd flux class
+   n = 13, e(K3^[13]) = 42189811200, L(13) = 216072192
+   boundary e-sum = 13962504468, boundary sigma-sum = 2417652
+   slope-stable locally free sheaves at charge 7      = 28227306732
+   self-dual ones = L(13) - sigma-sum                 = 213654540
+   orthogonal ones (rigid (x) K3 family)              = 25165800
+   slope-stable SYMPLECTIC bundles at charge 7        = 188488740
+   slope-stable symplectic bundles at charges 4, 5, 6, 7: [0, 48552, 4842352, 188488740]
+ charge 4
+   slope-stable symplectic bundles      (top stratum)                               0
+   orthogonal sum, 0 defects            R2_0^1 + R2_1^1                           276
+   X (x) W, 1 defects                   R2_0^2 + pt^1                              72
+   L(i,1) bundles, 0 more defects       R2_0^2 + pt^1                               0
+   total (2 boundary strata)                                                      348
+ charge 5
+   slope-stable symplectic bundles      (top stratum)                           48552
+   X (x) W, 0 defects                   R2_1^2                                     69
+   self-extensions of X, 0 defects      R2_1^2                                    552
+   orthogonal sum, 0 defects            R2_1^1,1                                37950
+   orthogonal sum, 0 defects            R2_0^1 + R2_2^1                         11178
+   orthogonal sum, 1 defects            R2_0^1 + R2_1^1 + pt^1                  26496
+   X (x) W, 2 defects                   R2_0^2 + pt^2                             324
+   L(i,1) bundles, 1 more defects       R2_0^2 + pt^2                              24
+   X (x) W, 2 defects                   R2_0^2 + pt^1,1                          3312
+   L(i,1) bundles, 1 more defects       R2_0^2 + pt^1,1                          1104
+   total (6 boundary strata)                                                   129561
+ charge 6
+   slope-stable symplectic bundles      (top stratum)                         4842352
+   stable bundle, charge 5, 1 defects   R4_2^1 + pt^1                         4660992
+   orthogonal sum, 0 defects            R2_1^1 + R2_2^1                       3085128
+   X (x) W, 1 defects                   R2_1^2 + pt^1                           19872
+   self-extensions of X, 1 defects      R2_1^2 + pt^1                           52992
+   L(i,1) bundles, 0 more defects       R2_1^2 + pt^1                               0
+   orthogonal sum, 1 defects            R2_1^1,1 + pt^1                       3643200
+   orthogonal sum, 0 defects            R2_0^1 + R2_3^1                        177400
+   orthogonal sum, 1 defects            R2_0^1 + R2_2^1 + pt^1                1073088
+   orthogonal sum, 2 defects            R2_0^1 + R2_1^1 + pt^2                  92736
+   orthogonal sum, 2 defects            R2_0^1 + R2_1^1 + pt^1,1              1218816
+   X (x) W, 3 defects                   R2_0^2 + pt^3                            1200
+   L(i,1) bundles, 2 more defects       R2_0^2 + pt^3                              96
+   X (x) W, 3 defects                   R2_0^2 + pt^2,1                         34224
+   L(i,1) bundles, 2 more defects       R2_0^2 + pt^2,1                          7728
+   X (x) W, 3 defects                   R2_0^2 + pt^1,1,1                      129536
+   L(i,1) bundles, 2 more defects       R2_0^2 + pt^1,1,1                       48576
+   total (11 boundary strata)                                                19087936
+ charge 7
+   slope-stable symplectic bundles      (top stratum)                       188488740
+   stable bundle, charge 6, 1 defects   R4_3^1 + pt^1                       464865792
+   stable bundle, charge 5, 2 defects   R4_2^1 + pt^2                        16313472
+   stable bundle, charge 5, 2 defects   R4_2^1 + pt^1,1                     214405632
+   X (x) W, 0 defects                   R2_2^2                                 5589/2
+   self-extensions of X, 0 defects      R2_2^2                                  44712
+   orthogonal sum, 0 defects            R2_2^1,1                             62468253
+   orthogonal sum, 0 defects            R2_1^1 + R2_3^1                      48962400
+   orthogonal sum, 1 defects            R2_1^1 + R2_2^1 + pt^1              296172288
+   X (x) W, 2 defects                   R2_1^2 + pt^2                           89424
+   self-extensions of X, 2 defects      R2_1^2 + pt^2                          185472
+   L(i,1) bundles, 1 more defects       R2_1^2 + pt^2                            6624
+   X (x) W, 2 defects                   R2_1^2 + pt^1,1                        914112
+   self-extensions of X, 2 defects      R2_1^2 + pt^1,1                       2437632
+   L(i,1) bundles, 1 more defects       R2_1^2 + pt^1,1                        304704
+   orthogonal sum, 2 defects            R2_1^1,1 + pt^2                      12751200
+   orthogonal sum, 2 defects            R2_1^1,1 + pt^1,1                   167587200
+   orthogonal sum, 0 defects            R2_0^1 + R2_4^1                       1612875
+   orthogonal sum, 1 defects            R2_0^1 + R2_3^1 + pt^1               17030400
+   orthogonal sum, 2 defects            R2_0^1 + R2_2^1 + pt^2                3755808
+   orthogonal sum, 2 defects            R2_0^1 + R2_2^1 + pt^1,1             49362048
+   orthogonal sum, 3 defects            R2_0^1 + R2_1^1 + pt^3                 264960
+   orthogonal sum, 3 defects            R2_0^1 + R2_1^1 + pt^2,1              8531712
+   orthogonal sum, 3 defects            R2_0^1 + R2_1^1 + pt^1,1,1           35751936
+   X (x) W, 4 defects                   R2_0^2 + pt^4                            3462
+   L(i,1) bundles, 3 more defects       R2_0^2 + pt^4                             384
+   L(i,2) bundles, 2 more defects       R2_0^2 + pt^4                              96
+   X (x) W, 4 defects                   R2_0^2 + pt^3,1                        110400
+   L(i,1) bundles, 3 more defects       R2_0^2 + pt^3,1                         28704
+   L(i,2) bundles, 2 more defects       R2_0^2 + pt^3,1                          2208
+   X (x) W, 4 defects                   R2_0^2 + pt^2,2                         63204
+   L(i,1) bundles, 3 more defects       R2_0^2 + pt^2,2                         16008
+   L(i,2) bundles, 2 more defects       R2_0^2 + pt^2,2                          6900
+   X (x) W, 4 defects                   R2_0^2 + pt^2,1,1                     1505856
+   L(i,1) bundles, 3 more defects       R2_0^2 + pt^2,1,1                      631488
+   L(i,2) bundles, 2 more defects       R2_0^2 + pt^2,1,1                       60720
+   X (x) W, 4 defects                   R2_0^2 + pt^1,1,1,1                   2720256
+   L(i,1) bundles, 3 more defects       R2_0^2 + pt^1,1,1,1                   1700160
+   L(i,2) bundles, 2 more defects       R2_0^2 + pt^1,1,1,1                         0
+   total (23 boundary strata)                                            3198320073/2
+
+even flux class
+   n = 13, e(K3^[13]) = 42189811200, L(13) = 216072192
+   boundary e-sum = 13963469184, boundary sigma-sum = 2409600
+   slope-stable locally free sheaves at charge 7      = 28226342016
+   self-dual ones = L(13) - sigma-sum                 = 213662592
+   orthogonal ones (rigid (x) K3 family)              = 25165824
+   slope-stable SYMPLECTIC bundles at charge 7        = 188496768
+   slope-stable symplectic bundles at charges 4, 5, 6, 7: [0, 48576, 4841728, 188496768]
+ charge 4
+   slope-stable symplectic bundles      (top stratum)                               0
+   X (x) W, 0 defects                   R2_0^2                                      6
+   self-extensions of X, 0 defects      R2_0^2                                     24
+   orthogonal sum, 0 defects            R2_0^1,1                                  276
+   total (2 boundary strata)                                                      306
+ charge 5
+   slope-stable symplectic bundles      (top stratum)                           48576
+   orthogonal sum, 0 defects            R2_0^1 + R2_1^1                         49152
+   X (x) W, 1 defects                   R2_0^2 + pt^1                            1728
+   self-extensions of X, 1 defects      R2_0^2 + pt^1                            2304
+   L(i,1) bundles, 0 more defects       R2_0^2 + pt^1                               0
+   orthogonal sum, 1 defects            R2_0^1,1 + pt^1                         26496
+   total (3 boundary strata)                                                   128256
+ charge 6
+   slope-stable symplectic bundles      (top stratum)                         4841728
+   stable bundle, charge 5, 1 defects   R4_1^1 + pt^1                         4663296
+   X (x) W, 0 defects                   R2_1^2                                    512
+   self-extensions of X, 0 defects      R2_1^2                                   6144
+   orthogonal sum, 0 defects            R2_1^1,1                              2096128
+   orthogonal sum, 0 defects            R2_0^1 + R2_2^1                       1165824
+   orthogonal sum, 1 defects            R2_0^1 + R2_1^1 + pt^1                4718592
+   X (x) W, 2 defects                   R2_0^2 + pt^2                            7776
+   self-extensions of X, 2 defects      R2_0^2 + pt^2                            8064
+   L(i,1) bundles, 1 more defects       R2_0^2 + pt^2                             576
+   X (x) W, 2 defects                   R2_0^2 + pt^1,1                         79488
+   self-extensions of X, 2 defects      R2_0^2 + pt^1,1                        105984
+   L(i,1) bundles, 1 more defects       R2_0^2 + pt^1,1                         26496
+   orthogonal sum, 2 defects            R2_0^1,1 + pt^2                         92736
+   orthogonal sum, 2 defects            R2_0^1,1 + pt^1,1                     1218816
+   total (9 boundary strata)                                                 19032160
+ charge 7
+   slope-stable symplectic bundles      (top stratum)                       188496768
+   stable bundle, charge 6, 1 defects   R4_2^1 + pt^1                       464805888
+   stable bundle, charge 5, 2 defects   R4_1^1 + pt^2                        16321536
+   stable bundle, charge 5, 2 defects   R4_1^1 + pt^1,1                     214511616
+   orthogonal sum, 0 defects            R2_1^1 + R2_2^1                      99483648
+   X (x) W, 1 defects                   R2_1^2 + pt^1                          147456
+   self-extensions of X, 1 defects      R2_1^2 + pt^1                          589824
+   L(i,1) bundles, 0 more defects       R2_1^2 + pt^1                               0
+   orthogonal sum, 1 defects            R2_1^1,1 + pt^1                     201228288
+   orthogonal sum, 0 defects            R2_0^1 + R2_3^1                      13565952
+   orthogonal sum, 1 defects            R2_0^1 + R2_2^1 + pt^1              111919104
+   orthogonal sum, 2 defects            R2_0^1 + R2_1^1 + pt^2               16515072
+   orthogonal sum, 2 defects            R2_0^1 + R2_1^1 + pt^1,1            217055232
+   X (x) W, 3 defects                   R2_0^2 + pt^3                           28800
+   self-extensions of X, 3 defects      R2_0^2 + pt^3                           23040
+   L(i,1) bundles, 2 more defects       R2_0^2 + pt^3                            2304
+   X (x) W, 3 defects                   R2_0^2 + pt^2,1                        821376
+   self-extensions of X, 3 defects      R2_0^2 + pt^2,1                        741888
+   L(i,1) bundles, 2 more defects       R2_0^2 + pt^2,1                        185472
+   X (x) W, 3 defects                   R2_0^2 + pt^1,1,1                     3108864
+   self-extensions of X, 3 defects      R2_0^2 + pt^1,1,1                     3108864
+   L(i,1) bundles, 2 more defects       R2_0^2 + pt^1,1,1                     1165824
+   orthogonal sum, 3 defects            R2_0^1,1 + pt^3                        264960
+   orthogonal sum, 3 defects            R2_0^1,1 + pt^2,1                     8531712
+   orthogonal sum, 3 defects            R2_0^1,1 + pt^1,1,1                  35751936
+   total (16 boundary strata)                                              1598375424
+
+ok   charge 4: even 306, odd 348 (earlier notes, weight 1)
+ok   charge 5: even 128,256, odd 129,561 (earlier notes, weight 1)
+ok   charge 6: even 19,032,160, odd 19,087,936 (charge 6 note, weight 1)
+ok   slope-stable symplectic bundles at charge 6: odd 4,842,352, even 4,841,728 (charge 6 note)
+
+odd(7) = 3198320073/2, even(7) = 1598375424, odd minus even = 1569225/2
+odd minus even at charges 4, 5, 6, 7: 42, 1305, 55776, 1569225/2
+ok   no row of the tables at charges 4 to 7 is negative (120 rows; 7 are zero)
+   zero row: odd charge 4, slope-stable symplectic bundles, (top stratum)
+   zero row: odd charge 4, L(i,1) bundles, 0 more defects, R2_0^2 + pt^1
+   zero row: odd charge 6, L(i,1) bundles, 0 more defects, R2_1^2 + pt^1
+   zero row: odd charge 7, L(i,2) bundles, 2 more defects, R2_0^2 + pt^1,1,1,1
+   zero row: even charge 4, slope-stable symplectic bundles, (top stratum)
+   zero row: even charge 5, L(i,1) bundles, 0 more defects, R2_0^2 + pt^1
+   zero row: even charge 7, L(i,1) bundles, 0 more defects, R2_1^2 + pt^1
+ok   odd class, charge 7: each of the 23 boundary strata of the machine list carries a family
+ok   even class, charge 7: each of the 16 boundary strata of the machine list carries a family
+ok   odd class, charge 7: stable bundles with defects give s5 p96(2) + s6 p96(1) + s7 = 884073636 (rows add to the same), <= count
+ok   even class, charge 7: stable bundles with defects give s5 p96(2) + s6 p96(1) + s7 = 884135808 (rows add to the same), <= count
+
+ok   shift 15/2: two independent derivations of the bridge give the same D(7) = 50392683/4
+   D(7) = 12 D(6) + 4330 D(5) + 139992 D(4) + 1594179 D(3) + 6484324 D(2) + 22588034 D(1) + -51960 D(0)
+ok   shift 8: two independent derivations of the bridge give the same D(7) = 11585229/2
+   D(7) = 64 D(6) + 1836 D(5) + -4096 D(4) + -3990 D(3) + -117504 D(2) + 433432 D(1) + 262144 D(0)
+ok   shift 8 prediction is 11,585,229/2 = 5,792,614.5; its half comes only from -3990 x D(3), D(3) = 1/4
+   count: D(7) = 1569225/2 (denominator 2);  shift 8 wants 11585229/2,  shift 15/2 wants 50392683/4
+   fractional parts: odd(7) 1/2, even(7) 0
+ok   integrality alone does not exclude shift 8: the count is a half-integer too (11,178 x 1/4 from A_2 (x) W)
+ok   shift 15/2 wants a quarter-integer; the count is a half-integer
+   D(7) count - shift 8 prediction = -5008002   (ratio count / prediction = 0.135450)
+   shift 8 does NOT fit the count
+ok   no single family, dropped or counted twice, moves the difference onto the shift 8 prediction
+   odd minus even by number of points in the stratum: {0: '66813/2', 1: '-622080', 2: '3709872', 3: '-9186432', 4: '6849846'}
+   shift 17/2: D(7) is an input; D(8) = 502191589
+   shift 9: D(7) is an input; D(8) = 147077700
+
+19 checks, 0 failed

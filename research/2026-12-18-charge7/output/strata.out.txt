@@ -1,0 +1,18 @@
+ok   e(K3^[n]) n=0..5,9: 1, 24, 324, 3200, 25650, 176256, 143184000
+ok   rank 2 locally free: 1, 24, 276, 2048, 11178
+     L(n), n=0..10: [1, 24, 276, 2048, 11202, 49152, 184024, 614400, 1881471, 5373952, 14478180]
+ok   L(2) = 276 = 1 + 21 + 232 + 21 + 1 (direct trace of a reflection on H^*(K3^[2]))
+
+1. rank 2 test: e-sum = e(K3^[n]) and sigma-sum = L(n)
+ok     odd, class (1,0), n = 0: e-sum 1, sigma-sum 1
+ok     odd, class (1,1), n = 2: e-sum 324, sigma-sum 276
+ok     odd, class (1,2), n = 4: e-sum 25650, sigma-sum 11202
+ok     odd, class (1,3), n = 6: e-sum 1073720, sigma-sum 184024
+ok     odd, class (1,4), n = 8: e-sum 30178575, sigma-sum 1881471
+ok     even, class (1,0), n = 1: e-sum 24, sigma-sum 24
+ok     even, class (1,1), n = 3: e-sum 3200, sigma-sum 2048
+ok     even, class (1,2), n = 5: e-sum 176256, sigma-sum 49152
+ok     even, class (1,3), n = 7: e-sum 5930496, sigma-sum 614400
+ok     even, class (1,4), n = 9: e-sum 143184000, sigma-sum 5373952
+
+0 failed

@@ -1,0 +1,13 @@
+ok   flux sums, u odd : Z_0 - 1025 Z_e + 1024 Z_o  (brute force)
+ok   flux sums, u even: Z_0 + 1023 Z_e - 1024 Z_o  (brute force)
+ok   so Z_o - Z_e goes to 2^11 (Z_o - Z_e): the D-sector closes on itself
+ok   x = q^(-1/2) (1 - 12 q + 66 q^2 - 232 q^3 ...), the hand expansion of prod (1 + q^m)^-12
+ok   shift 6: D(5) = 64 D(4) + 459 = 3,147 at weight 1
+ok   shift 13/2: D(6) = 232,518 at weight 1
+ok   shift 7: D(6) = 159,608 at weight 1
+shift 15/2: D(7) = 12 D(6) + 4330 D(5) + 139992 D(4) + 1594179 D(3) + 6484324 D(2) + 22588034 D(1) + -51960 D(0) = 50392683/4
+shift 8: D(7) = 64 D(6) + 1836 D(5) + -4096 D(4) + -3990 D(3) + -117504 D(2) + 433432 D(1) + 262144 D(0) = 11585229/2
+ok   shift 8: D(7) = 64 D(6) + 1836 D(5) - 4096 D(4) - 3990 D(3) = 11,585,229/2
+ok   all coefficients are integers: the half is -3990 x D(3) with D(3) = 1/4 (one object S_0 (x) W, weight 1/4)
+
+0 failed
