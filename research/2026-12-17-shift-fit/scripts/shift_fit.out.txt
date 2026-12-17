@@ -1,0 +1,173 @@
+==============================================================================
+1. Parameters, zeros, and the base data alone (charges 0..3, no charge 4)
+==============================================================================
+s=4     zeros z=-1/2  params= 9  base data: INCONSISTENT   [Laurent form agrees: True]
+s=17/4  zeros z=-1/4  params= 9  base data: INCONSISTENT
+s=9/2   zeros z=0     params=11  base data: consistent, 0 free   [Laurent form agrees: True]
+      X3=119/4 (29.75), e4=1035/8 (129.38), o4=1059/8 (132.38), e5=162915/2 (81457.50)
+      o4-e4=3  o5-e5=51/2 (25.50)
+s=19/4  zeros z=1/4   params=11  base data: consistent, 0 free
+      X3=5741/16 (358.81), e4=375/16 (23.44), o4=527/16 (32.94), e5=359785/8 (44973.12)
+      o4-e4=19/2 (9.50)  o5-e5=493/4 (123.25)
+s=5     zeros z=1/2   params=12  base data: consistent, 1 free   [Laurent form agrees: True]
+      X3=free, e4=free, o4=free, e5=free
+      o4-e4=16  o5-e5=390
+s=21/4  zeros z=3/4   params=12  base data: consistent, 1 free
+      X3=free, e4=free, o4=free, e5=free
+      o4-e4=45/2 (22.50)  o5-e5=3303/4 (825.75)
+s=11/2  zeros z=1     params=14  base data: consistent, 3 free   [Laurent form agrees: True]
+      X3=free, e4=free, o4=free, e5=free
+      o4-e4=free  o5-e5=free
+s=23/4  zeros z=5/4   params=14  base data: consistent, 3 free
+      X3=free, e4=free, o4=free, e5=free
+      o4-e4=free  o5-e5=free
+s=6     zeros z=3/2   params=15  base data: consistent, 4 free   [Laurent form agrees: True]
+      X3=free, e4=free, o4=free, e5=free
+      o4-e4=free  o5-e5=free
+s=25/4  zeros z=7/4   params=15  base data: consistent, 4 free
+      X3=free, e4=free, o4=free, e5=free
+      o4-e4=free  o5-e5=free
+s=13/2  zeros z=2     params=17  base data: consistent, 6 free   [Laurent form agrees: True]
+      X3=free, e4=free, o4=free, e5=free
+      o4-e4=free  o5-e5=free
+
+==============================================================================
+2. All counts at once: X3=2400, even(4)=306, odd(4) in three readings
+==============================================================================
+s=9/2   odd=396 (4-dim rep, repo weights)    INCONSISTENT (3 independent relations among the data)
+s=9/2   odd=348 (weight 1 on the diagonal)   INCONSISTENT (3 independent relations among the data)
+s=9/2   odd=324 (limits of bundles only)     INCONSISTENT (3 independent relations among the data)
+s=19/4  odd=396 (4-dim rep, repo weights)    INCONSISTENT (3 independent relations among the data)
+s=19/4  odd=348 (weight 1 on the diagonal)   INCONSISTENT (3 independent relations among the data)
+s=19/4  odd=324 (limits of bundles only)     INCONSISTENT (3 independent relations among the data)
+s=5     odd=396 (4-dim rep, repo weights)    INCONSISTENT (2 independent relations among the data)
+s=5     odd=348 (weight 1 on the diagonal)   INCONSISTENT (2 independent relations among the data)
+s=5     odd=324 (limits of bundles only)     INCONSISTENT (2 independent relations among the data)
+s=21/4  odd=396 (4-dim rep, repo weights)    INCONSISTENT (2 independent relations among the data)
+s=21/4  odd=348 (weight 1 on the diagonal)   INCONSISTENT (2 independent relations among the data)
+s=21/4  odd=324 (limits of bundles only)     INCONSISTENT (2 independent relations among the data)
+s=11/2  odd=396 (4-dim rep, repo weights)    fits, 0 free;  X4=22240257/32 (695008.03), e5=18105/2 (9052.50), o5=11215, e6=2244750
+s=11/2  odd=348 (weight 1 on the diagonal)   fits, 0 free;  X4=20667393/32 (645856.03), e5=18105/2 (9052.50), o5=10639, e6=2244750
+s=11/2  odd=324 (limits of bundles only)     fits, 0 free;  X4=19880961/32 (621280.03), e5=18105/2 (9052.50), o5=10351, e6=2244750
+s=23/4  odd=396 (4-dim rep, repo weights)    fits, 0 free;  X4=23963325/32 (748853.91), e5=128403/8 (16050.38), o5=162605/8 (20325.62), e6=4848981/4 (1212245.25)
+s=23/4  odd=348 (weight 1 on the diagonal)   fits, 0 free;  X4=22390461/32 (699701.91), e5=128403/8 (16050.38), o5=148013/8 (18501.62), e6=4848981/4 (1212245.25)
+s=23/4  odd=324 (limits of bundles only)     fits, 0 free;  X4=21604029/32 (675125.91), e5=128403/8 (16050.38), o5=140717/8 (17589.62), e6=4848981/4 (1212245.25)
+s=6     odd=396 (4-dim rep, repo weights)    fits, 1 free;  X4=free, e5=free, o5=free, e6=free
+s=6     odd=348 (weight 1 on the diagonal)   fits, 1 free;  X4=free, e5=free, o5=free, e6=free
+s=6     odd=324 (limits of bundles only)     fits, 1 free;  X4=free, e5=free, o5=free, e6=free
+s=25/4  odd=396 (4-dim rep, repo weights)    fits, 1 free;  X4=free, e5=free, o5=free, e6=free
+s=25/4  odd=348 (weight 1 on the diagonal)   fits, 1 free;  X4=free, e5=free, o5=free, e6=free
+s=25/4  odd=324 (limits of bundles only)     fits, 1 free;  X4=free, e5=free, o5=free, e6=free
+s=13/2  odd=396 (4-dim rep, repo weights)    fits, 3 free;  X4=free, e5=free, o5=free, e6=free
+s=13/2  odd=348 (weight 1 on the diagonal)   fits, 3 free;  X4=free, e5=free, o5=free, e6=free
+s=13/2  odd=324 (limits of bundles only)     fits, 3 free;  X4=free, e5=free, o5=free, e6=free
+
+==============================================================================
+3. Relations the data must satisfy at each shift (exact)
+==============================================================================
+s=9/2   3 relation(s), 0 free after all 14 data
+      X3 = (1024) o3 + (-872) X0 + (-12) X2   [= 119/4 (29.75) with base]
+      e4 = (732) X0 + (2) X2   [= 1035/8 (129.38) with base]
+      o4 = (12) o3 + (732) X0 + (2) X2   [= 1059/8 (132.38) with base]
+s=19/4  3 relation(s), 0 free after all 14 data
+      X3 = (1024) o3 + (-14) X0 + (14) X2   [= 5741/16 (358.81) with base]
+      e4 = (54) X0 + (2) X2   [= 375/16 (23.44) with base]
+      o4 = (38) o3 + (54) X0 + (2) X2   [= 527/16 (32.94) with base]
+s=5     2 relation(s), 0 free after all 14 data
+      X3 = (1024) o3 + (480) X0 + (-24) X2 + (32) e4   [= 9943 with base + e4]
+      e4 = (-32) o3 + (-15) X0 + (3/4) X2 + (1/32) X3   [= 2249/32 (70.28) with base + X3]
+      o4 = (64) o3 + (1) e4   [= 322 with base + e4]
+s=21/4  2 relation(s), 0 free after all 14 data
+      X3 = (1024) o3 + (-54) X0 + (2) X2 + (32) e4   [= 160873/16 (10054.56) with base + e4]
+      e4 = (-32) o3 + (27/16) X0 + (-1/16) X2 + (1/32) X3   [= 34199/512 (66.79) with base + X3]
+      o4 = (90) o3 + (1) e4   [= 657/2 (328.50) with base + e4]
+s=11/2  0 relation(s), 0 free after all 14 data
+s=23/4  0 relation(s), 0 free after all 14 data
+s=6     0 relation(s), 1 free after all 14 data
+
+==============================================================================
+4. Leave one input out: does any single change rescue a shift?
+   (each line: drop that input, keep the other 13; value it would need)
+==============================================================================
+s=9/2   odd=396 : no single input rescues it
+s=9/2   odd=348 : no single input rescues it
+s=9/2   odd=324 : no single input rescues it
+s=19/4  odd=396 : no single input rescues it
+s=19/4  odd=348 : no single input rescues it
+s=19/4  odd=324 : no single input rescues it
+s=5     odd=396 : no single input rescues it
+s=5     odd=348 : no single input rescues it
+s=5     odd=324 : no single input rescues it
+s=21/4  odd=396 : no single input rescues it
+s=21/4  odd=348 : no single input rescues it
+s=21/4  odd=324 : no single input rescues it
+   leave two out, s=5 and 21/4 (pairs that make the rest consistent):
+     s=9/2   none among the charge 3 and 4 counts
+     s=5     {X3,e4} -> 10007, 308; {X3,o4} -> 9943, 322; {e4,o4} -> 2249/32 (70.28), 2761/32 (86.28)
+     s=21/4  {X3,e4} -> 158569/16 (9910.56), 603/2 (301.50); {X3,o4} -> 160873/16 (10054.56), 657/2 (328.50); {e4,o4} -> 34199/512 (66.79), 45719/512 (89.29)
+
+==============================================================================
+5. Shift 11/2 in detail
+==============================================================================
+   e5 = (-2048) o3 + (3536) X0 + (72) X2 + (2) X3 + (12) e4
+   e6 = (-73728) o3 + (12661056) X0 + (10784) X2 + (72) X3 + (102) e4
+   even(5) does not involve the odd count; with X3=2400, even(4)=306: 18105/2 (9052.50)
+   with X3=119/4, even(4)=306: 4312
+   to reach even(5)=97728 by one change: X3 -> 186951/4 (46737.75), or even(4) -> 61565/8 (7695.62)
+   to reach even(5)=124224 by one change: X3 -> 239943/4 (59985.75), or even(4) -> 79229/8 (9903.62)
+   to reach even(5)=128256 by one change: X3 -> 248007/4 (62001.75), or even(4) -> 81917/8 (10239.62)
+   odd=396: zero of f_o-f_e at t = -348;  X4=22240257/32 (695008.03), o5=11215, X5=19562657/2 (9781328.50)
+   odd=348: zero of f_o-f_e at t = -156;  X4=20667393/32 (645856.03), o5=10639, X5=18383009/2 (9191504.50)
+   odd=324: zero of f_o-f_e at t = -60;  X4=19880961/32 (621280.03), o5=10351, X5=17793185/2 (8896592.50)
+   (t(e_4) = -104 at tau=(1+i)/2, t(e_2) = 152 at tau=i/sqrt2; t real on the boundary of the fundamental domain)
+
+==============================================================================
+6. What a charge 5 even count N would do
+==============================================================================
+s=9/2   base only: even(5)=162915/2 (81457.50)
+s=19/4  base only: even(5)=359785/8 (44973.12)
+s=5     base only: even(5)=free | base + even(4)=306: even(5)=25824 | base + X3=2400: even(5)=80667/4 (20166.75)
+s=21/4  base only: even(5)=free | base + even(4)=306: even(5)=20760 | base + X3=2400: even(5)=2252735/256 (8799.75)
+s=11/2  base only: even(5)=free | base + even(4)=306: even(5)=free | base + X3=2400: even(5)=free | all, odd=324: even(5)=18105/2 (9052.50)
+s=23/4  base only: even(5)=free | base + even(4)=306: even(5)=free | base + X3=2400: even(5)=free | all, odd=324: even(5)=128403/8 (16050.38)
+s=6     base only: even(5)=free | base + even(4)=306: even(5)=free | base + X3=2400: even(5)=free | all, odd=324: even(5)=free
+s=25/4  base only: even(5)=free | base + even(4)=306: even(5)=free | base + X3=2400: even(5)=free | all, odd=324: even(5)=free
+s=13/2  base only: even(5)=free | base + even(4)=306: even(5)=free | base + X3=2400: even(5)=free | all, odd=324: even(5)=free
+   s=6     with even(5)=124224 added: fits, 0 free; odd(5)=125835 X4=31539975/8 (3942496.88)
+   s=6     with even(5)=128256 added: fits, 0 free; odd(5)=129867 X4=32572167/8 (4071520.88)
+   s=25/4  with even(5)=124224 added: fits, 0 free; odd(5)=502951/4 (125737.75) X4=59900057/16 (3743753.56)
+   s=25/4  with even(5)=128256 added: fits, 0 free; odd(5)=519079/4 (129769.75) X4=61964441/16 (3872777.56)
+   s=13/2  with even(5)=124224 added: fits, 2 free; odd(5)=free X4=free
+   s=13/2  with even(5)=128256 added: fits, 2 free; odd(5)=free X4=free
+
+==============================================================================
+7. Two cheap structural variants at shift 9/2 (one overall factor)
+==============================================================================
+   zero-flux counts times c: X3=2400 needs c=1024/10505 (0.10), even(4)=306 needs c=272/115 (2.37)
+   flux-class counts times c': X3=2400 needs c'=10505/1024 (10.26), even(4)=306 needs c'=115/272 (0.42)
+   neither variant has one factor that repairs both numbers
+
+==============================================================================
+8. Odd count in the strict vector rule (weight-48-points.md, 17 Dec)
+==============================================================================
+s=9/2   odd=-5838 (charge 4 note, weight -2 at the 48 points)    INCONSISTENT
+s=19/4  odd=-5838 (charge 4 note, weight -2 at the 48 points)    INCONSISTENT
+s=5     odd=-5838 (charge 4 note, weight -2 at the 48 points)    INCONSISTENT
+s=21/4  odd=-5838 (charge 4 note, weight -2 at the 48 points)    INCONSISTENT
+s=11/2  odd=-5838 (charge 4 note, weight -2 at the 48 points)    fits, 0 free; X4=-182035455/32 (-5688607.97), e5=18105/2 (9052.50), o5=-63593
+s=23/4  odd=-5838 (charge 4 note, weight -2 at the 48 points)    fits, 0 free; X4=-180312387/32 (-5634762.09), e5=128403/8 (16050.38), o5=-1732531/8 (-216566.38)
+s=6     odd=-5838 (charge 4 note, weight -2 at the 48 points)    fits, 1 free; X4=free, e5=free, o5=free
+s=9/2   odd=-5646 (only the 48 points changed to +2)             INCONSISTENT
+s=19/4  odd=-5646 (only the 48 points changed to +2)             INCONSISTENT
+s=5     odd=-5646 (only the 48 points changed to +2)             INCONSISTENT
+s=21/4  odd=-5646 (only the 48 points changed to +2)             INCONSISTENT
+s=11/2  odd=-5646 (only the 48 points changed to +2)             fits, 0 free; X4=-175743999/32 (-5491999.97), e5=18105/2 (9052.50), o5=-61289
+s=23/4  odd=-5646 (only the 48 points changed to +2)             fits, 0 free; X4=-174020931/32 (-5438154.09), e5=128403/8 (16050.38), o5=-1674163/8 (-209270.38)
+s=6     odd=-5646 (only the 48 points changed to +2)             fits, 1 free; X4=free, e5=free, o5=free
+s=9/2   odd=-5304 (all weights of the local model)               INCONSISTENT
+s=19/4  odd=-5304 (all weights of the local model)               INCONSISTENT
+s=5     odd=-5304 (all weights of the local model)               INCONSISTENT
+s=21/4  odd=-5304 (all weights of the local model)               INCONSISTENT
+s=11/2  odd=-5304 (all weights of the local model)               fits, 0 free; X4=-164537343/32 (-5141791.97), e5=18105/2 (9052.50), o5=-57185
+s=23/4  odd=-5304 (all weights of the local model)               fits, 0 free; X4=-162814275/32 (-5087946.09), e5=128403/8 (16050.38), o5=-1570195/8 (-196274.38)
+s=6     odd=-5304 (all weights of the local model)               fits, 1 free; X4=free, e5=free, o5=free

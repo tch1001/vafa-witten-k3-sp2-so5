@@ -1,0 +1,41 @@
+e(K3^[n]), n=0..8: [1, 24, 324, 3200, 25650, 176256, 1073720, 5930496, 30178575]
+
+charge k, v^2 = 8k-32, expected dimension 8k-30 (rank 4 twisted sheaves), SP2 dimension 6k-20:
+   k=3 even class: v^2= -8  v is primitive
+   k=3 odd  class: v^2= -8  v is twice a class u with u^2=-2
+   k=4 even class: v^2=  0  v is twice a class u with u^2=0
+   k=4 odd  class: v^2=  0  v is primitive
+   k=5 even class: v^2=  8  v is primitive
+   k=5 odd  class: v^2=  8  v is twice a class u with u^2=2
+   k=6 even class: v^2= 16  v is twice a class u with u^2=4
+   k=6 odd  class: v^2= 16  v is primitive
+   k=5 even: primitive, v^2=8, so the moduli space of stable sheaves is smooth of
+   dimension 10 and of K3^[5] type, Euler number 176256
+   k=5: SP2 dimension 6k-20 = 10 = 10 = 8k-30, so every deformation is symplectic
+   k=4 even: v = 2 v_8 with v_8 isotropic, matching the charge 4 count (pairs of points of M_8)
+
+M_8: e=24.  M_12: e=3200, not locally free 1152, locally free 2048
+incidence space e=154752 (checked two ways); non slope stable locus e=127680; slope stable part U: e=48576
+
+   slope stable symplectic bundles and sheaves (U)      e= 48576  trivial  smooth, weight +1
+   S+ perp S-, both locally free                        e= 49152  mu_2     smooth SP2 deformation space, weight +1
+   generic one-point defects on N1 perp N2              e=     0  mu_2     class (L+1)^2 (L-1), Euler number 0
+   N2 perp N1' with N1' not locally free, N1 != N2      e= 26496  mu_2     argued smooth (T^1 of dimension 10), weight +1
+   defects on non-split extensions                      e=  2304  ?        weight not pinned
+   special defects over the incidence, open part        e=   576  ?        weight not pinned
+   special defects over the incidence, diagonal part    e=  1152  ?        weight not pinned
+
+pinned part: 124224   unpinned Euler numbers: [2304, 576, 1152] (total 4032)
+all unpinned weights +1: 128256
+unpinned weights anywhere in [-2, +3]: between 116160 and 136320
+bundles only (U and S+ perp S- locally free): 97728
+orbifold variant (1/2 on every mu_2 stratum, unpinned at 1/2): 88416
+gcd of the unpinned Euler numbers: 576 = 2^6 * 9, so the total is an integer unless a weight has denominator 128 or more
+
+bridge values for the even class at charge 5 (from shift_fit.py), against the pinned part 124224:
+   s=9/2                  162915/2 =   81457.50   hand count / bridge =   1.5
+   s=19/4                 359785/8 =   44973.12   hand count / bridge =   2.8
+   s=5 (with 306)            25824 =   25824.00   hand count / bridge =   4.8
+   s=21/4 (with 306)         20760 =   20760.00   hand count / bridge =   6.0
+   s=11/2                  18105/2 =    9052.50   hand count / bridge =  13.7
+   s=23/4                 128403/8 =   16050.38   hand count / bridge =   7.7
