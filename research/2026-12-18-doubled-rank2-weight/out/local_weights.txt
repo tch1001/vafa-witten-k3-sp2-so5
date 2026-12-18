@@ -1,0 +1,38 @@
+== O(2) torsors and parabolics (brute force) ==
+q=3: |O(split)|=4 (2(q-1)=4), |O(nonsplit)|=8 (2(q+1)=8), stabiliser of an isotropic line=2 (q-1=2), sum 1/|O| = 3/8 = q/(q^2-1): True
+q=5: |O(split)|=8 (2(q-1)=8), |O(nonsplit)|=12 (2(q+1)=12), stabiliser of an isotropic line=4 (q-1=4), sum 1/|O| = 5/24 = q/(q^2-1): True
+q=7: |O(split)|=12 (2(q-1)=12), |O(nonsplit)|=16 (2(q+1)=16), stabiliser of an isotropic line=6 (q-1=6), sum 1/|O| = 7/48 = q/(q^2-1): True
+
+== self-dual chart: fibre counts ==
+q=3: split fibre 17 (2q^2-1=17), nonsplit fibre 1 (1), O(1)-twisted: 17, 1; attracting locus q^2=9
+q=5: split fibre 49 (2q^2-1=49), nonsplit fibre 1 (1), O(1)-twisted: 49, 1; attracting locus q^2=25
+q=7: split fibre 97 (2q^2-1=97), nonsplit fibre 1 (1), O(1)-twisted: 97, 1; attracting locus q^2=49
+
+== self-dual weights at q -> 1 ==
+b (even, X(x)W, per X): 5/4   (residual 3.8e-41)
+a (odd, S0(x)W + point, per point): 5/4   (residual 3.8e-41)
+kappa (rigid S0(x)W): 1/4   (residual -1.2e-41)
+a or b, det-twisted orientation: 3/4   (residual 6.2e-41)
+kappa, det-twisted orientation: -1/4   (residual 1.2e-41)
+split of b: origin 1/4 + half-split extensions 1
+
+== linear calibration 1: SU(2), class 2[I_p] on K3 (Joyce-Song/Toda: 1 + 1/4 per point, 30 in all) ==
+q=3: nilpotent sl2 elements 9 (q^2), commuting nilpotent pairs 33 (1+(q+1)(q^2-1)=33), triples 105 (1+(q+1)(q^3-1)=105)
+q=5: nilpotent sl2 elements 25 (q^2), commuting nilpotent pairs 145 (1+(q+1)(q^2-1)=145), triples 745 (1+(q+1)(q^3-1)=745)
+q=7: nilpotent sl2 elements 49 (q^2), commuting nilpotent pairs 385 (1+(q+1)(q^2-1)=385), triples 2737 (1+(q+1)(q^3-1)=2737)
+with the Higgs field (threefold chart): 5/4  -> 24 x this = 30
+surface chart only (no Higgs field):    3/4  (fails: the Higgs field is needed)
+
+== linear calibration 2: SO(3), one point on the rigid twisted S0 (known: P^1 per point, 48 = 24 x 2) ==
+per point: 2
+
+== Sp(4) charge 0, O^4 (rule: X_0 = 5/32) and one point on O^4 ==
+X_0 per this method: 5/32
+nilpotent cone of sp4 over F_3: 6561 (Springer q^8 = 6561)
+one point on O^4 (zero flux, charge 1): the Sp(4) moment map u (x) u kills every defect direction,
+so the fibre is the charge 0 fibre times BO(1): weight per point 5/32 -> charge 1 total 24 x 5/32 = 15/4 (the rule has X_1 = 0)
+
+== assembly at charge 4 (other strata as in the rule: 276 each side) ==
+even(4) = 276 + 24 b = 306; odd(4) = 276 + 24 a = 306; D(4) = 24(a-b) = 0
+rule: a = 3, b = 5/4, D(4) = 42; duality: D(4) = 12 kappa = 3, i.e. a - b = 1/8
+D(4) over every choice of orientation twist on either side: [Fraction(-12, 1), Fraction(0, 1), Fraction(12, 1)]
