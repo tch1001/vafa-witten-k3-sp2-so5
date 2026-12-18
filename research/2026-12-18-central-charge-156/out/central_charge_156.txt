@@ -1,0 +1,120 @@
+Part A: six-dimensional central charges, chi = 24
+  A3 with the Z2 flip: c = 72, E_sigma = 3/2, c_check = 72
+  [ok]   A3 / Z2 gives c = 72, E_sigma = 3/2, c_check = 72 (the shift run's values)
+  Z2 twists with c = c_check (parent rank R, odd directions, fixed rank, c): [(3, 1, 2, Fraction(72, 1)), (6, 2, 4, Fraction(144, 1)), (9, 3, 6, Fraction(216, 1)), (12, 4, 8, Fraction(288, 1)), (15, 5, 10, Fraction(360, 1)), (18, 6, 12, Fraction(432, 1))] ...
+  [ok]   c = c_check exactly when R = 3 n_odd, so c = 72 n_odd
+  [ok]   with fixed rank 2 (C2 / B2) the only self-dual Z2 twist is R = 3, n_odd = 1: c = 72
+  [ok]   156 is neither 24 R (a parent rank) nor 72 n_odd (a self-dual Z2 twist)
+  [ok]   with c = 156 and the A3 twist energy 3/2 the dual side has c_check = 240, not 156: the two cusps would carry different poles
+  [ok]   c = c_check = 156 needs E_sigma = 13/4, i.e. 13/6 odd Cartan directions: not a twist
+
+  Shift from the six-dimensional side: Z = N(tau) Zhat(tau), N = 1/E (pole 3/2, T-phase -1),
+  Zhat = sigma-twined trace, exponents L0 - c/24 in Z (integer spin) and >= -c/24 (unitarity).
+  So s = 3/2 + (pole of Zhat), s in Z + 1/2, s <= 3/2 + floor(c/24).
+  [ok]   SU(2) control: c_L = 24, counterterm eta^-24, s <= 1 + floor(c_L/24) = 2 = N (true value, shift_bound.py); s integer, as the SU(N) series are
+  [ok]   SU(3) control: c_L = 48, counterterm eta^-24, s <= 1 + floor(c_L/24) = 3 = N (true value, shift_bound.py); s integer, as the SU(N) series are
+  [ok]   SU(4) control: c_L = 72, counterterm eta^-24, s <= 1 + floor(c_L/24) = 4 = N (true value, shift_bound.py); s integer, as the SU(N) series are
+  [ok]   SU(5) control: c_L = 96, counterterm eta^-24, s <= 1 + floor(c_L/24) = 5 = N (true value, shift_bound.py); s integer, as the SU(N) series are
+  [ok]   SU(6) control: c_L = 120, counterterm eta^-24, s <= 1 + floor(c_L/24) = 6 = N (true value, shift_bound.py); s integer, as the SU(N) series are
+   s = 8: c >= 156 if c/24 may be fractional; with integer spin impossible (s must be in Z + 1/2)
+   s = 17/2: c >= 168 if c/24 may be fractional; with integer spin c >= 168
+   s = 9: c >= 180 if c/24 may be fractional; with integer spin impossible (s must be in Z + 1/2)
+  [ok]   s = 8 is excluded by the T-phase of 1/E with integer spins
+  [ok]   the smallest allowed shift >= 8 is 17/2, which needs c >= 168 = 7 chi
+  [ok]   with c = 72 the twisted side reaches at most 15/2 even with no twist energy (E_sigma = 0): below 8
+  [ok]   8 = 2 x 4 = twice the SU(4) shift: the SU(4) function (c = 72, counterterm eta^-24, no twist) read in the variable tau/2; the same 8 as the growth bound of the rank-4 defects (96/12)
+
+Part B: Wu's (4.11) central charges, c = (r_long + n r_short) chi, c_check = (r_short + n r_long) chi
+  six-dimensional: c = rank(parent) chi        : matches Wu's c in 14/14, c_check in 14/14; C2 gives c = 72, c_check = 72
+  parent shift through F: c = 24 n (R+1) - 36  : matches Wu's c in 0/14, c_check in 0/14; C2 gives c = 156, c_check = 156
+  doubled: c = 2 c_6d + chi/2                  : matches Wu's c in 0/14, c_check in 0/14; C2 gives c = 156, c_check = 156
+  rescaled: c = (13/6) c_6d                    : matches Wu's c in 0/14, c_check in 0/14; C2 gives c = 156, c_check = 156
+  [ok]   the six-dimensional reading reproduces all 14 of Wu's c and c_check (C2: 72)
+  [ok]   each of the three alternative readings gives 156 for C2
+  [ok]   none of them reproduces more than one of Wu's 14 values on either side: Wu favours 72
+
+Part C: the bridge (plain kernel, weight -12) at shifts 9/2 to 9
+  combinations under F: D = Z_odd - Z_even and V+ = Z_0 + 2047 Z_even (even), V- = Z_0 - 1025 Z_even - 1024 Z_odd (odd)
+  shift | free numbers D, V+, V- | inputs | SP2 charge 3 predicted? | odd - even at 4,5,6 predicted?
+  9/2   | 4, 4, 3 | charges 0..3 | yes | [4, 5, 6]  (triangular: True)
+  5     | 4, 4, 4 | charges 0..3 | no (input) | [4, 5, 6]  (triangular: True)
+  11/2  | 5, 5, 4 | charges 0..4 | no (input) | [5, 6]  (triangular: True)
+  6     | 5, 5, 5 | charges 0..4 | no (input) | [5, 6]  (triangular: True)
+  13/2  | 6, 6, 5 | charges 0..5 | no (input) | [6]  (triangular: True)
+  7     | 6, 6, 6 | charges 0..5 | no (input) | [6]  (triangular: True)
+  15/2  | 7, 7, 6 | charges 0..6 | no (input) | none  (triangular: True)
+  8     | 7, 7, 7 | charges 0..6 | no (input) | none  (triangular: True)
+  17/2  | 8, 8, 7 | charges 0..7 | no (input) | none  (triangular: True)
+  9     | 8, 8, 8 | charges 0..7 | no (input) | none  (triangular: True)
+  [ok]   shift 9/2: D needs 4 numbers, V- needs 3 (the shift run's count)
+  [ok]   shifts 15/2 and 8: 7 free numbers in D and V+ (6 or 7 in V-), fixed by charges 0..6
+  [ok]   from 15/2 up the SP2 charge 3 number is an input, not a prediction
+  [ok]   regression: at shift 9/2, V-(3) + 1024 x 1/4 = a_0(3) = 119/4
+  [ok]   shift 8: a_0(3) = 119/4, 2400, 0 or 5561 each extend to a full solution; the bridge says nothing about it
+  s = 9/2:
+      rule (weight 1): FAILS (ch4 wants 3, has 42, ch5 wants 51/2, has 1305, ch6 wants 166, has 55776, ch7 wants 3705/4, has 1569225/2)
+      Gieseker: FAILS (ch4 wants 3, has -282, ch5 wants 51/2, has 52455, ch6 wants 166, has -5098400)
+      slope: FAILS (ch4 wants 3, has 18)
+  s = 5:
+      rule (weight 1): FAILS (ch4 wants 16, has 42, ch5 wants 390, has 1305, ch6 wants 5184, has 55776, ch7 wants 51281, has 1569225/2)
+      Gieseker: FAILS (ch4 wants 16, has -282, ch5 wants 390, has 52455, ch6 wants 5184, has -5098400)
+      slope: FAILS (ch4 wants 16, has 18)
+  s = 11/2:
+      rule (weight 1): FAILS (ch5 wants 3173/2, has 1305, ch6 wants 41324, has 55776, ch7 wants 2948307/4, has 1569225/2)
+      Gieseker: FAILS (ch5 wants -4603/2, has 52455, ch6 wants 8276, has -5098400)
+      slope: no test (would want 2597/2 at charge 5)
+  s = 6:
+      rule (weight 1): FAILS (ch5 wants 3147, has 1305, ch6 wants 139760, has 55776, ch7 wants 8291187/2, has 1569225/2)
+      Gieseker: FAILS (ch5 wants -17589, has 52455, ch6 wants -365680, has -5098400)
+      slope: no test (would want 1611 at charge 5)
+  s = 13/2:
+      rule (weight 1): FAILS (ch6 wants 232518, has 55776, ch7 wants 47543233/4, has 1569225/2)
+      Gieseker: FAILS (ch6 wants -556602, has -5098400)
+      slope: no test
+  s = 7:
+      rule (weight 1): FAILS (ch6 wants 159608, has 55776, ch7 wants 17678430, has 1569225/2)
+      Gieseker: FAILS (ch6 wants 2838344, has -5098400)
+      slope: no test
+  s = 15/2:
+      rule (weight 1): FAILS (ch7 wants 50392683/4, has 1569225/2)
+      Gieseker: no test (would want 507480603/4 at charge 7)
+      slope: no test
+  s = 8:
+      rule (weight 1): FAILS (ch7 wants 11585229/2, has 1569225/2)
+      Gieseker: no test (would want -457672291/2 at charge 7)
+      slope: no test
+  s = 17/2:
+      rule (weight 1): no test (would want 502191589 at charge 8)
+      Gieseker: no test
+      slope: no test
+  s = 9:
+      rule (weight 1): no test (would want 147077700 at charge 8)
+      Gieseker: no test
+      slope: no test
+  [ok]   regression: shift 9/2 wants 3, 51/2, 166 at charges 4-6
+  [ok]   regression: shift 8 with the rule's charges 0-6 wants 11,585,229/2 at charge 7 (the audit's number); the count is 1,569,225/2
+  Gieseker at shift 8 would want odd minus even = -457672291/2 at charge 7 (not counted)
+
+Part D: the lower bound at shift 8 (s = 3/2 + k* + z, k* = 3)
+  [ok]   shift 8 needs z = 7/2 zeros of Z_odd - Z_even: the lower bound allows it, it does not cap s
+  x at i/sqrt2 = 8.000000+0.000000j, x at (1+i)/2 = 0.000000-8.000000j
+  the rule's shift-8 fit, D E = P(x): P at i/sqrt2 = 9.9973e+06+0.0000e+00j, P at (1+i)/2 = 1.1026e-09-7.5606e-09j
+  [ok]   x = 8 at the F-fixed point (numerical)
+  [ok]   the rule's fit does not vanish at the F-fixed point i/sqrt2 (numerical)
+  [ok]   it vanishes at (1+i)/2, where x = -8i (numerical)
+  [ok]   for every integer shift, D E is odd under x -> 64/x at x = -8i and vanishes there: the zero is forced by the shift being an integer (simple zero in x), not chosen by the data
+
+Part E: size against the Euler number of the whole moduli space
+  [ok]   e(K3^[n]) = 24, 324, 3200, 25650, 176256
+  [ok]   SU(2) zero flux = e(K3^[2k-3]) + e(K3^[k/2])/4: 1/4, 0, 30, 3200, 176337
+  SU(2) control: count over e(moduli) at charges 3, 10, 30: [1.0, 1.000000006676748, 1.0]
+  [ok]   SU(2): the true count is the Euler number of its moduli space to leading order (ratio -> 1)
+  y = 0.5: sum e(K3^[4k-15]) x^k over 2^-26 y^12 e^(8 pi/y - 8 pi y) = 1.00000000
+  y = 0.35: sum e(K3^[4k-15]) x^k over 2^-26 y^12 e^(8 pi/y - 8 pi y) = 1.00000000
+  y = 0.25: sum e(K3^[4k-15]) x^k over 2^-26 y^12 e^(8 pi/y - 8 pi y) = 1.00000000
+  [ok]   rank-4 moduli of the odd class: e grows like 2^-26 y^12 e^(8 pi/y) (numerical)
+  [ok]   the bridge at shift 8, (5/1024) y^12 e^(8 pi/y), is 327,680 = 5 x 2^16 times that Euler number; at 17/2 and above it is exponentially more
+  rule's odd totals over e(K3^[4k-15]) at charges 4-7: [14.5, 0.735, 0.133, 0.038]
+  [ok]   the rule's counts fall below the Euler number of the moduli space (14.5, 0.74, 0.13, 0.04)
+
+failures: 0
