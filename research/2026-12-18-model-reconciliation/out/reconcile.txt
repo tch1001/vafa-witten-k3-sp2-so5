@@ -1,0 +1,49 @@
+== A. Known answers (Vafa-Witten formula from eta^-24) ==
+SU(2), zero flux, charges 0..4: ['1/4', '0', '30', '3200', '176337']
+SU(4), zero flux, charges 0..5: ['1/16', '0', '0', '0', '63/2', '176256']
+  -> SU(4) has nothing at charges 1, 2, 3
+
+== B. Gieseker-semistable sheaves of rank r, c1 = 0, charge k: Mukai vector (r, 0, r - k) ==
+rank 2, charge 0: v^2 = -8, JH types [((1, 1), (1, 1))]
+rank 2, charge 1: v^2 = -4, JH types none (moduli empty)
+rank 2, charge 2: v^2 = 0, JH types [((1, 0), (1, 0)), ((2, 0),)]
+rank 2, charge 3: v^2 = 4, JH types [((2, -1),)]
+rank 2, charge 4: v^2 = 8, JH types [((1, -1), (1, -1)), ((2, -2),)]
+rank 4, charge 0: v^2 = -32, JH types [((1, 1), (1, 1), (1, 1), (1, 1))]
+rank 4, charge 1: v^2 = -24, JH types none (moduli empty)
+rank 4, charge 2: v^2 = -16, JH types none (moduli empty)
+rank 4, charge 3: v^2 = -8, JH types none (moduli empty)
+rank 4, charge 4: v^2 = 0, JH types [((1, 0), (1, 0), (1, 0), (1, 0)), ((1, 0), (1, 0), (2, 0)), ((1, 0), (3, 0)), ((2, 0), (2, 0)), ((4, 0),)]
+rank 4, charges 1..3: empty, matching SU(4) = 0 there; rank 2 charge 1 empty, matching SU(2) = 0
+
+Every rule object at zero-flux charge k <= 3 is F = ker(O^4 -> Q), len Q = k (by hand):
+  the constant sections k^4 -> H^0(Q) have a kernel of dimension >= 4 - k >= 1, so O (x) v lies in F;
+  reduced chi: O gives 2, F gives (8 - k)/4 < 2, so F is Gieseker-unstable as a sheaf.
+  k=1: kernel dim >= 3; p(O) = 2 > p(F) = 7/4
+  k=2: kernel dim >= 2; p(O) = 2 > p(F) = 3/2
+  k=3: kernel dim >= 1; p(O) = 2 > p(F) = 5/4
+
+== C. The local model's charge 1 step: O^{2m} + O_p[-1], moment map u (x) u kills u ==
+weight per point = X_0(Sp(m)) x [O(1)-torsor sum]; torsor sum = 1/2 + 1/2 (untwisted) or 1/2 - 1/2 (O(1) sign twist)
+Sp(1) = SU(2): X_0 = 1/4; charge 1 = 24 x 1/4 = 6 untwisted, 0 with the O(1) twist; known 0 (Tanaka-Thomas)
+Sp(2): X_0 = 5/32; charge 1 = 24 x 5/32 = 15/4 untwisted, 0 with the O(1) twist; known rule 0
+Sp(1) with the Behrend signs (-1)^rank(phi) instead of nu = 1 (repo note defect-strata-self-dual-model.md):
+  strata -1/4, -1/2, 0 per point -> 24 x (-3/4) = -18. Either way not 0: the step fails SU(2).
+
+== D. Charge 4, odd minus even flux: D(4) = 24 (a - b) ==
+Gieseker reading of the odd defect family: (P1 x P1 minus diagonal)/swap, count (q^2+q)/2 -> 1
+  rule (Gomez-Sols, isotropic subsheaves only)         a = 3    b = 5/4  D(4) = 42
+  local model, untwisted                               a = 5/4  b = 5/4  D(4) = 0
+  local model, det(O(2)) twist on odd side             a = 3/4  b = 5/4  D(4) = -12
+  local model, det(O(2)) twist on even side            a = 5/4  b = 3/4  D(4) = 12
+  local model, O(1) sign twist (rescues charge 1)      a = 0    b = 5/4  D(4) = -30
+  local model, O(1) twist + det twist on even side     a = 0    b = 3/4  D(4) = -18
+  Gieseker stability of the underlying sheaf           a = 1    b = 5/4  D(4) = -6
+  duality at s = 9/2: D(4) = 12 kappa = 3 (needs a - b = 1/8)
+
+== E. Bridge at s = 9/2: X3 = 1024 kappa + 1025 eps - 872 X0 + 222 X1 - 12 X2 ==
+  rule     : X0..X2 = 5/32, 0, 15/2 -> bridge predicts X3 = 119/4; the reading itself gives 2400
+  Gieseker : X0..X2 = 5/32, 0, 0 -> bridge predicts X3 = 479/4; the reading itself gives 0
+  local model: X1 = 15/4 but X2 never computed and the model fails SU(2) at charge 1, so no entry
+  for Gieseker's X1 = X2 = X3 = 0 the bridge would need kappa = 872 X0 / 1024 = 545/4096 (X0 = 5/32)
+  ratio test (no kappa): D(4)/D(3) duality 12, rule 168, Gieseker -24
