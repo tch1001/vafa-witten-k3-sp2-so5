@@ -1,0 +1,11 @@
+k9 k9 ((),(1,1),(),(2,1)) seed 1 brute free 6 l {'3:c2': 1, '3:c3': 6, '3:d2': 3, '3:d3': 8, '3:e2': 1, '3:e3': 3} solved (1, 'b0') (1, 'a1') (3, 'c2')
+  p=7 corr 2808 punct 5 (0s)
+  p=11 corr 16164 punct 9 (1s)
+  p=13 corr 31032 punct 11 (4s)
+  p=17 corr 88947 punct 15 (18s)
+  p=19 corr 137808 punct 17 (41s)
+  p=23 corr 292952 punct 21 (116s)
+  p=29 corr 733212 punct 27 (441s)
+  punctual type ((1, 'd2', 0), (3, 'curv3', 0)) counts [1, 1, 1, 1, 1, 1, 1] chi fits ['1', '1', '1', '1', '1', '1', '1']
+  punctual type ((1, 'd2', 0), (3, 'curv3', 1)) counts [4, 8, 10, 14, 16, 20, 26] chi fits ['4', '-2', '-2', '-2', '-2', '-2', '-2']
+k9 RESULT Eu(placeholder punct=1) fits by #primes ['-17225', '23725', '-11672', '-728', '-2276', '-5000'] | punctual chi fits ['5', '-1', '-1', '-1', '-1', '-1', '-1'] | model 3

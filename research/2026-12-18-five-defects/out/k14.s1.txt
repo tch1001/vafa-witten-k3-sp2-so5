@@ -1,0 +1,10 @@
+k14 k14 ((),(2,1),(1),(1)) seed 1 inner free 7 l {'1:c2': 2, '1:c3': 5, '1:d2': 1, '1:d3': 6, '1:e2': 4, '1:e3': 3, '2:x0': 4, '2:y0': 4} solved (3, 'x0') (3, 'y0') (2, 'x0')
+  p=7 corr 38765 punct 5 (0s)
+  p=11 corr 352693 punct 11 (3s)
+  p=13 corr 801902 punct 14 (12s)
+  p=17 corr 3011641 punct 15 (54s)
+  p=19 corr 5219658 punct 20 (126s)
+  p=23 corr 13444486 punct 24 (349s)
+  p=29 corr 42461249 punct 29 (1588s)
+  punctual type ((1, 'curv3', 0), (2, 'pt', None), (3, 'pt', None)) counts [5, 11, 14, 15, 20, 24, 29] chi fits ['5', '-4', '-4', '11', '101', '697/2', '785']
+k14 RESULT Eu(placeholder punct=1) fits by #primes ['-432126', '1029099', '-1151394', '416152', '5249/2', '4010'] | punctual chi fits ['5', '-4', '-4', '11', '101', '697/2', '785'] | model None

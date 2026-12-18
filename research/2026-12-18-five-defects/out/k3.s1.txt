@@ -1,0 +1,9 @@
+k3 k3 ((),(1),(),(2,2)) seed 1 brute free 5 l {'3:al1': 2, '3:al2': 5, '3:be1': 1, '3:be2': 6} solved (1, 'x0') (1, 'y0') (3, 'al1')
+  p=11 corr 1329 punct 2 (0s)
+  p=13 corr 2195 punct 2 (0s)
+  p=17 corr 4911 punct 2 (1s)
+  p=19 corr 6857 punct 2 (3s)
+  p=23 corr 12165 punct 2 (6s)
+  p=29 corr 24387 punct 2 (19s)
+  punctual type ((1, 'pt', None), (3, 'curv4', 0)) counts [2, 2, 2, 2, 2, 2] chi fits ['2', '2', '2', '2', '2', '2']
+k3 RESULT Eu(placeholder punct=1) fits by #primes ['-3000', '1920', '0', '0', '0'] | punctual chi fits ['2', '2', '2', '2', '2', '2'] | model 2

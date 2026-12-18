@@ -1,0 +1,9 @@
+k15 k15 ((1),(1),(1),(2)) seed 1 inner free 6 l {'0:x0': 2, '0:y0': 5, '1:x0': 1, '1:y0': 6, '3:a1': 4, '3:b0': 3} solved (2, 'x0') (2, 'y0') (1, 'x0')
+  p=7 corr 9751 punct 0 (0s)
+  p=11 corr 58927 punct 0 (0s)
+  p=13 corr 114751 punct 0 (1s)
+  p=17 corr 334951 punct 0 (4s)
+  p=19 corr 522367 punct 0 (7s)
+  p=23 corr 1120951 punct 0 (17s)
+  p=29 corr 2831647 punct 0 (48s)
+k15 RESULT Eu(placeholder punct=1) fits by #primes ['-64012', '92168', '-46072', '8', '8', '8'] | punctual chi fits ['0', '0', '0', '0', '0', '0', '0'] | model 8

@@ -1,0 +1,8 @@
+k13 k13 ((),(3),(1),(1)) seed 1 inner free 5 l {'1:a2': 2, '1:b0': 5, '2:x0': 1, '2:y0': 6} solved (3, 'x0') (3, 'y0') (2, 'x0')
+  p=11 corr 2673 punct 0 (0s)
+  p=13 corr 4407 punct 0 (0s)
+  p=17 corr 9843 punct 0 (0s)
+  p=19 corr 13737 punct 0 (0s)
+  p=23 corr 24357 punct 0 (1s)
+  p=29 corr 48807 punct 0 (2s)
+k13 RESULT Eu(placeholder punct=1) fits by #primes ['-5996', '3844', '4', '4', '4'] | punctual chi fits ['0', '0', '0', '0', '0', '0'] | model 4

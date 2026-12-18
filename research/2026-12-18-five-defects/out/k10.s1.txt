@@ -1,0 +1,8 @@
+k10 k10 ((),(1,1),(),(3)) seed 1 brute free 4 l {'3:a2': 2, '3:b0': 5} solved (1, 'b0') (1, 'a1') (3, 'a2')
+  p=11 corr 121 punct 0 (0s)
+  p=13 corr 169 punct 0 (0s)
+  p=17 corr 289 punct 0 (0s)
+  p=19 corr 361 punct 0 (0s)
+  p=23 corr 529 punct 0 (1s)
+  p=29 corr 841 punct 0 (1s)
+k10 RESULT Eu(placeholder punct=1) fits by #primes ['-118', '2', '2', '2', '2'] | punctual chi fits ['0', '0', '0', '0', '0', '0'] | model 2
