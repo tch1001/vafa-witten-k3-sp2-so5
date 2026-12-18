@@ -1,0 +1,92 @@
+Part A: self-dual chart S0 _|_ O_p[-1] for Sp(1), groupoid counts over F_q
+  q=3: S0 alone 1, chart torsor-summed 9 (= q^2), O(1)-twisted 0
+ok   q=3: stable 1, chart q^2, twisted 0
+  q=5: S0 alone 1, chart torsor-summed 25 (= q^2), O(1)-twisted 0
+ok   q=5: stable 1, chart q^2, twisted 0
+  q=7: S0 alone 1, chart torsor-summed 49 (= q^2), O(1)-twisted 0
+ok   q=7: stable 1, chart q^2, twisted 0
+  q=11: S0 alone 1, chart torsor-summed 121 (= q^2), O(1)-twisted 0
+ok   q=11: stable 1, chart q^2, twisted 0
+  q -> 1: the chart weighs w per point, w = 1 (torsor-summed) or 0 (twisted).
+  The ordinary (non-self-dual) chart is [C^2_u x C^2_v / C^*] and weighs 2 = e(P^1) per point;
+  the self-dual chart keeps only the diagonal (u, sigma u) and the finite isometry group.
+
+Part B: Sp(1) calibrations as functions of the point weight w
+  w = 1 (torsor-summed): SU(2) charge 1 = 6 (known 0), SO(3) charge 5/2 = 300 (known 324)
+  w = 0 (O(1)-twisted): SU(2) charge 1 = 0 (known 0), SO(3) charge 5/2 = 276 (known 324)
+  w = 2 (w = 2): SU(2) charge 1 = 12 (known 0), SO(3) charge 5/2 = 324 (known 324)
+ok   no single w passes both (scanned w = -5 .. 5 in steps of 1/8; analytically w=0 vs w=2)
+
+Part C: SP2 charge 4, odd minus even with derived self-dual objects
+  w = 1: odd chart a = 5/4, even chart b = 5/4, D(4) = 24(a-b) = 0
+  w = 0: odd chart a = 0, even chart b = 5/4, D(4) = 24(a-b) = -30
+  w = 2: odd chart a = 5/2, even chart b = 5/4, D(4) = 24(a-b) = 30
+  D(4) = 3 needs a - b = 1/8, i.e. w = 11/10
+ok   w for D(4) = 3 is 11/10
+  det(O(2)) orientation twists move the closed-point term 1/4 -> -1/4 on either side:
+    w=1, even twist +1, odd twist +1: D(4) = 0
+    w=1, even twist +1, odd twist -1: D(4) = -12
+    w=1, even twist -1, odd twist +1: D(4) = 12
+    w=1, even twist -1, odd twist -1: D(4) = 0
+
+Part D: bridge predictions (plain kernel, weight -12), D(3) = 1/4 fixed
+  s = 9/2: 4 free number(s), fixed by charges 0..3 (0 at charges 0, 1, 2 in nonzero flux)
+     rule (weight 1)         : FAILS  ch4: wants 3 has 42, ch5: wants 51/2 has 1305, ch6: wants 166 has 55776
+     Gieseker                : FAILS  ch4: wants 3 has -282, ch5: wants 51/2 has 52455, ch6: wants 166 has -5098400
+     slope                   : FAILS  ch4: wants 3 has 18
+     derived self-dual, w=1  : FAILS  ch4: wants 3 has 0
+     derived self-dual, w=0  : FAILS  ch4: wants 3 has -30
+  s = 5: 4 free number(s), fixed by charges 0..3 (0 at charges 0, 1, 2 in nonzero flux)
+     rule (weight 1)         : FAILS  ch4: wants 16 has 42, ch5: wants 390 has 1305, ch6: wants 5184 has 55776
+     Gieseker                : FAILS  ch4: wants 16 has -282, ch5: wants 390 has 52455, ch6: wants 5184 has -5098400
+     slope                   : FAILS  ch4: wants 16 has 18
+     derived self-dual, w=1  : FAILS  ch4: wants 16 has 0
+     derived self-dual, w=0  : FAILS  ch4: wants 16 has -30
+  s = 11/2: 5 free number(s), fixed by charges 0..4 (0 at charges 0, 1, 2 in nonzero flux)
+     rule (weight 1)         : FAILS  ch5: wants 3173/2 has 1305, ch6: wants 41324 has 55776
+     Gieseker                : FAILS  ch5: wants -4603/2 has 52455, ch6: wants 8276 has -5098400
+     slope                   : no test
+     derived self-dual, w=1  : no test
+     derived self-dual, w=0  : no test
+  s = 6: 5 free number(s), fixed by charges 0..4 (0 at charges 0, 1, 2 in nonzero flux)
+     rule (weight 1)         : FAILS  ch5: wants 3147 has 1305, ch6: wants 139760 has 55776
+     Gieseker                : FAILS  ch5: wants -17589 has 52455, ch6: wants -365680 has -5098400
+     slope                   : no test
+     derived self-dual, w=1  : no test
+     derived self-dual, w=0  : no test
+  s = 13/2: 6 free number(s), fixed by charges 0..5 (0 at charges 0, 1, 2 in nonzero flux)
+     rule (weight 1)         : FAILS  ch6: wants 232518 has 55776
+     Gieseker                : FAILS  ch6: wants -556602 has -5098400
+     slope                   : no test (free numbers need charges up to 5)
+     derived self-dual, w=1  : no test (free numbers need charges up to 5)
+     derived self-dual, w=0  : no test (free numbers need charges up to 5)
+  s = 7: 6 free number(s), fixed by charges 0..5 (0 at charges 0, 1, 2 in nonzero flux)
+     rule (weight 1)         : FAILS  ch6: wants 159608 has 55776
+     Gieseker                : FAILS  ch6: wants 2838344 has -5098400
+     slope                   : no test (free numbers need charges up to 5)
+     derived self-dual, w=1  : no test (free numbers need charges up to 5)
+     derived self-dual, w=0  : no test (free numbers need charges up to 5)
+  s = 15/2: 7 free number(s), fixed by charges 0..6 (0 at charges 0, 1, 2 in nonzero flux)
+     rule (weight 1)         : no test
+     Gieseker                : no test
+     slope                   : no test (free numbers need charges up to 6)
+     derived self-dual, w=1  : no test (free numbers need charges up to 6)
+     derived self-dual, w=0  : no test (free numbers need charges up to 6)
+  s = 8: 7 free number(s), fixed by charges 0..6 (0 at charges 0, 1, 2 in nonzero flux)
+     rule (weight 1)         : no test
+     Gieseker                : no test
+     slope                   : no test (free numbers need charges up to 6)
+     derived self-dual, w=1  : no test (free numbers need charges up to 6)
+     derived self-dual, w=0  : no test (free numbers need charges up to 6)
+
+Part E: growth
+  N =  96 (rank-4 punctual Quot over K3 (rule, Gieseker, slope: same weights on stable hulls)): needs s >= 8, i.e. c_L >= 156 (6d A3 origin gives 72, s = 9/2)
+  N =  24 (one self-dual point object per point (derived self-dual, w = 1)): needs s >= 2, i.e. c_L >= 12 (6d A3 origin gives 72, s = 9/2)
+ok   rank-4 Quot growth forces s >= 8 (the audit's bound)
+ok   a single point object per point is compatible with s = 9/2 growth-wise
+  control SU(2): N = 48 with tau -> -1/tau gives s >= 2 (true 2); SU(4): N = 96 gives s >= 4 (true 4)
+
+  kappa/E, kappa = 1/4, charges 3..8: ['1/4', '3', '51/2', '166', '3705/4', '4557']
+ok   kappa/E = 1/4, 3, 51/2, 166
+
+failures: 0

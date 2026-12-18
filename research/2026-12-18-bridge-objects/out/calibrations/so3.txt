@@ -1,0 +1,28 @@
+e(Hilb^n(K3)), n = 0..7      : [1, 24, 324, 3200, 25650, 176256, 1073720, 5930496]
+e(Quot(rank 3 bundle, n))    : [1, 72, 2700, 70080, 1412550, 23531040, 336820248, 4253875200]
+
+Known SO(3) odd-flux counts on K3 (twisted rank-two sheaves):
+   charge 3/2 : 1
+   charge 5/2 : 324
+   charge 7/2 : 25650
+   charge 9/2 : 1073720
+
+Strict rule in the vector (rank 3) representation, family with hull G0:
+   colength 0: c2 = 6, charge 6/4, e(Quot(G0,0)) = 1
+   colength 1: c2 = 7, charge 7/4, e(Quot(G0,1)) = 72
+   colength 2: c2 = 8, charge 8/4, e(Quot(G0,2)) = 2700
+   colength 3: c2 = 9, charge 9/4, e(Quot(G0,3)) = 70080
+   colength 4: c2 = 10, charge 10/4, e(Quot(G0,4)) = 1412550
+
+colength 1: Quot(G0,1) = P(G0) is smooth of dimension 4, trivial stabiliser, weight +1.
+   The vector rule therefore puts 72 at charge 7/4.  The known answer has no charge 7/4 at all.
+colength 4 (charge 5/2): the vector rule adds a 16-dimensional family with Euler number 1412550
+   to the 276 bundles.  The known answer at charge 5/2 is 324 = 276 + 48.
+
+Where the true boundary sits in the vector picture:
+   a non-locally-free twisted rank-two sheaf S' = O + m (m = ideal of a point) has
+   Sym^2 S' = O + m + m^2 inside Sym^2 of its hull, of colength
+   0 + 1 + 3 = 4   (= one whole unit of charge, c2 jumps by 4)
+   So one whole-charge defect of the rank-two sheaf is a very special colength-4 point of
+   Quot(G0,4): a P^1 of them over each point of K3, Euler number 2 * 24 = 48.
+   The rank-two count keeps exactly these 48 (weight +1 each) and nothing else: 276 + 48 = 324.
