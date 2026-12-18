@@ -1,0 +1,22 @@
+case                    c/chi 6d  c/chi Wu  cc/chi 6d  cc/chi Wu  E_sig/chi  match
+A3 / Z2 -> C2                  3         3          3          3       1/16  True
+D3 / Z2 -> B2                  3         3          3          3       1/16  True
+A5 / Z2 -> C3                  5         5          4          4        1/8  True
+D4 / Z2 -> B3                  4         4          5          5       1/16  True
+A7 / Z2 -> C4                  7         7          5          5       3/16  True
+D5 / Z2 -> B4                  5         5          7          7       1/16  True
+A9 / Z2 -> C5                  9         9          6          6        1/4  True
+D6 / Z2 -> B5                  6         6          9          9       1/16  True
+A11 / Z2 -> C6                11        11          7          7       5/16  True
+D7 / Z2 -> B6                  7         7         11         11       1/16  True
+A13 / Z2 -> C7                13        13          8          8        3/8  True
+D8 / Z2 -> B7                  8         8         13         13       1/16  True
+E6 / Z2 -> F4                  6         6          6          6        1/8  True
+D4 / Z3 -> G2                  4         4          4          4        1/9  True
+all cases agree with Wu (4.11): True
+
+SP2 / SO5 on K3 (parent A3, chi = 24):
+  c      = 72   -> pole of the sigma-trace  c/24     = 3
+  E_sig  = 3/2 (one sigma-odd Cartan direction, 24 twisted bosons x 1/16)
+  c_check= 72   -> pole of the twisted sector, in tau'/2: 2(3 - 3/2) = 3
+  pole on the two sides equal (needed: B2 = C2 is one theory): True
