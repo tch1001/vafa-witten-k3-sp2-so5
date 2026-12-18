@@ -1,0 +1,86 @@
+local counts (defects.py) ...
+ok   defects.py: all of its internal checks pass
+
+odd flux class: slope-stable symplectic bundles at charges 4, 5, 6: [0, 48552, 4842352]
+ charge 4
+   orthogonal sum, 0 defects            R2_0^1 + R2_1^1                     276
+   X (x) W, 1 defects                   R2_0^2 + pt^1                        72
+   total                                                                    348
+ charge 5
+   slope-stable symplectic bundles      (top stratum)                     48552
+   X (x) W, 0 defects                   R2_1^2                               69
+   self-extensions of X, 0 defects      R2_1^2                              552
+   orthogonal sum, 0 defects            R2_1^1,1                          37950
+   orthogonal sum, 0 defects            R2_0^1 + R2_2^1                   11178
+   orthogonal sum, 1 defects            R2_0^1 + R2_1^1 + pt^1            26496
+   X (x) W, 2 defects                   R2_0^2 + pt^2                       324
+   L(i,1) bundles, 1 more defects       R2_0^2 + pt^2                        24
+   X (x) W, 2 defects                   R2_0^2 + pt^1,1                    3312
+   L(i,1) bundles, 1 more defects       R2_0^2 + pt^1,1                    1104
+   total                                                                 129561
+ charge 6
+   slope-stable symplectic bundles      (top stratum)                   4842352
+   stable bundle, charge 5, 1 defects   R4_2^1 + pt^1                   4660992
+   orthogonal sum, 0 defects            R2_1^1 + R2_2^1                 3085128
+   X (x) W, 1 defects                   R2_1^2 + pt^1                     19872
+   self-extensions of X, 1 defects      R2_1^2 + pt^1                     52992
+   orthogonal sum, 1 defects            R2_1^1,1 + pt^1                 3643200
+   orthogonal sum, 0 defects            R2_0^1 + R2_3^1                  177400
+   orthogonal sum, 1 defects            R2_0^1 + R2_2^1 + pt^1          1073088
+   orthogonal sum, 2 defects            R2_0^1 + R2_1^1 + pt^2            92736
+   orthogonal sum, 2 defects            R2_0^1 + R2_1^1 + pt^1,1        1218816
+   X (x) W, 3 defects                   R2_0^2 + pt^3                      1200
+   L(i,1) bundles, 2 more defects       R2_0^2 + pt^3                        96
+   X (x) W, 3 defects                   R2_0^2 + pt^2,1                   34224
+   L(i,1) bundles, 2 more defects       R2_0^2 + pt^2,1                    7728
+   X (x) W, 3 defects                   R2_0^2 + pt^1,1,1                129536
+   L(i,1) bundles, 2 more defects       R2_0^2 + pt^1,1,1                 48576
+   total                                                               19087936
+
+even flux class: slope-stable symplectic bundles at charges 4, 5, 6: [0, 48576, 4841728]
+ charge 4
+   X (x) W, 0 defects                   R2_0^2                                6
+   self-extensions of X, 0 defects      R2_0^2                               24
+   orthogonal sum, 0 defects            R2_0^1,1                            276
+   total                                                                    306
+ charge 5
+   slope-stable symplectic bundles      (top stratum)                     48576
+   orthogonal sum, 0 defects            R2_0^1 + R2_1^1                   49152
+   X (x) W, 1 defects                   R2_0^2 + pt^1                      1728
+   self-extensions of X, 1 defects      R2_0^2 + pt^1                      2304
+   orthogonal sum, 1 defects            R2_0^1,1 + pt^1                   26496
+   total                                                                 128256
+ charge 6
+   slope-stable symplectic bundles      (top stratum)                   4841728
+   stable bundle, charge 5, 1 defects   R4_1^1 + pt^1                   4663296
+   X (x) W, 0 defects                   R2_1^2                              512
+   self-extensions of X, 0 defects      R2_1^2                             6144
+   orthogonal sum, 0 defects            R2_1^1,1                        2096128
+   orthogonal sum, 0 defects            R2_0^1 + R2_2^1                 1165824
+   orthogonal sum, 1 defects            R2_0^1 + R2_1^1 + pt^1          4718592
+   X (x) W, 2 defects                   R2_0^2 + pt^2                      7776
+   self-extensions of X, 2 defects      R2_0^2 + pt^2                      8064
+   L(i,1) bundles, 1 more defects       R2_0^2 + pt^2                       576
+   X (x) W, 2 defects                   R2_0^2 + pt^1,1                   79488
+   self-extensions of X, 2 defects      R2_0^2 + pt^1,1                  105984
+   L(i,1) bundles, 1 more defects       R2_0^2 + pt^1,1                   26496
+   orthogonal sum, 2 defects            R2_0^1,1 + pt^2                   92736
+   orthogonal sum, 2 defects            R2_0^1,1 + pt^1,1               1218816
+   total                                                               19032160
+
+ok   charge 4: even 306, odd 348 (earlier notes, weight 1)
+ok   charge 5: even 128,256, odd 129,561 (earlier notes, weight 1)
+
+odd(6) = 19087936, even(6) = 19032160, odd minus even = 55776
+odd minus even at charges 4, 5, 6: 42, 1305, 55776
+
+bridge, weight 1: shift 13/2 predicts 232518, shift 7 predicts 159608; count gives 55776
+ok   bridge predictions at weight 1 are 232,518 (shift 13/2) and 159,608 (shift 7)
+ok   the count equals neither
+ok   no single family, dropped or counted twice, moves the difference onto either prediction
+   odd minus even by number of points in the stratum: {0: '-5456', 1: '68256', 2: '-228384', 3: '221360'}
+   shift 15/2: D(6) is an input; D(7) = 12 D(6) + 4330 D(5) + 139992 D(4) + 1594179 D(3) = 50392683/4
+   shift 8: D(6) is an input; D(7) = 64 D(6) + 1836 D(5) + -4096 D(4) + -3990 D(3) = 11585229/2
+ok   shift 15/2 would need a quarter-integer at charge 7, shift 8 a half-integer
+
+7 checks, 0 failed

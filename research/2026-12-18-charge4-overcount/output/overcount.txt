@@ -1,0 +1,58 @@
+ok   duality D(3..6) = 1/4, 3, 51/2, 166
+
+ k   rule D   duality D   rule D on O(2) strata   rule D elsewhere   O(2) strata must give
+ 3       1/4        1/4                     1/4                  0                  1/4
+ 4        42          3                      42                  0                    3
+ 5      1305       51/2                    1353                -48                147/2
+ 6     55776        166                   59184              -3408                 3574
+ok   rule D(4), D(5), D(6) = 42, 1305, 55776
+ok   charge 4: everything outside the O(2) strata cancels between odd and even
+
+ratios that do not depend on kappa (the weight of the rigid S0 (x) W at charge 3):
+   D(4)/D(3): rule 168, duality 12
+   D(5)/D(3): rule 5220, duality 102
+   D(6)/D(3): rule 223104, duality 664
+ok   D(4)/D(3) is 168 for the rule and 12 for duality
+
+O(2) strata by type, per object (value / (Euler number of X-moduli x configurations)):
+   even 4  X (x) W, 0 defects                   R2_0^2                          6
+   even 4  self-extensions of X, 0 defects      R2_0^2                         24
+   even 5  X (x) W, 1 defects                   R2_0^2 + pt^1                1728
+   even 5  self-extensions of X, 1 defects      R2_0^2 + pt^1                2304
+   even 6  X (x) W, 0 defects                   R2_1^2                        512
+   even 6  self-extensions of X, 0 defects      R2_1^2                       6144
+   even 6  X (x) W, 2 defects                   R2_0^2 + pt^2                7776
+   even 6  self-extensions of X, 2 defects      R2_0^2 + pt^2                8064
+   even 6  L(i,1) bundles, 1 more defects       R2_0^2 + pt^2                 576
+   even 6  X (x) W, 2 defects                   R2_0^2 + pt^1,1             79488
+   even 6  self-extensions of X, 2 defects      R2_0^2 + pt^1,1            105984
+   even 6  L(i,1) bundles, 1 more defects       R2_0^2 + pt^1,1             26496
+   odd  4  X (x) W, 1 defects                   R2_0^2 + pt^1                  72
+   odd  5  X (x) W, 0 defects                   R2_1^2                         69
+   odd  5  self-extensions of X, 0 defects      R2_1^2                        552
+   odd  5  X (x) W, 2 defects                   R2_0^2 + pt^2                 324
+   odd  5  L(i,1) bundles, 1 more defects       R2_0^2 + pt^2                  24
+   odd  5  X (x) W, 2 defects                   R2_0^2 + pt^1,1              3312
+   odd  5  L(i,1) bundles, 1 more defects       R2_0^2 + pt^1,1              1104
+   odd  6  X (x) W, 1 defects                   R2_1^2 + pt^1               19872
+   odd  6  self-extensions of X, 1 defects      R2_1^2 + pt^1               52992
+   odd  6  X (x) W, 3 defects                   R2_0^2 + pt^3                1200
+   odd  6  L(i,1) bundles, 2 more defects       R2_0^2 + pt^3                  96
+   odd  6  X (x) W, 3 defects                   R2_0^2 + pt^2,1             34224
+   odd  6  L(i,1) bundles, 2 more defects       R2_0^2 + pt^2,1              7728
+   odd  6  X (x) W, 3 defects                   R2_0^2 + pt^1,1,1          129536
+   odd  6  L(i,1) bundles, 2 more defects       R2_0^2 + pt^1,1,1           48576
+ok   charge 4: odd = 24 x 3 (one defect on S0 (x) W, per point of K3); even = 24 x 5/4 (per X in a K3-type M)
+   duality needs 24 a - 24 b = 3: keeping b, a = 11/8; keeping a, b = 23/8
+   one-defect value naive stack (1/|G|)                      1  -> D(4) = -6
+   one-defect value coarse Sym^2 P^1 (= the rule)            3  -> D(4) = 42
+   one-defect value orbifold (Z2 stringy, mu2 naive)       5/2  -> D(4) = 30
+   one-defect value orbifold (Z2 stringy, mu2 trivial)       5  -> D(4) = 90
+   one-defect value orbifold (mu2 x Z2 stringy)             10  -> D(4) = 210
+ok   none of these natural Euler numbers gives the needed one-defect value 11/8
+ok   the F1 coefficient -1/2 is forced: the pole of L^2/(L^2-1) + c L/(L-1) at L = 1 cancels only for c = -1/2
+
+O(2) stratum types (family, defect pattern) at charges 4 to 6: 16, against 3 equations D(4), D(5), D(6)
+ok   a fit that reweights O(2) types one by one is underdetermined
+
+0 failures
