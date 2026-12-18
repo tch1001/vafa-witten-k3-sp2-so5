@@ -58,7 +58,7 @@ so every support type carries the same factor (q+2)/(2(q+1)) → 3/4 over SU(2),
 By script (`scripts/`, Python with numba): every count above, the reductions and their checks against the full sums, the polynomial fits.
 
 - Φ = 0: each orbit's fibre sum is a polynomial of degree ≤ 3, fitted at p = 3, 5, 7, 11, 13 with one or more spare points (`fitfib.py`). Only two kinds of data survive: a curvilinear or fat point whose first two rows pair non-trivially, and the two-generator module with a non-isotropic pair.
-- Rank one: fibre sums fitted with a spare point for (1,1,1) (p ≤ 17) and (2,1) (p ≤ 19). For (3) the closed form q⁴(q²−1)(q²+q+1)/2 is read off p = 3, 5, 7 only (it matches the SU(2) shape of the other two types); not a certified fit. A low-memory check at p = 11 (`stream3.py`, prediction 116,835,180) is running and will be added.
+- Rank one: fibre sums fitted with a spare point for (1,1,1) (p ≤ 17) and (2,1) (p ≤ 19). For (3) the closed form q⁴(q²−1)(q²+q+1)/2 was read off p = 3, 5, 7 and then predicted p = 11 exactly: 116,835,180 (`stream3.py`, 9,519,566 data, `out/s211a_p11.out`). Four primes for a degree-8 polynomial, so strong evidence, not a certified fit.
 - Classes [2,2] and [4]: 0 at every prime run (p ≤ 13 for (1,1,1) and (2,1); p ≤ 11 for (3)).
 - The SU(2) calibration and SP2 charges 1, 2: `out/su2_calibration.txt`, `out/sp2_charge1_2.txt`. All fits: `out/fit_phi0.txt`, `out/fit_rank1.txt`, `out/assemble.txt`.
 
