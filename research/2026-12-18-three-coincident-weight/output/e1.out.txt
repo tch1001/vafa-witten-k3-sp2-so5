@@ -1,0 +1,8 @@
+X1: dim 13, embedding dim 17, Betti {1, 7, 12, 7, 1}, weighted gen degrees {2, 2, 2, 3, 3, 3, 3}, var degrees {1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2}
+prime: true
+ordinary tangent cone: dim 13, degree 9, Betti {1, 7, 12, 8, 2}, gen degrees {2, 2, 2, 2, 2, 2, 2}
+TC prime: false
+
+real	0m1.134s
+user	0m1.575s
+sys	0m0.044s

@@ -1,0 +1,1 @@
+E model: dim 15, embedding dim 19, Betti {1, 7, 12, 7, 1}, gen degrees {2, 2, 2, 3, 3, 3, 3}

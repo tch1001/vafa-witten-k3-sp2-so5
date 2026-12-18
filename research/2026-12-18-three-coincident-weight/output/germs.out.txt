@@ -1,0 +1,6 @@
+Iso2: dim 12, embedding dim 15, codim 3, Betti {1, 5, 5, 1}, ordinary orders of generators {2, 2, 2, 2, 2}
+   span of linear parts of the 25 entries of the skew syzygy matrix: 10 (10 means cone over Gr(2,5) x smooth)
+A: dim 18, embedding dim 18, codim 0, Betti {1}, ordinary orders of generators {}
+D: dim 18, embedding dim 21, codim 3, Betti {1, 5, 5, 1}, ordinary orders of generators {2, 2, 2, 2, 2}
+   span of linear parts of the 25 entries of the skew syzygy matrix: 10 (10 means cone over Gr(2,5) x smooth)
+E: dim 18, embedding dim 22, codim 4, Betti {1, 7, 12, 7, 1}, ordinary orders of generators {2, 2, 2, 2, 2, 2, 2}

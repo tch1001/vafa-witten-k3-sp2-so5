@@ -1,0 +1,44 @@
+SP(1), k = 1: 2 fixed points, dimension 4; (T0,T1,T2,T3) -> count: {(0, 4, 1, 1): 2}
+SP(1), k = 2: 5 fixed points, dimension 8; (T0,T1,T2,T3) -> count: {(0, 8, 2, 2): 4, (0, 8, 3, 3): 1}
+SP(1), k = 3: 10 fixed points, dimension 12; (T0,T1,T2,T3) -> count: {(0, 12, 3, 3): 6, (0, 12, 4, 4): 4}
+SP(1), k = 4: 20 fixed points, dimension 16; (T0,T1,T2,T3) -> count: {(0, 16, 4, 4): 10, (0, 16, 5, 5): 6, (0, 16, 6, 6): 4}
+SP(2), k = 1: 4 fixed points, dimension 6; (T0,T1,T2,T3) -> count: {(0, 6, 1, 1): 4}
+     pairs (), 1 colours, T = (0, 6, 1, 1): 4
+SP(2), k = 2: 14 fixed points, dimension 12; (T0,T1,T2,T3) -> count: {(0, 12, 2, 2): 8, (0, 12, 3, 3): 2, (0, 15, 6, 3): 4}
+     pairs ('isotropic',), 2 colours, T = (0, 15, 6, 3): 4
+     pairs ('nonisotropic',), 2 colours, T = (0, 12, 3, 3): 2
+     pairs (), 1 colours, T = (0, 12, 2, 2): 8
+SP(2), k = 3: 40 fixed points, dimension 18; (T0,T1,T2,T3) -> count: {(0, 18, 3, 3): 12, (0, 18, 4, 4): 8, (0, 21, 7, 4): 16, (0, 22, 10, 6): 4}
+     pairs ('isotropic', 'isotropic', 'nonisotropic'), 3 colours, T = (0, 22, 10, 6): 2
+     pairs ('isotropic',), 2 colours, T = (0, 21, 7, 4): 16
+     pairs ('nonisotropic', 'isotropic', 'isotropic'), 3 colours, T = (0, 22, 10, 6): 2
+     pairs ('nonisotropic',), 2 colours, T = (0, 18, 4, 4): 8
+     pairs (), 1 colours, T = (0, 18, 3, 3): 12
+SP(2), k = 4: 105 fixed points, dimension 24; (T0,T1,T2,T3) -> count: {(0, 24, 4, 4): 20, (0, 24, 5, 5): 12, (0, 24, 6, 6): 8, (0, 27, 8, 5): 24, (0, 28, 10, 6): 8, (0, 28, 11, 7): 16, (0, 30, 12, 6): 8, (0, 30, 13, 7): 8, (0, 32, 18, 10): 1}
+     pairs ('isotropic', 'isotropic', 'nonisotropic'), 3 colours, T = (0, 28, 11, 7): 8
+     pairs ('isotropic', 'isotropic', 'nonisotropic'), 3 colours, T = (0, 30, 13, 7): 4
+     pairs ('isotropic',), 2 colours, T = (0, 27, 8, 5): 24
+     pairs ('isotropic',), 2 colours, T = (0, 28, 10, 6): 8
+     pairs ('isotropic',), 2 colours, T = (0, 30, 12, 6): 8
+     pairs ('nonisotropic', 'isotropic', 'isotropic'), 3 colours, T = (0, 28, 11, 7): 8
+     pairs ('nonisotropic', 'isotropic', 'isotropic'), 3 colours, T = (0, 30, 13, 7): 4
+     pairs ('nonisotropic', 'isotropic', 'isotropic', 'isotropic', 'isotropic', 'nonisotropic'), 4 colours, T = (0, 32, 18, 10): 1
+     pairs ('nonisotropic',), 2 colours, T = (0, 24, 5, 5): 12
+     pairs ('nonisotropic',), 2 colours, T = (0, 24, 6, 6): 8
+     pairs (), 1 colours, T = (0, 24, 4, 4): 20
+SL(2), k = 1: 2 fixed points, all smooth (T2 = 0): True
+SL(2), k = 2: 5 fixed points, all smooth (T2 = 0): True
+SL(2), k = 3: 10 fixed points, all smooth (T2 = 0): True
+SL(2), k = 4: 20 fixed points, all smooth (T2 = 0): True
+SL(3), k = 1: 3 fixed points, all smooth (T2 = 0): True
+SL(3), k = 2: 9 fixed points, all smooth (T2 = 0): True
+SL(3), k = 3: 22 fixed points, all smooth (T2 = 0): True
+SL(3), k = 4: 51 fixed points, all smooth (T2 = 0): True
+SL(4), k = 1: 4 fixed points, all smooth (T2 = 0): True
+SL(4), k = 2: 14 fixed points, all smooth (T2 = 0): True
+SL(4), k = 3: 40 fixed points, all smooth (T2 = 0): True
+SL(4), k = 4: 105 fixed points, all smooth (T2 = 0): True
+
+real	0m35.439s
+user	0m35.258s
+sys	0m0.056s

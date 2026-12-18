@@ -1,0 +1,45 @@
+ok   odd charge 4: rows re-read from the charge 7 note add to its total 348
+ok   even charge 4: rows re-read from the charge 7 note add to its total 306
+ok   odd charge 5: rows re-read from the charge 7 note add to its total 129561
+ok   even charge 5: rows re-read from the charge 7 note add to its total 128256
+ok   odd charge 6: rows re-read from the charge 7 note add to its total 19087936
+ok   even charge 6: rows re-read from the charge 7 note add to its total 19032160
+ok   odd charge 7: rows re-read from the charge 7 note add to its total 3198320073/2
+ok   even charge 7: rows re-read from the charge 7 note add to its total 1598375424
+ok   stable symplectic bundles at charge 5: 48,552 odd, 48,576 even (top-stratum rows)
+ok   odd charge 7: row "stable bundle, charge 5, two defects at one point" = 16313472 = 24 x 14 x s5 (weight 1)
+ok   odd charge 7: row "two defects at two points" = 214405632 = (C(96,2) - 24 C(4,2)) x s5, needs no change
+ok   odd charge 4: no stable-bundle row with two or more defects at one point
+ok   odd charge 5: no stable-bundle row with two or more defects at one point
+ok   odd charge 6: no stable-bundle row with two or more defects at one point
+ok   even charge 7: row "stable bundle, charge 5, two defects at one point" = 16321536 = 24 x 14 x s5 (weight 1)
+ok   even charge 7: row "two defects at two points" = 214511616 = (C(96,2) - 24 C(4,2)) x s5, needs no change
+ok   even charge 4: no stable-bundle row with two or more defects at one point
+ok   even charge 5: no stable-bundle row with two or more defects at one point
+ok   even charge 6: no stable-bundle row with two or more defects at one point
+
+totals, weight 1 (charge 7 note) and corrected (two defects at one point weigh 18 on stable bundles)
+   charge   odd (old)          odd (new)          even (old)         even (new)         odd-even old    odd-even new
+   4        348                348                306                306                42              42
+   5        129561             129561             128256             128256             1305            1305
+   6        19087936           19087936           19032160           19032160           55776           55776
+   7        1599160036.5       1603821028.5       1598375424         1603038720         784612.5        782308.5
+ok   charge 7 corrected: odd 1,603,821,028.5, even 1,603,038,720, odd minus even 782,308.5
+
+   charge 6, shift 13/2: bridge wants 232518.0       count gives 55776.0       no fit
+   charge 6, shift 7   : bridge wants 159608.0       count gives 55776.0       no fit
+   charge 7, shift 15/2: bridge wants 12598170.75    count gives 782308.5      no fit
+   charge 7, shift 8   : bridge wants 5792614.5      count gives 782308.5      no fit
+ok   no shift tested at charges 6 and 7 fits the corrected counts
+ok   shift 8 recurrence reproduces 5,792,614.5 from D(3..6) (charges 4 to 6 unchanged by the correction)
+
+rows with two or more defects at one point on NON-stable objects (weight 1 kept, Behrend weight not computed)
+   charge 5: odd 348, even 0, odd minus even 348
+   charge 6: odd 135984, even 109152, odd minus even 26832
+   charge 7: odd 28014630, even 27114624, odd minus even 900006
+   charge 7, shift 8: the corrected count misses by 5010306.0
+
+local factor at one point, guessed prod(1-q^m)^-4 (1-q^2m)^-4: [1, 4, 18, 56, 175]  weight 1: [1, 4, 14, 40, 105]
+ok   guessed factor gives 1, 4, 18, 56, 175 (two-defect 18 fits by construction); weight 1 gives 1, 4, 14, 40, 105
+   shift bound from growth: weight 1 local factor (96 kinds on K3) -> 8; guessed factor (96 + 96/2 = 144) -> 12
+23 checks
