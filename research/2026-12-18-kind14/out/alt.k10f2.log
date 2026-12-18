@@ -1,0 +1,9 @@
+wt {(1, 'a1'): 1, (1, 'a0'): 2, (1, 'b0'): 1, (3, 'a2'): 1, (3, 'a1'): 2, (3, 'a0'): 3, (3, 'b0'): 1} 
+l {(1, 'a0'): 1, (3, 'a1'): 3} solved (1, 'b0') (1, 'a1') (1, 'a0') free 4
+quadratic part 3:a2*3:a2=2,3:a2*3:b0=5,3:b0*3:b0=3
+7 corr 49 punct {}
+11 corr 121 punct {}
+13 corr 169 punct {}
+17 corr 289 punct {}
+19 corr 361 punct {}
+23 corr 529 punct {}
