@@ -1,0 +1,5 @@
+count form G (gave 4): degenerate on no stratum
+Delta form (gave 3): degenerate on ['D2', 'D2_v']
+(1,2) form 2c2+5d3 (gave 3): degenerate on ['Eab', 'S1d', 'S1d_v', 'D1d', 'D1d_v', 'S2', 'S2_v', 'D2', 'D2_v', 'S3', 'S3_v', 'S3_fat', 'P', 'P_v']
+kind-14 (1,2) family a c2 + b d3: degenerate on ['Eab', 'S1d', 'S1d_v', 'D1d', 'D1d_v', 'S2', 'S2_v', 'D2', 'D2_v', 'S3', 'S3_v', 'S3_fat', 'P', 'P_v']
+strata: 17  every locus a proper subset (some generator nonzero): True

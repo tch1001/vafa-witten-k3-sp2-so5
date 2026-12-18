@@ -1,0 +1,3 @@
+D1 : 3*Ld2^2-15*Lc2*Le2+5*Ld3*Le2-8*Ld2*Le3-3*Le3^2,
+3*Lc2*Ld2+9*Ld2*Ld3-25*Lc3*Le2+Lc2*Le3+3*Ld3*Le3,
+3*Lc2^2-5*Lc3*Ld2+8*Lc2*Ld3-3*Ld3^2+15*Lc3*Le3

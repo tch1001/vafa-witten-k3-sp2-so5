@@ -1,0 +1,4 @@
+S1 : Ld2+2*Le3,
+5*Lc3*Le2+Lc2*Le3+3*Ld3*Le3,
+3*Lc2*Le2-Ld3*Le2-5*Le3^2,
+3*Lc2^2+8*Lc2*Ld3-3*Ld3^2+25*Lc3*Le3
