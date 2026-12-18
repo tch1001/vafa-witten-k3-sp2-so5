@@ -114,5 +114,8 @@ print()
 print('local factor at one point, guessed prod(1-q^m)^-4 (1-q^2m)^-4:', [int(x) for x in g], ' weight 1:', [int(x) for x in w])
 check('guessed factor gives 1, 4, 18, 56, 175 (two-defect 18 fits by construction); weight 1 gives 1, 4, 14, 40, 105',
       g == [1, 4, 18, 56, 175] and w == [1, 4, 14, 40, 105])
+census3 = {'one colour': (12, 1), 'two colours, not isotropic': (8, 1), 'two colours, isotropic (D)': (16, 2)}
+check('three defects at one point: 12 + 8 + 16 + 4 = 40 fixed points (fixed_points.py); weighted 12 + 8 + 2 x 16 + 4 nu_E = 52 + 4 nu_E; the guess 56 needs nu_E = 1',
+      sum(n for n, _ in census3.values()) + 4 == 40 and sum(n * w for n, w in census3.values()) == 52 and 52 + 4 * 1 == g[3])
 print('   shift bound from growth: weight 1 local factor (96 kinds on K3) -> 8; guessed factor (96 + 96/2 = 144) -> 12')
 print('%d checks' % NCHK[0])

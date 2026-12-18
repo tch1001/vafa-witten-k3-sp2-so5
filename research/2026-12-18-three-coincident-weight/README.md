@@ -1,6 +1,6 @@
 # 2026-12-18: three defects at one point under the rule's Behrend weight
 
-Answer: 56 + 4ν_E, with ν_E the weight of one new singularity (4 fixed points of kind E) that is not computed here; the guess 56 needs ν_E = 0, weight 1 gives 40. Two coincident defects: 18 again, by a second method. Corrected charge 7 totals: odd 1,603,821,028.5, even 1,603,038,720, odd minus even 782,308.5; charges 4 to 6 unchanged; no shift up to 8 fits.
+Answer: 52 + 4ν_E, with ν_E the weight of one new singularity (4 fixed points of kind E) that is not computed here; the guess 56 needs ν_E = 1, weight 1 gives 40. Two coincident defects: 18 again, by a second method. Corrected charge 7 totals: odd 1,603,821,028.5, even 1,603,038,720, odd minus even 782,308.5; charges 4 to 6 unchanged; no shift up to 8 fits.
 
 - `three-coincident-weight.md`: the note.
 - `scripts/fixed_points.py` (+ `monadlib.py`): fixed points and their complexes, SU(N) calibration. Run `python3 fixed_points.py 3` and `python3 fixed_points.py 4`.

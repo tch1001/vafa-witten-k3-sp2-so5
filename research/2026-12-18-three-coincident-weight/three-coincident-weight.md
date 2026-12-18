@@ -4,7 +4,7 @@ Date: 2026-12-18. Follows `research/2026-12-18-defect-weight/` (one defect weigh
 
 ## Answer
 
-1. **Three defects at one point on a stable SP2 bundle count 56 + 4ν_E**, where ν_E is the Behrend weight of one new singularity (kind E below) that this note could not compute. The guessed local factor ∏(1-q^m)^-4 (1-q^2m)^-4 predicts 56, so **the guess survives only if ν_E = 0**. Weight 1 gives 40.
+1. **Three defects at one point on a stable SP2 bundle count 52 + 4ν_E**, where ν_E is the Behrend weight of one new singularity (kind E below) that this note could not compute. The guessed local factor ∏(1-q^m)^-4 (1-q^2m)^-4 predicts 56, so **the guess holds exactly when ν_E = 1**, the weight of a smooth point. Weight 1 everywhere gives 40.
 2. **The two-defect 18 is confirmed** by a second, independent method (contracting slice plus a Buchsbaum–Eisenbud test, below).
 3. **Corrected totals.** The only row of the charge 4 to 7 tables that uses two or more defects at one point *on a stable bundle* is the charge 7 row "stable bundle of charge 5 + two defects at one point". It goes up by 96 per bundle. Charge 7: odd 1,603,821,028.5, even 1,603,038,720, odd minus even **782,308.5** (was 784,612.5). Charges 4, 5, 6 do not change. **No shift fits**: shift 8 wants 5,792,614.5, shift 15/2 wants 12,598,170.75; charges 6 (shifts 13/2, 7) are unchanged and still fail.
 4. **Growth bound.** If the Behrend weights are never below the weight 1 counts, the rule grows at least as fast as before, so shifts below 8 stay excluded. If the guessed factor is right, the defects count 96 + 96/2 = 144 kinds on K3 and the bound moves to shift 12. Either way 119/4 (shift 9/2) cannot hold together with the rule; 119/4 against 2400 is not decided by this note.
@@ -33,11 +33,11 @@ The local model is the framed symplectic monad of the defect-weight note: B1, B2
 | D | two colours, isotropic pair | 16 | (0,21,7,4) | Gr(2,5) cone × C^11 (codim 3 in 21 variables, linear parts span 10) | 2 |
 | E | three colours | 4 | (0,22,10,6) | new: codim 4 in 22 variables, Betti 1, 7, 12, 7, 1, seven generators of order 2 | ν_E, not computed |
 
-Count: 12 + 8 + 16 × 2 + 4 ν_E = **56 + 4 ν_E**.
+Count: 12 + 8 + 16 × 2 + 4 ν_E = **52 + 4 ν_E** (all weights 1 gives 40, the Quot number).
 
 What is known about E. By hand: the two framing entries of the third colour that pair with colours 0 and 1 enter only through i G^-1 i^T, which a change of basis brings to J ⊕ 0; the rest splits off. The germ is then X0 × C^3 with X0 = {B1, B2 ∈ gl3, Ω ∈ Sym3 : [B1,B2] + A0 Ω = 0, ΩB_a symmetric}, A0 = J ⊕ 0 (`e0.m2`: same Betti numbers 1, 7, 12, 7, 1). Taking out the traces leaves X1 (`e1.m2`): dimension 13 in 17 variables (16 of weight 1, one of weight 2), prime, cut out by 3 quadrics and 4 cubics. Its ordinary tangent cone has degree 9 and Betti numbers 1, 7, 12, 8, 2 and is not prime, so X1 is not a cone over its tangent cone and the Euler-obstruction shortcut used for Gr(2,5) does not apply. Two routes failed here: Chern–Schwartz–MacPherson classes in Macaulay2 ran out of memory even on the Gr(2,5) test, and polar multiplicities in 17 variables were too large to try.
 
-**Verdict on the guess.** 56 needs ν_E = 0. A weight of 0 at a singular point is possible in principle (Euler obstructions can vanish), but nothing here points to it; if ν_E is 1 or 2 like every other point so far, the count is 60 or 64 and the guessed factor fails at its first test.
+**Verdict on the guess.** 56 needs ν_E = 1. That is plausible (a singular point can have Euler obstruction 1) but not shown; ν_E = 2, like the Gr(2,5) points, would give 60 and kill the guessed factor at its first new coefficient. So the guess is neither confirmed nor refuted.
 
 ## 4. Four defects at one point (census only)
 
@@ -69,7 +69,7 @@ Shifts 17/2 and 9 need charge 8 (five-defect and three-defect-at-a-point counts)
 
 ## 6. Growth bound with the corrected factor
 
-The bridge audit's bound: a local factor ∏(1-q^m)^-c at each of 24 points behaves like 24c/12 = 2c in shift units, so c = 4 (weight 1) gives shift 8. A factor (1-q^2m)^-b adds b/2. Under the guessed factor (c = 4, b = 4) the defects count 144 kinds on K3, bound shift 12. What is proved here is weaker: the corrected local coefficients are 1, 4, 18, 56 + 4ν_E, so the bound stays at least 8 as long as ν_E ≥ −4 and higher coefficients are not below the weight 1 ones. Same assumption as before: no stratum counts negatively.
+The bridge audit's bound: a local factor ∏(1-q^m)^-c at each of 24 points behaves like 24c/12 = 2c in shift units, so c = 4 (weight 1) gives shift 8. A factor (1-q^2m)^-b adds b/2. Under the guessed factor (c = 4, b = 4) the defects count 144 kinds on K3, bound shift 12. What is proved here is weaker: the corrected local coefficients are 1, 4, 18, 52 + 4ν_E, so the bound stays at least 8 as long as ν_E ≥ −3 and higher coefficients are not below the weight 1 ones. Same assumption as before: no stratum counts negatively.
 
 ## 7. Split of the work
 
@@ -79,4 +79,4 @@ The bridge audit's bound: a local factor ∏(1-q^m)^-c at each of 24 points beha
 
 ## 8. Suggested next test
 
-The Behrend weight of the E singularity X1 (13-dimensional, 3 quadrics and 4 cubics in 17 variables). One way: the Lê–Teissier formula with polar multiplicities, or a resolution of X1 using its C^* action. ν_E = 0 keeps the guessed factor alive; anything else kills it and fixes the three-defect count.
+The Behrend weight of the E singularity X1 (13-dimensional, 3 quadrics and 4 cubics in 17 variables). One way: the Lê–Teissier formula with polar multiplicities, or a resolution of X1 using its C^* action. ν_E = 1 confirms the guessed factor at three defects; anything else kills it and fixes the three-defect count.
