@@ -1,0 +1,14 @@
+N 4 p 3 class 0 size 1 flags(l,L,ch) (40, 40, 160) w 21 D {1: 40, 2: 4450, 3: 425920}
+N 4 p 3 class 211a size 40 flags(l,L,ch) (13, 4, 16) w -3/2 D {1: 13, 2: 562, 3: 19138}
+N 4 p 3 class 211b size 40 flags(l,L,ch) (13, 4, 16) w -3/2 D {1: 13, 2: 562, 3: 19138}
+N 4 p 3 class 22s size 480 flags(l,L,ch) (4, 7, 10) w -3/4 D {1: 4, 2: 157, 3: 2128}
+N 4 p 3 class 22a size 240 flags(l,L,ch) (4, 1, 4) w 0 D {1: 4, 2: 157, 3: 2128}
+N 4 p 3 class 4a size 2880 flags(l,L,ch) (1, 1, 1) w 3/8 D {1: 1, 2: 13, 3: 130}
+N 4 p 3 class 4b size 2880 flags(l,L,ch) (1, 1, 1) w 3/8 D {1: 1, 2: 13, 3: 130}
+N 4 p 3 tau [] c_tau 21/640
+N 4 p 3 tau [1] c_tau 0
+N 4 p 3 tau [1, 1] c_tau 3/16
+N 4 p 3 tau [2] c_tau -3/64
+N 4 p 3 tau [1, 1, 1] c_tau 327/16
+N 4 p 3 tau [2, 1] c_tau 411/8
+N 4 p 3 tau [3] c_tau 951/8

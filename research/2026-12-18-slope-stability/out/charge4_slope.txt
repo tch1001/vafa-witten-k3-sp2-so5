@@ -1,0 +1,11 @@
+rule control, one defect: (q+1)^2/2 + (q^2+1)/2 ->  3 (rule A = 3)
+X (x) W per configuration under slope [] 1/4
+X (x) W per configuration under slope [1] 1
+X (x) W per configuration under slope [1, 1] 4
+X (x) W per configuration under slope [2] 7/2
+X (x) W per configuration under slope [1, 1, 1] 16
+X (x) W per configuration under slope [2, 1] 14
+X (x) W per configuration under slope [3] 10
+charge 4 under slope: odd 324 = 276 + 24 x 1 + 48 x 1/2;  even 306 ; odd - even = 18
+compare: duality 3, rule 42, Gieseker -282
+5 checks ok

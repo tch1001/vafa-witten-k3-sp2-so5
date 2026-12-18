@@ -1,0 +1,11 @@
+N 4 p 11 class 0 size 1 flags(l,L,ch) (1464, 1464, 17568) w 5125 D {1: 1464, 2: 23399234}
+N 4 p 11 class 211a size 7320 flags(l,L,ch) (133, 12, 144) w -35/2 D {1: 133, 2: 207890}
+N 4 p 11 class 211b size 7320 flags(l,L,ch) (133, 12, 144) w -35/2 D {1: 133, 2: 207890}
+N 4 p 11 class 22s size 966240 flags(l,L,ch) (12, 23, 34) w -15/4 D {1: 12, 2: 17557}
+N 4 p 11 class 22a size 805200 flags(l,L,ch) (12, 1, 12) w -1 D {1: 12, 2: 17557}
+N 4 p 11 class 4a size 106286400 flags(l,L,ch) (1, 1, 1) w 3/8 D {1: 1, 2: 133}
+N 4 p 11 class 4b size 106286400 flags(l,L,ch) (1, 1, 1) w 3/8 D {1: 1, 2: 133}
+N 4 p 11 tau [] c_tau 205/70272
+N 4 p 11 tau [1] c_tau 0
+N 4 p 11 tau [1, 1] c_tau 11/48
+N 4 p 11 tau [2] c_tau -11/576

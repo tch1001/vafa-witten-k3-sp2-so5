@@ -1,0 +1,50 @@
+N 2 p 3 class 0 size 1 flags(l,L,ch) (4, 0, 0) w -1 D {1: 4, 2: 49, 3: 508}
+N 2 p 3 class e size 4 flags(l,L,ch) (1, 0, 0) w 1/2 D {1: 1, 2: 13, 3: 49}
+N 2 p 3 class e_nu size 4 flags(l,L,ch) (1, 0, 0) w 1/2 D {1: 1, 2: 13, 3: 49}
+N 2 p 3 tau [] c_tau 1/8
+N 2 p 3 tau [1] c_tau 0
+N 2 p 3 tau [1, 1] c_tau -1/2
+N 2 p 3 tau [2] c_tau 1/8
+N 2 p 3 tau [1, 1, 1] c_tau -5/2
+N 2 p 3 tau [2, 1] c_tau -6
+N 2 p 3 tau [3] c_tau -13
+N 2 p 5 class 0 size 1 flags(l,L,ch) (6, 0, 0) w -2 D {1: 6, 2: 181, 3: 4806}
+N 2 p 5 class e size 12 flags(l,L,ch) (1, 0, 0) w 1/2 D {1: 1, 2: 31, 3: 181}
+N 2 p 5 class e_nu size 12 flags(l,L,ch) (1, 0, 0) w 1/2 D {1: 1, 2: 31, 3: 181}
+N 2 p 5 tau [] c_tau 1/12
+N 2 p 5 tau [1] c_tau 0
+N 2 p 5 tau [1, 1] c_tau -1/2
+N 2 p 5 tau [2] c_tau 1/12
+N 2 p 5 tau [1, 1, 1] c_tau -7/2
+N 2 p 5 tau [2, 1] c_tau -15
+N 2 p 5 tau [3] c_tau -62
+N 2 p 7 class 0 size 1 flags(l,L,ch) (8, 0, 0) w -3 D {1: 8, 2: 449, 3: 22744}
+N 2 p 7 class e size 24 flags(l,L,ch) (1, 0, 0) w 1/2 D {1: 1, 2: 57, 3: 449}
+N 2 p 7 class e_nu size 24 flags(l,L,ch) (1, 0, 0) w 1/2 D {1: 1, 2: 57, 3: 449}
+N 2 p 7 tau [] c_tau 1/16
+N 2 p 7 tau [1] c_tau 0
+N 2 p 7 tau [1, 1] c_tau -1/2
+N 2 p 7 tau [2] c_tau 1/16
+N 2 p 7 tau [1, 1, 1] c_tau -9/2
+N 2 p 7 tau [2, 1] c_tau -28
+N 2 p 7 tau [3] c_tau -171
+N 2 p 11 class 0 size 1 flags(l,L,ch) (12, 0, 0) w -5 D {1: 12, 2: 1585, 3: 194580}
+N 2 p 11 class e size 60 flags(l,L,ch) (1, 0, 0) w 1/2 D {1: 1, 2: 133, 3: 1585}
+N 2 p 11 class e_nu size 60 flags(l,L,ch) (1, 0, 0) w 1/2 D {1: 1, 2: 133, 3: 1585}
+N 2 p 11 tau [] c_tau 1/24
+N 2 p 11 tau [1] c_tau 0
+N 2 p 11 tau [1, 1] c_tau -1/2
+N 2 p 11 tau [2] c_tau 1/24
+N 2 p 11 tau [1, 1, 1] c_tau -13/2
+N 2 p 11 tau [2, 1] c_tau -66
+N 2 p 11 tau [3] c_tau -665
+N 2 p 13 class 0 size 1 flags(l,L,ch) (14, 0, 0) w -6 D {1: 14, 2: 2549, 3: 435358}
+N 2 p 13 class e size 84 flags(l,L,ch) (1, 0, 0) w 1/2 D {1: 1, 2: 183, 3: 2549}
+N 2 p 13 class e_nu size 84 flags(l,L,ch) (1, 0, 0) w 1/2 D {1: 1, 2: 183, 3: 2549}
+N 2 p 13 tau [] c_tau 1/28
+N 2 p 13 tau [1] c_tau 0
+N 2 p 13 tau [1, 1] c_tau -1/2
+N 2 p 13 tau [2] c_tau 1/28
+N 2 p 13 tau [1, 1, 1] c_tau -15/2
+N 2 p 13 tau [2, 1] c_tau -91
+N 2 p 13 tau [3] c_tau -1098
