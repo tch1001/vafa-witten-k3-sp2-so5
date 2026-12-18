@@ -1,0 +1,6 @@
+Gr point a_2: kernel in (a1,b1,a5,b5) {{0, 2, 0, 1}}
+Gr point a_3: kernel in (a1,b1,a5,b5) {{0, 1, 0, 0}, {-16001, 0, 1, 0}, {0, 0, 0, 1}}
+Gr point a_4: kernel in (a1,b1,a5,b5) {{0, -16001, 0, 1}}
+Gr point a_6: kernel in (a1,b1,a5,b5) {{0, 1, 0, 0}, {2, 0, 1, 0}, {0, 0, 0, 1}}
+smooth point a_7: kernel {{0, 2, 0, 1}}
+smooth point a_8: kernel {{0, -16001, 0, 1}}

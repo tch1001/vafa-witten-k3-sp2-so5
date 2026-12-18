@@ -1,0 +1,18 @@
+model.m2:15:3:(3):[11]: warning: local declaration of B1 shields variable with same name
+model.m2:16:3:(3):[11]: warning: local declaration of B2 shields variable with same name
+model.m2:17:3:(3):[11]: warning: local declaration of iM shields variable with same name
+model.m2:18:3:(3):[11]: warning: local declaration of Om shields variable with same name
+model.m2:19:3:(3):[11]: warning: local declaration of Gi shields variable with same name
+model.m2:20:3:(3):[11]: warning: local declaration of E1 shields variable with same name
+model.m2:20:35:(3):[11]: warning: local declaration of E2 shields variable with same name
+model.m2:21:3:(3):[11]: warning: local declaration of Mu shields variable with same name
+Y: dim 12, homogeneous true, gens 5
+component {p00, q00}: in Y true, generic Jacobian rank 3, l conormal at some smooth point false
+component {p01, q01}: in Y true, generic Jacobian rank 3, l conormal at some smooth point true
+component {p10, q10}: in Y true, generic Jacobian rank 3, l conormal at some smooth point true
+component {i01}: in Y true, generic Jacobian rank 0, l conormal at some smooth point false
+component {i03, i11}: in Y true, generic Jacobian rank 3, l conormal at some smooth point false
+component {i13}: in Y true, generic Jacobian rank 0, l conormal at some smooth point false
+component {o00}: in Y true, generic Jacobian rank 3, l conormal at some smooth point false
+component {o01}: in Y true, generic Jacobian rank 3, l conormal at some smooth point true
+component {o11}: in Y true, generic Jacobian rank 3, l conormal at some smooth point false

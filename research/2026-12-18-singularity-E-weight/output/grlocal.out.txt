@@ -1,0 +1,10 @@
+P2 = (diag(1,-2,1), 0):
+  tangent cone: 1 linear, 5 quadrics, codim 4, degree 5
+  span of (linear parts + partials of quadrics): 11 (11 expected: 1 linear + 10 Plucker)
+  forms vanishing on the stratum tangent (kernel in given forms): {{2, 0, 1, 0}, {0, 2, 0, 1}}
+  degenerate forms (kernel parameters): {}
+P3 = (diag(-2,1,1), 0):
+  tangent cone: 1 linear, 5 quadrics, codim 4, degree 5
+  span of (linear parts + partials of quadrics): 11 (11 expected: 1 linear + 10 Plucker)
+  forms vanishing on the stratum tangent (kernel in given forms): {{-16001, 0, 1, 0}, {0, -16001, 0, 1}}
+  degenerate forms (kernel parameters): {}

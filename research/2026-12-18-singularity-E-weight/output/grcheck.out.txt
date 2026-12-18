@@ -1,0 +1,20 @@
+point a_2: span of skew-entry linear parts 10
+   form {1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+point a_4: span of skew-entry linear parts 10
+   form {1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+point b_2: span of skew-entry linear parts 10
+   form {1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+point b_4: span of skew-entry linear parts 10
+   form {1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false

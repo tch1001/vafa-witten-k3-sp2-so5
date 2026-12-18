@@ -1,0 +1,2 @@
+tangent cone at P2: dim 13, degree 5, Betti {1, 6, 10, 6, 1}, gen degrees {1, 2, 2, 2, 2, 2}
+linear forms in tangent cone: 1

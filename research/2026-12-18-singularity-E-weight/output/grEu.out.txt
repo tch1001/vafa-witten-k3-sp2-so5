@@ -1,0 +1,2 @@
+chi(Gr(2,5)) = 10
+Eu of the affine cone = integral c(T)/(1+h) = 2

@@ -1,0 +1,5 @@
+generic part chi = -2 ; Eu(E) = 3
+chi(V, Eu) = 29 ; chi(V n H, Eu) = 26 ; difference = 3
+three defects at one point: 64
+guess coefficients: [1, 4, 18, 56, 175]
+guess survives: False

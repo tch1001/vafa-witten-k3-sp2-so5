@@ -1,0 +1,14 @@
+a7: rank 4, coordinate covectors conormal: {b2, b3, w}
+a8: rank 4, coordinate covectors conormal: {b4, b6, w}
+b7: rank 4, coordinate covectors conormal: {a2, a3, w}
+b8: rank 4, coordinate covectors conormal: {a4, a6, w}
+w: rank 4, coordinate covectors conormal: {a7, a8, b7, b8}
+a1pt: rank 4, coordinate covectors conormal: {b3, b6, b7, b8}
+a5pt: rank 4, coordinate covectors conormal: {b3, b6, b7, b8}
+diagB1 generic: rank 4, coordinate covectors conormal: {b3, b6, b7, b8}
+diagB1 (0,1,-1): rank 4, coordinate covectors conormal: {b3, b6, b7, b8}
+P1 diag(1,1,-2): rank 4, coordinate covectors conormal: {b3, b6, b7, b8}
+b1pt: rank 4, coordinate covectors conormal: {a3, a6, a7, a8}
+diagB2 generic: rank 4, coordinate covectors conormal: {a3, a6, a7, a8}
+P1' diagB2(1,1,-2): rank 4, coordinate covectors conormal: {a3, a6, a7, a8}
+diag both generic: rank 4, coordinate covectors conormal: {}

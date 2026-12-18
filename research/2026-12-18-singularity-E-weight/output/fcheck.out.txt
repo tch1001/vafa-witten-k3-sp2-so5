@@ -1,0 +1,24 @@
+point a_3: dim 12, emb 15, Betti {1, 5, 5, 1}, gen degrees (ordinary) {2, 2, 2, 2, 2}, span of linear parts of first syzygies 10
+   form {1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? true
+   form {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0}: vanishes on stratum tangent? true
+   form {1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+point a_6: dim 12, emb 15, Betti {1, 5, 5, 1}, gen degrees (ordinary) {2, 2, 2, 2, 2}, span of linear parts of first syzygies 10
+   form {1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? true
+   form {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0}: vanishes on stratum tangent? true
+   form {1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+point b_3: dim 12, emb 15, Betti {1, 5, 5, 1}, gen degrees (ordinary) {2, 2, 2, 2, 2}, span of linear parts of first syzygies 10
+   form {1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? true
+   form {0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? true
+   form {0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+point b_6: dim 12, emb 15, Betti {1, 5, 5, 1}, gen degrees (ordinary) {2, 2, 2, 2, 2}, span of linear parts of first syzygies 10
+   form {1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? true
+   form {0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? true
+   form {0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0}: vanishes on stratum tangent? false
+   form {1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0}: vanishes on stratum tangent? false

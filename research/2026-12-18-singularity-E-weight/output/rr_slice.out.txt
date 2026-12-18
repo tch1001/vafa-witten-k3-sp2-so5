@@ -1,0 +1,1 @@
+own E slice: dim 18, tangent cone: dim 18 degree (multiplicity) 9 Betti {1, 12, 57, 148, 237, 246, 167, 72, 18, 2}

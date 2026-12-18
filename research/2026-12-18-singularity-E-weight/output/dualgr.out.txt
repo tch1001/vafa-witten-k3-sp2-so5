@@ -1,0 +1,10 @@
+Gr point a_3
+  tangent cone in m,s coords: support vars {m_1, m_2, m_3, m_4, m_5, m_6, m_7, m_8, m_9, m_10}, codim 3, degree 5
+  kernel basis (a1,b1,a5,b5): {{0, 1, 0, 0}, {-16001, 0, 1, 0}, {0, 0, 0, 1}}
+  form support: {m_1, m_6, m_8, xx, yy, zz}
+  degenerate locus in kernel parameters: {xx*yy+16001*yy*zz, xx^2+15999*xx*zz+zz^2}
+Gr point a_6
+  tangent cone in m,s coords: support vars {m_1, m_2, m_3, m_4, m_5, m_6, m_7, m_8, m_9, m_10}, codim 3, degree 5
+  kernel basis (a1,b1,a5,b5): {{0, 1, 0, 0}, {2, 0, 1, 0}, {0, 0, 0, 1}}
+  form support: {m_1, m_6, m_8, xx, yy, zz}
+  degenerate locus in kernel parameters: {xx*yy-2*yy*zz, xx^2+15999*xx*zz+zz^2}
