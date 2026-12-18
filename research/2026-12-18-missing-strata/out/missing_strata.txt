@@ -1,0 +1,115 @@
+  [ok]   e(K3^[n]) = 24, 324, 3200, 25650, 176256
+  [ok]   L(n) = [q^n] prod(1+q^(2m-1))^24 = 24, 276, 2048, 11202, 49152
+Part A: rule total over the Euler number of the whole rank-4 moduli space
+  zero flux: v = (4, 0, 4-k), v^2 = 8k-32 = -16, -8 at charges 2, 3: no stable sheaf at all;
+  the rule's 15/2 and 2400 are polystable/strictly semistable objects. No ratio defined.
+  odd/even: the moduli space deforms to K3^[4k-15]; empty for k <= 3.
+   k   n   e(K3^[n])        L(n)      rule odd        odd/e     odd/L    rule even     even/e    even/L
+  3  -3            0          0             1/4       ---       ---            0       ---       ---
+  4   1           24         24             348   14.5000   14.5000          306   12.7500   12.7500
+  5   5       176256      49152          129561    0.7351    2.6359       128256    0.7277    2.6094
+  6   9    143184000    5373952        19087936    0.1333    3.5519     19032160    0.1329    3.5416
+  7  13  42189811200  216072192    3198320073/2    0.0379    7.4010   1598375424    0.0379    7.3974
+  [ok]   reproduced: rule odd / e(K3^[4k-15]) = 14.5, 0.735, 0.133, 0.038 (the run printed 14.5, 0.74, 0.13, 0.04)
+  [ok]   against the fixed locus of the duality, L(4k-15), the rule is ABOVE 1 at every charge and rises from charge 5: 14.5, 2.64, 3.55, 7.40
+
+Part B: the whole rank-4 moduli space, stratum by stratum (engine, read-only)
+  odd class
+   k        e(whole)    symplectic-bundle strata   orthogonal-bundle   NOT self-dual bundles   rank-2 built (XY+XX)
+  [ok]   odd k=4: strata sum to e(K3^[1]) = 24
+   4              24            0 (  0.0%)            0 (  0.0%)            0 (  0.0%)           24 (100.0%)
+  [ok]   odd k=5: strata sum to e(K3^[5]) = 176256
+   5          176256        48552 ( 27.5%)            0 (  0.0%)            0 (  0.0%)       127704 ( 72.5%)
+  [ok]   odd k=6: strata sum to e(K3^[9]) = 143184000
+   6       143184000      9503344 (  6.6%)       523776 (  0.4%)    103161024 ( 72.0%)     29995856 ( 20.9%)
+  [ok]   odd k=7: strata sum to e(K3^[13]) = 42189811200
+   7     42189811200    884073636 (  2.1%)     75448296 (  0.2%)  37917110496 ( 89.9%)   3313178772 (  7.9%)
+  [ok]   odd k=8: strata sum to e(K3^[17]) = 6599620022400
+   8   6599620022400  53154318816 (  0.8%)   5496309504 (  0.1%) 6308782347312 ( 95.6%) 232187046768 (  3.5%)
+  [ok]   odd k=9: strata sum to e(K3^[21]) = 659641645039360
+   9 659641645039360 2350666601240 (  0.4%) 269998039200 (  0.0%) 645255554729200 ( 97.8%) 11765425669720 (  1.8%)
+  [ok]   odd k=10: strata sum to e(K3^[25]) = 46925988716146176
+  10 46925988716146176 82163259758448 (  0.2%) 10061608851456 (  0.0%) 46369403561735520 ( 98.8%) 464360285800752 (  1.0%)
+   self-dual share of the slope-stable rank-4 bundles, k = 5..10: 1.00e+00 4.94e-02 7.57e-03 1.53e-03 3.74e-04 1.06e-04
+  [ok]   odd: the self-dual (symplectic + orthogonal) share of slope-stable rank-4 bundles falls with charge
+  even class
+   k        e(whole)    symplectic-bundle strata   orthogonal-bundle   NOT self-dual bundles   rank-2 built (XY+XX)
+  [ok]   even k=4: strata sum to e(K3^[1]) = 24
+   4              24            0 (  0.0%)            0 (  0.0%)            0 (  0.0%)           24 (100.0%)
+  [ok]   even k=5: strata sum to e(K3^[5]) = 176256
+   5          176256        48576 ( 27.6%)            0 (  0.0%)            0 (  0.0%)       127680 ( 72.4%)
+  [ok]   even k=6: strata sum to e(K3^[9]) = 143184000
+   6       143184000      9505024 (  6.6%)       523776 (  0.4%)    103177216 ( 72.1%)     29977984 ( 20.9%)
+  [ok]   even k=7: strata sum to e(K3^[13]) = 42189811200
+   7     42189811200    884135808 (  2.1%)     75448320 (  0.2%)  37917692160 ( 89.9%)   3312534912 (  7.9%)
+  [ok]   even k=8: strata sum to e(K3^[17]) = 6599620022400
+   8   6599620022400  53155929504 (  0.8%)   5496311232 (  0.1%) 6308796409728 ( 95.6%) 232171371936 (  3.5%)
+  [ok]   even k=9: strata sum to e(K3^[21]) = 659641645039360
+   9 659641645039360 2350699293568 (  0.4%) 269998106624 (  0.0%) 645255807090304 ( 97.8%) 11765140548864 (  1.8%)
+  [ok]   even k=10: strata sum to e(K3^[25]) = 46925988716146176
+  10 46925988716146176 82163812004928 (  0.2%) 10061610722304 (  0.0%) 46369407293630592 ( 98.8%) 464355999788352 (  1.0%)
+   self-dual share of the slope-stable rank-4 bundles, k = 5..10: 1.00e+00 4.94e-02 7.57e-03 1.53e-03 3.74e-04 1.06e-04
+  [ok]   even: the self-dual (symplectic + orthogonal) share of slope-stable rank-4 bundles falls with charge
+  odd k=5: rule 129561 = symplectic-bundle strata 48552 (same Euler weights as the whole space) + rank-2 built 81009; whole space rank-2 built 127704
+  odd k=6: rule 19087936 = symplectic-bundle strata 9503344 (same Euler weights as the whole space) + rank-2 built 9584592; whole space rank-2 built 29995856
+  odd k=7: rule 3198320073/2 = symplectic-bundle strata 884073636 (same Euler weights as the whole space) + rank-2 built 1430172801/2; whole space rank-2 built 3313178772
+  even k=5: rule 128256 = symplectic-bundle strata 48576 (same Euler weights as the whole space) + rank-2 built 79680; whole space rank-2 built 127680
+  even k=6: rule 19032160 = symplectic-bundle strata 9505024 (same Euler weights as the whole space) + rank-2 built 9527136; whole space rank-2 built 29977984
+  even k=7: rule 1598375424 = symplectic-bundle strata 884135808 (same Euler weights as the whole space) + rank-2 built 714239616; whole space rank-2 built 3312534912
+
+Part C: charge 4 stratum by stratum
+  odd class, charge 4 (n = 1): e(whole) = 24, L = 24, top stratum (slope-stable bundles) e = 0
+     R2_0^2 + 1 pts         pieces    1  Euler per piece  24  sigma  24  -> whole-space e   24, fixed-locus e   24
+     R2_0 + R2_1 + 0 pts    pieces  276  Euler per piece   0  sigma   0  -> whole-space e    0, fixed-locus e    0
+  even class, charge 4 (n = 1): e(whole) = 24, L = 24, top stratum (slope-stable bundles) e = 0
+     R2_0^1,1 + 0 pts       pieces  276  Euler per piece   0  sigma   0  -> whole-space e    0, fixed-locus e    0
+     R2_0^2 + 0 pts         pieces   24  Euler per piece   1  sigma   1  -> whole-space e   24, fixed-locus e   24
+  [ok]   see table: odd = 276 x (S0 + A1) [whole-space 0] + 1 x (S0^2 + 1 pt) [whole-space 24]; even = 276 x (N + N') [0] + 24 x N^2 [1 each]
+  rule at charge 4: odd 348 = 276 (S0 _|_ A1, weight 1) + 72 (S0 (x) W + 1 defect, 3 per point); even 306 = 276 (N _|_ N') + 30 (N (x) W, 5/4 each)
+  whole space:      odd  24 =   0 + 24;   even 24 = 0 + 24.  Same strata, different weights.
+  odd minus even: rule 42, whole space 0, fixed locus L - L = 0.
+
+  Charge 5, both classes: whole-space strata (engine) against the rule's rows (weight 1,
+  charge5-odd-count.md and charge5-even-count.md, read off, not recomputed here)
+  odd class
+     slope-stable rank-4 bundles (top)    whole   48552   rule   48552   nothing: all 48,552 are symplectic (orth(5) = 0)
+     R2_0 + R2_2, 0 pts                   whole   22356   rule   11178   two non-split extensions per pair, E^dual = the other one: not self-dual
+     R2_1^1,1, 0 pts                      whole   75900   rule   37950   two non-split extensions per pair: not self-dual
+     R2_1^2, 0 pts                        whole     552   rule     621   rule 621 = 276 x 9/4 against 276 x 2 = 552 (weights, not a family)
+     R2_0 + R2_1, 1 pt                    whole   26496   rule   26496   nothing: same Euler number
+     R2_0^2, 2 pts                        whole    2400   rule    4764   rule 4,764 against 2,400 (weights / objects outside Gieseker)
+  [ok]   odd charge 5: every whole-space stratum has a rule entry; totals 176256 (whole) and 129561 (rule)
+     whole minus rule = 46695; of it 49128 is non-split extensions of two different rank-2 pieces (sigma = 0)
+  even class
+     slope-stable rank-4 bundles (top)    whole   48576   rule   48576   nothing: all symplectic
+     R2_0 + R2_1, 0 pts                   whole   98304   rule   49152   two non-split extensions per pair: not self-dual
+     R2_0^1,1, 1 pt                       whole   26496   rule   26496   nothing: same Euler number
+     R2_0^2, 1 pt                         whole    2880   rule    4032   rule 4,032 against 2,880 (weights)
+  [ok]   even charge 5: every whole-space stratum has a rule entry; totals 176256 (whole) and 128256 (rule)
+     whole minus rule = 48000; of it 49152 is non-split extensions of two different rank-2 pieces (sigma = 0)
+
+Part D: growth: why the ratio falls
+   k   local exponent: self-dual bundles   all stable rank-4 bundles   ratio self-dual/all
+  12      23.00      35.00   1.184e-05
+  16      23.00      35.00   3.751e-07
+  20      23.00      35.00   2.578e-08
+  23      23.00      35.00   4.818e-09
+  [ok]   bundle counts grow like k^23 (self-dual: weight 24 = 12(h(Sp2)-1)) and k^35 (all: weight 36 = 12(h(SU4)-1)); local exponents 23.00, 35.00 at k = 23
+  saddle-point estimate of rule/e, 5632/k^6: {4: 1.375, 5: 0.36, 6: 0.121, 7: 0.048}  observed: {4: 14.5, 5: 0.735, 6: 0.133, 7: 0.038}
+  strata built on self-dual bundles / e(whole), k = 6, 10, 16, 24: ['7.00e-02', '1.97e-03', '9.81e-05', '8.39e-06']
+  its local exponent d log(share)/d log k: {8: -6.94, 12: -6.42, 16: -6.18, 20: -6.05, 23: -5.99}
+  [ok]   the share falls as a power of the charge (local exponent settling near -6, the saddle value), not exponentially
+  symplectic-bundle strata / e(whole), charges 6-10: {6: '0.0664', 7: '0.0210', 8: '0.0081', 9: '0.0036', 10: '0.0018'}
+  [ok]   the share of the strata built on symplectic bundles falls monotonically to charge 10
+
+Part E: controls
+  [ok]   SU(2) zero flux 30, 3200, 176337 (Tanaka-Thomas 1702.08488 Thm 1.7)
+  SU(2) count / e(K3^[2k-3]) at k = 2, 4, 10, 30: [1.25, 1.00046, 1.0, 1.0]
+  [ok]   SU(2): ratio -> 1. But for rank 2 the symplectic locus IS the whole space (Sp(1) = SL(2)).
+  theorem-level sub-locus (Lefschetz fixed-point formula): e(fixed locus)/e(K3^[n]) = L(n)/e(K3^[n]):
+    {1: '1.00e+00', 5: '2.79e-01', 9: '3.75e-02', 13: '5.12e-03', 25: '2.27e-05', 45: '1.11e-08'}
+  [ok]   a proper sub-locus has a falling Euler-number share although nothing is missing from it
+  rank-2 world inside the engine (stable_bundles.py part 5, rerun here):
+  [ok]   rank 2 (recorded output of stable_bundles.py): every stable SU(2) bundle is self-dual, so all-bundles = self-dual there; in rank 4 the self-dual share falls (Part B)
+
+failures: 0
