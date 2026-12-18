@@ -1,0 +1,14 @@
+Iso2 (2 defects, Gr; known non-generic) seed 1 dim 1 Eu = 1 check(all primes) = 1 0.0s
+Iso2 (2 defects, Gr; known non-generic) seed 2 dim 1 Eu = 1 check(all primes) = 1 0.0s
+Noniso2 (smooth) seed 1 dim 1 Eu = 1 check(all primes) = 1 0.0s
+Noniso2 (smooth) seed 2 dim 1 Eu = 1 check(all primes) = 1 0.0s
+E seed 1 dim 3 Eu = 3 check(all primes) = 3 3.5s
+E seed 2 dim 3 Eu = 3 check(all primes) = 3 6.6s
+D (Gr x smooth) seed 1 dim 2 Eu = 2 check(all primes) = 2 0.1s
+D (Gr x smooth) seed 2 dim 2 Eu = 2 check(all primes) = 2 0.3s
+D (1,1) shape seed 1 dim 2 Eu = 2 check(all primes) = 2 0.1s
+D (1,1) shape seed 2 dim 2 Eu = 2 check(all primes) = 2 0.3s
+2+1 noniso (smooth) seed 1 dim 2 Eu = 1 check(all primes) = 1 0.1s
+2+1 noniso (smooth) seed 2 dim 2 Eu = 1 check(all primes) = 1 0.3s
+single (3) (smooth) seed 1 dim 2 Eu = 1 check(all primes) = 1 0.2s
+single (3) (smooth) seed 2 dim 2 Eu = 1 check(all primes) = 1 0.4s

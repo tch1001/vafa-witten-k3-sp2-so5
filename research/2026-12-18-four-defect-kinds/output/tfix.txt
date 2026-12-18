@@ -1,0 +1,21 @@
+model.m2:15:3:(3):[11]: warning: local declaration of B1 shields variable with same name
+model.m2:16:3:(3):[11]: warning: local declaration of B2 shields variable with same name
+model.m2:17:3:(3):[11]: warning: local declaration of iM shields variable with same name
+model.m2:18:3:(3):[11]: warning: local declaration of Om shields variable with same name
+model.m2:19:3:(3):[11]: warning: local declaration of Gi shields variable with same name
+model.m2:20:3:(3):[11]: warning: local declaration of E1 shields variable with same name
+model.m2:20:35:(3):[11]: warning: local declaration of E2 shields variable with same name
+model.m2:21:3:(3):[11]: warning: local declaration of Mu shields variable with same name
+model.m2:25:3:(3):[11]: warning: local declaration of B1 shields variable with same name
+model.m2:26:3:(3):[11]: warning: local declaration of B2 shields variable with same name
+model.m2:27:3:(3):[11]: warning: local declaration of iM shields variable with same name
+model.m2:28:3:(3):[11]: warning: local declaration of Om shields variable with same name
+model.m2:29:3:(3):[11]: warning: local declaration of Gi shields variable with same name
+model.m2:30:3:(3):[11]: warning: local declaration of E1 shields variable with same name
+model.m2:30:35:(3):[11]: warning: local declaration of E2 shields variable with same name
+model.m2:31:3:(3):[11]: warning: local declaration of Mu shields variable with same name
+K4a: T'-inv vars 14, dim 8, rank lin 6, chars {{1, 0}, {2, 0}, {1, 1}, {1, 0}, {2, -1}, {1, 0}, {0, 1}, {0, 1}, {1, 1}, {0, 2}, {0, 1}, {-1, 2}, {1, 0}, {0, 1}}
+K6a: T'-inv vars 12, dim 8, rank lin 4, chars {{2, 0}, {1, 0}, {2, 0}, {1, 0}, {0, 1}, {1, 1}, {-1, 1}, {0, 1}, {0, 1}, {1, 1}, {-1, 1}, {0, 1}}
+K6b: T'-inv vars 11, dim 8, rank lin 3, chars {{1, 0}, {1, 0}, {2, 0}, {1, 0}, {0, 1}, {0, 1}, {0, 1}, {1, 1}, {-1, 1}, {0, 1}, {1, 1}}
+K8: T'-inv vars 10, dim 8, rank lin 2, chars {{1, 0}, {1, 0}, {1, 0}, {1, 0}, {0, 1}, {0, 1}, {0, 1}, {0, 1}, {1, 1}, {1, 1}}
+K3a: T'-inv vars 14, dim 8, rank lin 6, chars {{1, 0}, {3, 0}, {2, 0}, {1, 0}, {0, 1}, {0, 1}, {1, 1}, {2, 1}, {-1, 1}, {0, 1}, {1, 1}, {-2, 1}, {-1, 1}, {0, 1}}

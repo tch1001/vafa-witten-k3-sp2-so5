@@ -1,0 +1,6 @@
+S21k3 ((2,1),(),(),()) smooth seed 1 free [(0, 'd3'), (0, 'e2'), (0, 'e3')] l = {'0:c3': 2, '0:d3': 5, '0:e2': 1, '0:e3': 6}
+  p=7: points 343, weighted sum 343  (0s)
+  p=11: points 1331, weighted sum 1331  (0s)
+  p=13: points 2197, weighted sum 2197  (0s)
+  p=17: points 4913, weighted sum 4913  (0s)
+dim 3 ; Eu from first d+1 primes: 1 ; from last d+1: 1

@@ -1,0 +1,8 @@
+S22 ((2),(2),(),()) smooth seed 1 free [(0, 'a0'), (1, 'a0'), (1, 'b1'), (1, 'b0')] l = {'1:a1': 2, '1:b1': 5}
+  p=7: points 2401, weighted sum 2401  (1s)
+  p=11: points 14641, weighted sum 14641  (4s)
+  p=13: points 28561, weighted sum 28561  (9s)
+  p=17: points 83521, weighted sum 83521  (25s)
+  p=19: points 130321, weighted sum 130321  (49s)
+  p=23: points 279841, weighted sum 279841  (101s)
+dim 4 ; Eu from first d+1 primes: 1 ; from last d+1: 1

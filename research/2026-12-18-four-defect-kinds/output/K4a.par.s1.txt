@@ -1,0 +1,9 @@
+K4a ((1),(),(2,1),()) seed 1 free [(2, 'c3'), (2, 'd2'), (2, 'd3'), (2, 'e2'), (2, 'e3')] l = {'2:c2': 2, '2:c3': 5, '2:d2': 1, '2:d3': 6, '2:e2': 4, '2:e3': 3}
+  p=7: points 16807 (= p^5: True), weighted sum 17199, minus p^5: 392
+  p=11: points 161051 (= p^5: True), weighted sum 162503, minus p^5: 1452
+  p=13: points 371293 (= p^5: True), weighted sum 373659, minus p^5: 2366
+  p=17: points 1419857 (= p^5: True), weighted sum 1425059, minus p^5: 5202
+  p=19: points 2476099 (= p^5: True), weighted sum 2483319, minus p^5: 7220
+  p=23: points 6436343 (= p^5: True), weighted sum 6449039, minus p^5: 12696
+dim 5; Eu = 1 + (interpolation of excess, degree <= 4) at 1:
+   first 5 primes: 3 ; last 5 primes: 3 (353s)

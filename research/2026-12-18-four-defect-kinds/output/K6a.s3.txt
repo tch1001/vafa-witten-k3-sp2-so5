@@ -1,0 +1,8 @@
+K6a ((2),(),(2),()) seed 3 free [(0, 'a0'), (2, 'a0'), (2, 'b1'), (2, 'b0')] l = {'2:a1': 2, '2:b1': 5}
+  p=7: points 2401, weighted sum 2450  (2s)
+  p=11: points 14641, weighted sum 14762  (10s)
+  p=13: points 28561, weighted sum 28730  (20s)
+  p=17: points 83521, weighted sum 83810  (63s)
+  p=19: points 130321, weighted sum 130682  (114s)
+  p=23: points 279841, weighted sum 280370  (221s)
+dim 4 ; Eu from first d+1 primes: 2 ; from last d+1: 2

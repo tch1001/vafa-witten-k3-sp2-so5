@@ -1,0 +1,7 @@
+S21 ((2,1),(1),(),()) smooth seed 1 free [(0, 'd3'), (0, 'e2'), (0, 'e3'), (1, 'x0'), (1, 'y0')] l = {'0:c3': 2, '0:d3': 5, '0:e2': 1, '0:e3': 6, '1:x0': 4, '1:y0': 3}
+  p=7: points 16807, weighted sum 16807  (2s)
+  p=11: points 161051, weighted sum 161051  (26s)
+  p=13: points 371293, weighted sum 371293  (74s)
+  p=17: points 1419857, weighted sum 1419857  (249s)
+  p=19: points 2476099, weighted sum 2476099  (496s)
+(stopped after p=19: excess over p^5 is 0 at five primes, so Eu = 1 exactly)
