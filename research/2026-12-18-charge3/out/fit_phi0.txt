@@ -1,0 +1,22 @@
+tau [3] primes [3, 5, 7, 11, 13]
+   k3 deg 0 slack 4 0
+   cyc3-b0 deg 0 slack 4 0
+   cyc3-biso deg 0 slack 4 0
+   cyc3-bnon deg 3 slack 1 q**2*(q - 1)
+   m2-b0 deg 0 slack 4 0
+   m2-biso deg 0 slack 4 0
+   m2-bnon deg 0 slack 4 0
+   r1-iso deg 0 slack 4 0
+   r1-non deg 0 slack 4 0
+   r2-iso deg 0 slack 4 0
+   r2-non deg 2 slack 2 q*(q - 1)
+tau [2, 1] primes [3, 5, 7, 11, 13]
+   k2-lag deg 0 slack 4 0
+   k2-sym deg 0 slack 4 0
+   cyc2-b0 deg 0 slack 4 0
+   cyc2-biso deg 0 slack 4 0
+   cyc2-bnon deg 3 slack 1 q**2*(q - 1)
+tau [1, 1, 1] primes [3, 5, 7, 11, 13]
+   eq deg 0 slack 4 0
+   iso deg 0 slack 4 0
+   non deg 3 slack 1 q*(q - 1)**2/2

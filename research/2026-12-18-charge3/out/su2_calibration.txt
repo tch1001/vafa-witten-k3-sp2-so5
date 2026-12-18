@@ -1,0 +1,20 @@
+[1] class 0 deg 0 0
+[1] class 1 deg 0 0
+[1] class 2 deg 0 0
+[1] R = 0  limit 0  chi(conf) 24
+X_1 = 0
+[1, 1] class 0 deg 0 0
+[1, 1] class 1 deg 0 0
+[1, 1] class 2 deg 0 0
+[1, 1] R = 0  limit 0  chi(conf) 276
+[2] class 0 deg 3 q**3/2 + q**2/2 - q
+[2] class 1 deg 2 q**2/2
+[2] class 2 deg 2 q**2/2
+[2] R = (q**2 + 2*q + 2)/(2*(q + 1))  limit 5/4  chi(conf) 24
+X_2 = 30
+[q**3 - q, 0, 0]
+1 1
+[q**4 + q**3 - q**2 - q, 0, 0]
+q + 1 2
+[q**5 + q**4 - q**2 - q, 0, 0]
+q**2 + q + 1 3

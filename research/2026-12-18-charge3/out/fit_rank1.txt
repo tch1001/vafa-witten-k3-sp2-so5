@@ -1,0 +1,12 @@
+('[1, 1, 1]', '211a') primes [3, 5, 7, 11, 13, 17]
+   pt deg 0 slack 5 0
+   gen deg 4 slack 1 q**3*(q - 1)/2
+('[1, 1, 1]', '211b') primes [3, 5, 7, 11, 13, 17]
+   pt deg 0 slack 5 0
+   gen deg 4 slack 1 q**3*(q - 1)/2
+('[2, 1]', '211a') primes [3, 5, 7, 11, 13, 17, 19]
+   pt deg 0 slack 6 0
+   gen deg 5 slack 1 q**3*(q - 1)*(q + 1)/2
+('[2, 1]', '211b') primes [3, 5, 7, 11, 13, 17, 19]
+   pt deg 0 slack 6 0
+   gen deg 5 slack 1 q**3*(q - 1)*(q + 1)/2
