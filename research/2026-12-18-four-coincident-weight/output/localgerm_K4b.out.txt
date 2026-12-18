@@ -1,0 +1,2 @@
+K4b: vars 42, rank of linear parts 14 -> embedding dim 28
+  after minimalPresentation: vars 33, gens 18

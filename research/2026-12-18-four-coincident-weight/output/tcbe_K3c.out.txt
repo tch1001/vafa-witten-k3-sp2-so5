@@ -1,0 +1,4 @@
+linear forms 3
+ambient after linear: 30
+K3c TC quadric part: gens 5 Betti {1, 5, 5, 1} codim 3 in 27 vars
+K3c BE: skew 5x5, linear span 10, skew? false

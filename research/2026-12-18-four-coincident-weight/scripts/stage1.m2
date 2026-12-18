@@ -1,0 +1,11 @@
+nm = scriptCommandLine#1;
+load "model.m2"; load "slices4.m2"; load "glib.m2";
+t0 = cpuTime();
+(Tm, Im) = loadGerm nm;
+stderr << nm << ": embdim " << numgens Tm << ", gens " << numgens Im << ", weights " << toString flatten degrees Tm << " (" << cpuTime()-t0 << "s)" << endl;
+J = ideal mingens Im;
+stderr << "  mingens " << numgens J << ", degrees " << toString sort flatten degrees source gens J << " (" << cpuTime()-t0 << "s)" << endl;
+C = res J;
+stderr << "  Betti " << toString apply(length C + 1, j -> rank C_j) << " (" << cpuTime()-t0 << "s)" << endl;
+stderr << "  orders " << toString sort apply(flatten entries gens J, g -> min apply(exponents g, e -> sum e)) << endl;
+stderr << "  codim " << codim J << " (" << cpuTime()-t0 << "s)" << endl;

@@ -1,0 +1,2 @@
+K6bx tangent cone: gens 10 degrees {2, 2, 2, 2, 2, 2, 2, 2, 2, 2}, codim 6, degree 25 (.0297973s)
+K6bx TC Betti {1, 10, 35, 52, 35, 10, 1}

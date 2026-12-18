@@ -1,0 +1,6 @@
+K3a slice vars 42
+  embdim 27, gens 12, degrees {6, 7, 7, 7, 8, 9, 9, 9, 9, 10, 10, 11}
+  dim 24, codim 3
+  Betti {1, 5, 5, 1}
+  orders {2, 2, 2, 2, 2}
+  degree 261

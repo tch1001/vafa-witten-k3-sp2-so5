@@ -1,0 +1,4 @@
+K4a: embdim 28, mingens orders {2, 2, 2, 2, 2, 2, 2}, tangent cone dim 24 degree 9 Betti {1, 7, 12, 8, 2}
+   multidegrees of generators {{1, 1, 0, 0}, {1, 1, -1, 1}, {1, 3, -1, -1}, {2, 2, -1, -1}, {3, 1, -1, -1}, {1, 2, 1, -1}, {2, 1, 1, -1}}
+E3: embdim 22, mingens orders {2, 2, 2, 2, 2, 2, 2}, tangent cone dim 18 degree 9 Betti {1, 7, 12, 8, 2}
+   multidegrees of generators {{1, 1, 0, 0}, {1, 2, -1, -1}, {1, 2, 1, -1}, {2, 1, -1, -1}, {1, 1, 1, 1}, {1, 1, -1, 1}, {2, 1, 1, -1}}

@@ -1,0 +1,2 @@
+K3b Betti {1, 5, 5, 1}
+K3b BE: skew matrix 5x5, linear-part span 10

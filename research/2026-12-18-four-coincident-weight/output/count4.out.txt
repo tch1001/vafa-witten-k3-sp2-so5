@@ -1,0 +1,14 @@
+forced exponents a1, a2, a3 = 4 8 12
+M(q)^4 = [1, 4, 18, 64, 215, 660, 1938, 5400, 14527]
+M(q)^4 predicts 215 at four defects
+old guess prod(1-q^m)^-4(1-q^2m)^-4: [1, 4, 18, 56, 175]
+established part: 40*1 + 16*2 + 8*2 = 88
+count = 88 + 8 w(K4a) + 16 w(K4b) + 8 w(K6a) + 8 w(K6b) + w(K8)
+with w(K4a) = 3 (E-like):  112 + 16 w(K4b) + 8 (w(K6a)+w(K6b)) + w(K8)
+M(q)^4 needs 16 w(K4b) + 8 (w(K6a)+w(K6b)) + w(K8) = 103
+  w(K4b)=3, w(K6a)=w(K6b)=4, w(K8)=9: count 233
+  w(K4b)=2, w(K6a)=w(K6b)=4, w(K8)=7: count 215
+  w(K4b)=1, w(K6a)=w(K6b)=4, w(K8)=23: count 215
+  w(K4b)=3, w(K6a)=w(K6b)=2, w(K8)=7: count 199
+if every unweighed point weighs at least 1: count >= 129 (>= 145 with w(K4a) = 3)
+7 checks passed

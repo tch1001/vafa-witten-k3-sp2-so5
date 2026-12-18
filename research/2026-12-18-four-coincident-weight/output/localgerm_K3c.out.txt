@@ -1,0 +1,2 @@
+K3c: vars 42, rank of linear parts 15 -> embedding dim 27
+  after minimalPresentation: vars 30, gens 15

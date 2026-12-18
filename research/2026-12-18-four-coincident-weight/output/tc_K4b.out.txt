@@ -1,0 +1,1 @@
+K4b tangent cone (tc2.m2 / tcbe.m2 on the local germ) did not finish within 1200 s; no output.

@@ -1,0 +1,2 @@
+K3c tangent cone: gens 8 degrees {1, 1, 1, 2, 2, 2, 2, 2} codim 6 degree 5 (206.577s)
+  Betti {1, 8, 23, 32, 23, 8, 1}

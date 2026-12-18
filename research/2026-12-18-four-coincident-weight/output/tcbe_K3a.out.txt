@@ -1,0 +1,3 @@
+K3ax tangent cone: gens 5, linear forms 0, codim 3, degree 5
+K3ax TC after linear forms: gens 5 Betti {1, 5, 5, 1} codim 3 in 27 vars
+K3ax BE: matrix 5x5, linear span of entries 10
