@@ -1,0 +1,30 @@
+A. Eta quotients of weight -12 at levels 1, 2, 4
+  [ok]   control SU(2): kappa eta(2tau)^-24 = 1/4, 0, 6 (charges 0, 1, 2)
+  [ok]   control SO(6): kappa eta(t)^24 eta(4t)^24 / eta(2t)^72 = 1/4, -6, 81, -800
+  [ok]   rule, weight 1: the level-4 eta quotient fitted to D(4), D(5) misses D(6)
+   rule, weight 1           a = -168, b = 9144, c = -9000, predicts D(6) = -175840 against 55776, leading power -745, so shift s = 3 - (-745) = 748
+   rule, weight 2           a = -360, b = 54324, c = -53988, leading power -4486, so shift s = 3 - (-4486) = 4489
+  [ok]   Gieseker, full: the level-4 eta quotient fitted to D(4), D(5) misses D(6)
+   Gieseker, full           a = 1128, b = 424680, c = -425832, predicts D(6) = 60434480 against -5098400, leading power -35535, so shift s = 3 - (-35535) = 35538
+   Gieseker on rule strata  a = 24
+   slope                    a = -72
+  [ok]   the SO(6)-type quotient has leading power -1: shift s = 4, c = 24s - 36 = 60, not 72 (SU(4)'s own shift)
+   only the Gieseker reading on the rule strata (a = 24) has a natural exponent; its SO(6)-type quotient
+   predicts D(5) = 81, D(6) = -800 for SP2, which no SP2 count yet tests (charge 5 not counted in that reading)
+
+B. Two functions exchanged by F, D_C = P(u)/E
+  [ok]   rule, weight 1: degree-1 P misses D(5)
+  [ok]   rule, weight 1: degree-2 P misses D(6)
+   rule, weight 1           c1 = 39, p = 1 predicts D(5) = 2859/2 against 1305; p = 2 predicts D(6) = 19606 against 55776
+  [ok]   rule, weight 2: degree-1 P misses D(5)
+   rule, weight 2           c1 = 87, p = 1 predicts D(5) = 6315/2 against 2754
+  [ok]   Gieseker, full: degree-1 P misses D(5)
+  [ok]   Gieseker, full: degree-2 P misses D(6)
+   Gieseker, full           c1 = -285, p = 1 predicts D(5) = -20469/2 against 52455; p = 2 predicts D(6) = 3564886 against -5098400
+   Gieseker on rule strata  c1 = -9
+   slope                    c1 = 15
+   any u-term gives the partner D_B(tau) ~ P(2^-12/u)/E a pole of order p at the cusp: D_B would start
+   p charges below 3, i.e. an SO5 flux difference below charge 3, or a larger shift, c = 24s - 36 > 72.
+  [ok]   with c = 72 on both sides (s = 9/2, B2 and C2 one theory) p = 0: two distinct functions reduce to kappa/E
+
+failures: 0
