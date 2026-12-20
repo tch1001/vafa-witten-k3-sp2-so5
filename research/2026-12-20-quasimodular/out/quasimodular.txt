@@ -1,0 +1,43 @@
+  [ok]   E2 = 1 - 24 q - 72 q^2 - 96 q^3 - ...
+1. Calibration: SU(2), H on Gamma_0(2), shift 2, weight -12, charges 0..7
+  [ok]   depth 0: free 2, tested 6, fits; E2 coefficients all 0
+  [ok]   depth 1: free 3, tested 5, fits; E2 coefficients all 0
+  [ok]   depth 2: free 4, tested 4, fits; E2 coefficients all 0
+
+2. SP2 odd minus even, weight -12, c = 48, 56, 64, 72 (the tightest cases and the bridge value)
+   c =  48 depth 1  rule, weight 1  free  7, counted 8, tested 1: fails
+   c =  48 depth 1  rule, weight 2  free  7, counted 6, tested 0: refused, nothing to test
+   c =  48 depth 1  Gieseker, full  free  7, counted 7, tested 0: refused, nothing to test
+   c =  48 depth 1  slope           free  7, counted 5, tested 0: refused, nothing to test
+   c =  48 depth 2  rule, weight 1  free 10, counted 8, tested 0: refused, nothing to test
+   c =  48 depth 2  rule, weight 2  free 10, counted 6, tested 0: refused, nothing to test
+   c =  48 depth 2  Gieseker, full  free 10, counted 7, tested 0: refused, nothing to test
+   c =  48 depth 2  slope           free 10, counted 5, tested 0: refused, nothing to test
+   c =  56 depth 1  rule, weight 1  free  9, counted 8, tested 0: refused, nothing to test
+   c =  56 depth 1  rule, weight 2  free  9, counted 6, tested 0: refused, nothing to test
+   c =  56 depth 1  Gieseker, full  free  9, counted 7, tested 0: refused, nothing to test
+   c =  56 depth 1  slope           free  9, counted 5, tested 0: refused, nothing to test
+   c =  56 depth 2  rule, weight 1  free 13, counted 8, tested 0: refused, nothing to test
+   c =  56 depth 2  rule, weight 2  free 13, counted 6, tested 0: refused, nothing to test
+   c =  56 depth 2  Gieseker, full  free 13, counted 7, tested 0: refused, nothing to test
+   c =  56 depth 2  slope           free 13, counted 5, tested 0: refused, nothing to test
+   c =  64 depth 1  rule, weight 1  free 11, counted 8, tested 0: refused, nothing to test
+   c =  64 depth 1  rule, weight 2  free 11, counted 6, tested 0: refused, nothing to test
+   c =  64 depth 1  Gieseker, full  free 11, counted 7, tested 0: refused, nothing to test
+   c =  64 depth 1  slope           free 11, counted 5, tested 0: refused, nothing to test
+   c =  64 depth 2  rule, weight 1  free 16, counted 8, tested 0: refused, nothing to test
+   c =  64 depth 2  rule, weight 2  free 16, counted 6, tested 0: refused, nothing to test
+   c =  64 depth 2  Gieseker, full  free 16, counted 7, tested 0: refused, nothing to test
+   c =  64 depth 2  slope           free 16, counted 5, tested 0: refused, nothing to test
+   c =  72 depth 1  rule, weight 1  free 13, counted 8, tested 0: refused, nothing to test
+   c =  72 depth 1  rule, weight 2  free 13, counted 6, tested 0: refused, nothing to test
+   c =  72 depth 1  Gieseker, full  free 13, counted 7, tested 0: refused, nothing to test
+   c =  72 depth 1  slope           free 13, counted 5, tested 0: refused, nothing to test
+   c =  72 depth 2  rule, weight 1  free 19, counted 8, tested 0: refused, nothing to test
+   c =  72 depth 2  rule, weight 2  free 19, counted 6, tested 0: refused, nothing to test
+   c =  72 depth 2  Gieseker, full  free 19, counted 7, tested 0: refused, nothing to test
+   c =  72 depth 2  slope           free 19, counted 5, tested 0: refused, nothing to test
+   fits with a charge tested: 0
+  [ok]   no E2 term rescues any reading wherever a charge is left to test
+
+failures: 0
