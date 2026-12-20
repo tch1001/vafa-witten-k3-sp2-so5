@@ -1,0 +1,5 @@
+  [ok]   E(-1/(2 tau)) = (sqrt2 tau)^12 E(tau): the bridge's E is built on the lacing-2 map F (|ratio - 1| = 4.3e-15)
+  [ok]   E(-1/tau) is not tau^12 E(tau) (ratio 0.0979-0.7352i): the relation could not be stated with S
+  [ok]   calibration: SU(2)'s G = eta^-24 is covariant under S: tau -> -1/tau (|ratio - 1| = 7.8e-15)
+
+failures: 0
