@@ -1,0 +1,25 @@
+1. Calibration on SO(3) (odd flux, twisted rank-2 sheaves: all stable)
+  [ok]   M gives 1, 324, 25650, 1073720 = the known SO(3) odd-flux counts
+
+2. Calibration on SU(2), zero flux (Tanaka-Thomas: 1/4, 0, 30, 3200, 176337 at charges 0..4)
+   charge 0: M gives 0       known 1/4     difference 1/4
+   charge 1: M gives 0       known 0       difference 0
+   charge 2: M gives 24      known 30      difference 6
+   charge 3: M gives 3200    known 3200    difference 0
+   charge 4: M gives 176256  known 176337  difference 81
+  [ok]   charge 3 (no strictly semistable sheaves): 3200, right
+  [ok]   charges 0, 2, 4: M misses 1/4, 6 and 81, exactly the strictly semistable terms 1/4 e(K3^[k/2])
+  [ok]   the whole SU(2) gap is 1/4 e(K3^[k/2]) at even k: the polystable objects with continuous stabilisers
+   => the fixed-point count is right only where every object is stable. It FAILS the SU(2)
+      calibration wherever polystable objects with continuous stabilisers occur, and has no rule for them.
+
+3. SP2 (not trusted: shown only to say where it would point)
+   charge 3: n =  -3, Gieseker moduli empty
+   charge 4: n =   1, Gieseker moduli deforms to K3^[1], chi 24
+   charge 5: n =   5, Gieseker moduli deforms to K3^[5], chi 176256
+  [ok]   charge 3: both classes empty under M, so D(3) = 0; kappa (the polystable S0 (x) W) is invisible to M
+   so D(4)/D(3) is undefined: M drops kappa, the very kind of object that SU(2) shows M gets wrong.
+   Odd and even at charges 4, 5 have the same n, so any difference between them would come from how sigma
+   acts on the two moduli spaces, which this run does not derive.
+
+failures: 0
