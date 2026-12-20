@@ -1,0 +1,14 @@
+1. Control: SU(2), H = Z_0 - Z_e = (1/4) eta(2 tau)^-24, against its semistable counts
+  [ok]   SU(2), no regrading: 1/4, 6, 81 at charges 0, 2, 4 match the semistable counts
+  [ok]   SU(2): every other regrading tried fails, so the control is sharp
+
+2. SP2: the relation regraded, against every reading
+   sheaf charge = half the relation's step (k = (n+3)/2): relation puts 3 at charge 7/2, where no object exists
+   no regrading: relation wants ['1/4', '3', '51/2'] at charges 3, 4, 5
+   sheaf charge = twice the relation's step (k = 2n-3): relation wants D(4) = 0, D(5) = 3
+  [ok]   no regrading (scale 1/2, 1, 2; offset -1 to 1) matches any reading counted at charges 3, 4 and 5
+  [ok]   the only partial match: k = 2n - 3 with the local model (D(4) = 0), which has no charge-5 count and fails SU(2) at charge 1
+  [ok]   k = 2n - 3 wants D(4) = 0 and D(5) = 3; the rule and Gieseker give 42 / -282 at charge 4
+  [ok]   D(5) = 3 is allowed by the charge-5 lattice (3Z), but no counted reading gives it (1305, 2754, 52455)
+
+failures: 0
