@@ -1,0 +1,46 @@
+1. Stack factors from finite groups (orbifold Euler number of a point = 1/|stabiliser|,
+   or the q -> 1 limit of the class of BG for a non-finite G)
+  [ok]   q = 3: 1/|O_split| + 1/|O_nonsplit| = q/(q^2-1)
+  [ok]   q = 5: 1/|O_split| + 1/|O_nonsplit| = q/(q^2-1)
+  [ok]   q = 7: 1/|O_split| + 1/|O_nonsplit| = q/(q^2-1)
+  [ok]   q = 11: 1/|O_split| + 1/|O_nonsplit| = q/(q^2-1)
+  [ok]   closed point of X (x) W: 1/2 + 0 - 1/4 = 1/4 (kappa, and the 1/4 inside b = 5/4)
+   stabilisers met at charge 4: trivial or mu2 (factor 1 or 1/2), mu2 x mu2 (1/4), O(2) pieces (1/2, 1/4)
+
+2. The charge-4 strata, as (pieces, stack factor) per integer Behrend weight
+   odd  S0 _|_ A1 (orthogonal sums)                 276 x 1     = 276 per unit weight
+   odd  defect on S0 (x) W, off-diagonal u           24 x 1     = 24 per unit weight
+   odd  defect on S0 (x) W, diagonal u+ || u-        24 x 2     = 48 per unit weight
+   even N _|_ N' (orthogonal sums)                  276 x 1     = 276 per unit weight
+   even N (x) W, closed point, split torsor          24 x 1/2   = 12 per unit weight
+   even N (x) W, closed point, flag term             24 x -1/4  = -6 per unit weight
+   even N (x) W, P^1 of self-extensions              24 x 1     = 24 per unit weight
+   A (orthogonal sums cancel): odd - even ranges over 6 * Z
+   B (orthogonal sums weighted separately, factor 1/4): 3 * Z
+  [ok]   A: every reweighting of the point strata gives a multiple of 6
+  [ok]   A: duality's 3 (= 12 kappa, kappa = 1/4) is NOT reachable
+  [ok]   B: 3 is reachable only if the 276 orthogonal sums get different weights in the two classes
+  [ok]   with the sums cancelling, 3 needs 1/8 per point: a stack factor with denominator 8
+
+3. Every charge-4 odd-minus-even value the repo has computed
+  [ok]   rule, weight 1 (charge4-overcount)            42 = 6 x 7
+  [ok]   rule, weight 2 at rank-one defects            90 = 6 x 15
+  [ok]   slope stability                               18 = 6 x 3
+  [ok]   Gieseker, rule strata                         -6 = 6 x -1
+  [ok]   Gieseker, full count                        -282 = 6 x -47
+  [ok]   local model                                    0 = 6 x 0
+  [ok]   local model, det twists                       12 = 6 x 2
+  [ok]   local model, det twists (other sign)         -12 = 6 x -2
+  [ok]   Bu objects                                    30 = 6 x 5
+  [ok]   Bu objects (other sign)                      -30 = 6 x -5
+  [ok]   self-dual complexes, Behrend signs           -18 = 6 x -3
+   duality wants 3; every computed value is a multiple of 6, as the lattice says
+
+4. Calibration: the same lattice argument on SU(2) on K3, where the answers are known
+  [ok]   SU(2) charge 2: lattice 6 Z contains the known 30
+  [ok]   SU(2) charge 2: without the stack factor 1/4 the lattice 24 Z misses 30 (so factors matter)
+  [ok]   SU(2) charge 4: lattice 81 Z contains the known 176337 = 81 x 2177
+  [ok]   SU(2) charge 4: the stable part alone (176256 Z) misses it
+  [ok]   SO(3) charge 2 odd: 276 + 48 = 324 in its lattice
+
+failures: 0
