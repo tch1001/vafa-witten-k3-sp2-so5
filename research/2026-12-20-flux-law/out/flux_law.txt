@@ -1,0 +1,30 @@
+1. The sector matrix of A1 (kernel (-1)^(u.v)), exactly
+  [ok]   row 0 = (1, n_e, n_o), n_e = 2098175, n_o = 2096128
+  [ok]   row e = (1, 2^10 - 1, -2^10), as shift-derivation.md
+  [ok]   row o = (1, -(2^10 + 1), 2^10), as shift-derivation.md
+  [ok]   so D(F tau) = D(tau): D is an F-eigenfunction (eigenvalue +1), as the bridge uses
+
+2. Calibration: the same kernel on SU(2)/SO(3), with the known functions
+  [ok]   SU(2): Z_u(-1/tau) = 2^-11 tau^-12 sum_v (-1)^(u.v) Z_v(tau) for all three sectors (relative error 6.5e-15)
+  [ok]   SU(2): a discrete-theta phase (a, b) = (1, 0) breaks the known law (error 1.2e+00), so the kernel is fixed there
+  [ok]   SU(2): a discrete-theta phase (a, b) = (0, 1) breaks the known law (error 2.0e+00), so the kernel is fixed there
+  [ok]   SU(2): a discrete-theta phase (a, b) = (1, 1) breaks the known law (error 2.0e+00), so the kernel is fixed there
+
+3. SP2/SO5: every kernel the group theory allows, and what it does to D
+   kernel (-1)^(u.v + 0 v^2/2 + 0 u^2/2): F^2 = 1? True   D(F tau) = 0 f_0 + -1 f_e + 1 f_o
+  [ok]   A1 as assumed: involution, D an F-eigenfunction, so D x E constant at 9/2, D(4) = 12 kappa
+   kernel (-1)^(u.v + 1 v^2/2 + 0 u^2/2): F^2 = 1? False  D(F tau) = 0 f_0 + -1 f_e + -1 f_o
+  [ok]   (1, 0): F would not square to 1 (F is an involution), so this law is impossible
+   kernel (-1)^(u.v + 0 v^2/2 + 1 u^2/2): F^2 = 1? False  D(F tau) = -1/1024 f_0 + 1/1024 f_e + 0 f_o
+  [ok]   (0, 1): F would not square to 1 (F is an involution), so this law is impossible
+   kernel (-1)^(u.v + 1 v^2/2 + 1 u^2/2): F^2 = 1? True   D(F tau) = -1/1024 f_0 + 1/1024 f_e + 0 f_o
+  [ok]   (1, 1): an involution; it is A1 with the odd sector's sign flipped (f_o -> -f_o)
+  [ok]   (1, 1): then -(Z_odd + Z_even) maps to itself, the eigenfunction is Z_odd + Z_even, so the relation reads Z_odd + Z_even = kappa/E
+
+   under (1, 1): Z_odd + Z_even at charge 4 = 552 + 24 x (quarter weights), a multiple of 6, against 12 kappa = 3
+  [ok]   (1, 1) fails the same denominator test: odd + even at charge 4 lies in 6Z
+  [ok]   (1, 1) with the rule: odd + even = 654 at charge 4, relation wants 3
+   so the only other consistent law (a sign on the odd sector) fails the same way; A1 itself is forced
+   by Fourier duality, is an involution, reproduces SU(2), and leaves the ratio 12 as it was.
+
+failures: 0
