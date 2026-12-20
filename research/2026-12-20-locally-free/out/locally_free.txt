@@ -1,0 +1,11 @@
+1. Control: SU(2) on K3 at charge 2 (known 30, Tanaka-Thomas, torsion-free sheaves)
+  [ok]   locally free only: SU(2) charge 2 gets 0, the known value is 30; the restriction fails SU(2)
+
+2. SP2 charge 4, locally free only (pieces from gieseker-charge4 and doubled-rank2-weight)
+   odd {'S0 _|_ A1 (both locally free; 276 = 324 - 48)': 276, 'one defect on S0 (x) W (not locally free)': 0} 
+   even {"N _|_ N' (N, N' locally free: a v^2 = 0 rank-2 moduli has no non-locally-free points)": 276, 'N (x) W closed point': 6, 'self-extensions of N': 24}
+  [ok]   D(4) = 276 - 306 = -30
+  [ok]   still a multiple of 6, not 3; D(4)/kappa = -120, not 12
+   so dropping non-locally-free objects removes the odd defect family entirely; it does not give 1/8 per point
+
+failures: 0
