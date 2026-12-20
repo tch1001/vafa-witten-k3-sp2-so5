@@ -1,0 +1,25 @@
+1. Convention J, by finite-field classes (q = number of elements)
+  [ok]   q = 3: SL2 and O(2) give 1/(2(q+1)), Gm gives 0 exactly
+  [ok]   q = 5: SL2 and O(2) give 1/(2(q+1)), Gm gives 0 exactly
+  [ok]   q = 7: SL2 and O(2) give 1/(2(q+1)), Gm gives 0 exactly
+   J at q -> 1: {'SL2': '1/4', 'Gm': '0', 'O2': '1/4'}
+   pi0:         {'SL2': '1', 'Gm': '1', 'O2': '1/2'}
+
+2. Calibration on SU(2) on K3 (known: Tanaka-Thomas 1/4, 0, 30, 3200, 176337)
+  [ok]   J: charge 0, O + O with stabiliser SL2, weighs 1/4 = the known value
+  [ok]   pi0: the same point weighs 1, not the known 1/4
+  [ok]   J: I + I' (two different sheaves, stabiliser Gm) weighs 0, as the known series needs (su2_calibration.py: "whole chart 0"; 176337 = 176256 + 81 has no such term)
+  [ok]   pi0: I + I' would weigh 1 and add a term for every pair the known series does not have
+  [ok]   J: charge 2, 24 x (1/4 + 1) = 30, the known value
+  [ok]   pi0: 24 x (1 + 1) = 48, not 30
+   so in SU(2), where the answer is known, the connected part of the stabiliser counts (J);
+   dropping it (pi0) fails at charges 0 and 2 and for every pair I + I'.
+
+3. SP2: the ratio D(4)/kappa under each convention, applied to every O(2) point alike
+  [ok]   J  : O(2) point weighs 1/4, so kappa = 1/4, charge-4 lattice 6Z, D(4)/kappa in 24Z: the relation's 12 is not there
+  [ok]   pi0: O(2) point weighs 1/2, so kappa = 1/2, charge-4 lattice 12Z, D(4)/kappa in 24Z: the relation's 12 is not there
+  [ok]   only a mixed rule (pi0 for S0 (x) W, J for the N (x) W points) gives ratio 12
+   but S0 (x) W and the closed point of N (x) W have the same stabiliser O(2) and the same flag;
+   no convention in the SU(2)-calibrated family weighs them differently.
+
+failures: 0
