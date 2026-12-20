@@ -1,0 +1,46 @@
+1. Calibration: SU(2) on K3, SO(3) flux classes
+  [ok]   e(K3^[n]) = 1, 24, 324, 3200, ...
+  [ok]   SO(3) class difference = sum (-1)^n e(K3^[n]) x^n, matching the known counts
+  [ok]   SU(2): D x E = kappa exactly, kappa = 1 = the counted rigid twisted sheaf
+  [ok]   SU(2): next coefficient 24 kappa = 24, inside the counting lattice 24Z (24 points, weight 1)
+   in SU(2) the leading count kappa is an integer and the relation's next coefficient is 24:
+   24 x kappa is a multiple of 24, so the relation and the counting lattice agree
+
+2. SP2: kappa / (eta(tau)^12 eta(2 tau)^12)
+  [ok]   1/E coefficients 1, 12, 102, 664, 3705, 18228 (shift note)
+   duality with kappa = 1/4 wants odd - even = ['1/4', '3', '51/2', '166'] at charges 3..6
+  [ok]   D(4) = 12 kappa = 3
+  [ok]   D(4) = 3 is not a multiple of 6, but every count is (2026-12-20-defect-denominators)
+   so for ANY count built from these objects, D x E = 1/4 + (D(4) - 3) q + ... is not constant
+  [ok]      D(4) =  -6: the q-coefficient of D x E is -9, not 0
+  [ok]      D(4) =   0: the q-coefficient of D x E is -3, not 0
+  [ok]      D(4) =   6: the q-coefficient of D x E is 3, not 0
+  [ok]      D(4) =  12: the q-coefficient of D x E is 9, not 0
+   a non-constant D x E needs zeros (z > 0), so shift s = 3/2 + 3 + z > 9/2, so c = 24s - 36 > 72;
+   2026-12-18-central-charge-156 found c = 72 is the only value for SP2/SO5.
+  [ok]   the relation fits the lattice only if kappa is a multiple of 1/2 (12 kappa in 6Z)
+
+   refit kappa to each reading's own D(4), then predict D(5), D(6):
+   reading                                D(4)   kappa'  D(5) pred D(5) count    D(6) pred   D(6) count
+   rule, weight 1                           42      7/2        357       1305         2324        55776
+  [ok]   rule, weight 1: even with kappa refitted, D(5) 357 against the count 1305
+   rule, weight 2 at rank-one defects       90     15/2        765       2754         4980         None
+  [ok]   rule, weight 2 at rank-one defects: even with kappa refitted, D(5) 765 against the count 2754
+   Gieseker, full count                   -282    -47/2      -2397      52455       -15604     -5098400
+  [ok]   Gieseker, full count: even with kappa refitted, D(5) -2397 against the count 52455
+   Gieseker, rule strata                    -6     -1/2        -51       None         -332         None
+   slope stability                          18      3/2        153       None          996         None
+   local model                               0        0          0       None            0         None
+  [ok]   local model: D(4) = 0 needs kappa = 0, but its own kappa is 1/4 (doubled-rank2-weight.md)
+
+3. Charge 3 under each reading: X_3 = 1024 kappa + 1025 eps - 872 X_0 + 222 X_1 - 12 X_2
+  [ok]   shift-note value: kappa = 1/4, rule X_0..X_2 -> 119/4
+  [ok]   Gieseker inputs (X_1 = X_2 = 0) -> 479/4
+   kappa = 1/2   (12 kappa =   6): X_3 = 1143/4 with rule X_0..X_2, 1503/4 with X_1 = X_2 = 0
+   kappa = -1/2  (12 kappa =  -6): X_3 = -2953/4 with rule X_0..X_2, -2593/4 with X_1 = X_2 = 0
+   kappa = 1     (12 kappa =  12): X_3 = 3191/4 with rule X_0..X_2, 3551/4 with X_1 = X_2 = 0
+   kappa = 3/2   (12 kappa =  18): X_3 = 5239/4 with rule X_0..X_2, 5599/4 with X_1 = X_2 = 0
+  [ok]   2400 at shift 9/2 needs kappa = 10505/4096, so D(4) = 12 kappa = 31515/1024, not a multiple of 6 either
+   so 2400 is out at shift 9/2 on both counts; it needs s >= 5, i.e. c >= 84 (central-charge run: excluded)
+
+failures: 0
