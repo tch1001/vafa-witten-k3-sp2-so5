@@ -1,0 +1,79 @@
+1. The known values
+  [ok] e(K3^[n]), n = 0..5, from prod (1-q^n)^-24: 1, 24, 324, 3200, 25650, 176256
+  [ok] Tanaka-Thomas rank 2 series has integral powers of q only
+  [ok] known values at charges 0..4: 1/4, 0, 30, 3200, 176337
+  [ok] charge k: e(K3^[2k-3]) + 1/4 e(K3^[k/2]);  176337 = 176256 + 81
+
+2. The chart at I (x) C^2:  x in sl_2^(2n), mu = sum [x,x], Phi in sl_2, stabiliser SL_2
+  n = 1  (Ext^1(I,I) of dimension 2; charge 2)
+  [ok] n=1: enumeration of every (x, Phi) from the definition agrees with the fibred count, p = [3, 5, 7]
+  [ok] n=1: N0, A, B and the x = 0 strata equal the closed forms at p = 3..23
+  [ok] n=1: nullcone strata equal the closed forms at p = [3, 5, 7, 11, 13]: (q^2-1)(q+1) points x, q Higgs fields and one flag each
+  [ok] n=1: #{f = 1} = (q^6 - N0) q^2 at p = [3, 5, 7]
+  [ok] n=1: N0, A, B interpolated from seven primes are the closed forms; the eighth prime is reproduced
+  [ok] n=1: whole chart, (A - B/2)/|SL_2| has no pole at q = 1 and tends to 5/4
+        fibre over the polystable point, F_0 - 1/2 F_1 by stratum:
+          x = 0, Phi = 0                                   -1/4
+          x = 0, Phi nilpotent                             1/2
+          x = 0, Phi split semisimple                      0
+          x = 0, Phi nonsplit semisimple                   0
+          nonsplit self-extensions with their Higgs fields 1
+  [ok] n=1: strata limits are -1/4, 1/2, 0, 0, 2/2
+  [ok] n=1: the fibre sums to the same number as the whole chart, 5/4
+  n = 2  (Ext^1(I,I) of dimension 4; charge 4)
+  [ok] n=2: enumeration of every (x, Phi) from the definition agrees with the fibred count, p = [3, 5]
+  [ok] n=2: N0, A, B and the x = 0 strata equal the closed forms at p = 3..23
+  [ok] n=2: nullcone strata equal the closed forms at p = [3, 5, 7, 11, 13]: (q^4-1)(q+1) points x, q Higgs fields and one flag each
+  [ok] n=2: #{f = 1} = (q^12 - N0) q^2 at p = [3]
+  [ok] n=2: whole chart, (A - B/2)/|SL_2| has no pole at q = 1 and tends to 9/4
+        fibre over the polystable point, F_0 - 1/2 F_1 by stratum:
+          x = 0, Phi = 0                                   -1/4
+          x = 0, Phi nilpotent                             1/2
+          x = 0, Phi split semisimple                      0
+          x = 0, Phi nonsplit semisimple                   0
+          nonsplit self-extensions with their Higgs fields 2
+  [ok] n=2: strata limits are -1/4, 1/2, 0, 0, 4/2
+  [ok] n=2: the fibre sums to the same number as the whole chart, 9/4
+
+3. The chart at I + I' (two different sheaves):  a, b in C^m, moment map a.b, Higgs field c, stabiliser G_m
+  [ok] m=0: counts from the definition equal the closed forms at p = [3, 5, 7, 11, 13, 17, 19, 23]
+  [ok] m=0: split sheaf with any Higgs field gives 0 (two flags), the two families of nonsplit extensions give 0, whole chart 0
+  [ok] m=0: Milnor fibre at the origin, #{c (a.b) = 1} = q^0 - #{a.b = 0}, vanishes at q = 1
+  [ok] m=2: counts from the definition equal the closed forms at p = [3, 5, 7, 11]
+  [ok] m=2: split sheaf with any Higgs field gives 0 (two flags), the two families of nonsplit extensions give 2, whole chart 2
+  [ok] m=2: Milnor fibre at the origin, #{c (a.b) = 1} = q^4 - #{a.b = 0}, vanishes at q = 1
+
+4. Behrend weights of the Higgs charts
+  [ok] n=1: origin of the diagonal chart: f is homogeneous, Milnor fibre {f = 1} has (q^6 - N0) q^2 points, Euler number 0, weight 1
+  [ok] n=2: origin of the diagonal chart: f is homogeneous, Milnor fibre {f = 1} has (q^12 - N0) q^2 points, Euler number 0, weight 1
+  [ok] (0, Phi), Phi != 0: Hessian rank 4n for every Phi != 0 (p = 3, 5, 7) = codimension of the smooth critical locus; Morse-Bott, even rank, weight 1
+  [ok] normal_form.m2 (Macaulay2, exact): the normal form at a nonsplit point holds and the substitution has Jacobian (1+bt)^2
+  [ok] nonsplit point with Phi = 0: #{2 u ph - 2 v pl - 2 psi q_4 = 1} equals its closed form at p = 3, 5, 7 and vanishes at q = 1: weight 1
+  [ok] weights.m2 (Macaulay2, normal cone): Behrend function -1 = (-1)^5 at the origin of Crit psi*(y1 y4 - y2 y3)
+  [ok] weights.m2 (Macaulay2, normal cone): Behrend function -1 = (-1)^9 at the origin of the charge 2 diagonal chart
+        so every point over the strictly semistable locus has weight 1, as the stable points do.
+
+5. Assembly
+        charge 2:  stable 0  +  276 pairs * 0  +  24 * 5/4  =  30
+  [ok] charge 2: the rule gives 30, the known value
+  [ok] stable sheaves of class 2w: 176904 - 2*52326 - 4*324 = 70956
+        charge 4:  stable 70956  +  52326 pairs * 2  +  324 * 9/4  =  176337
+  [ok] charge 4: the rule gives 70956 + 104652 + 729 = 176337, the known value
+  [ok] same sum without the 1/4 per diagonal point is e(K3^[5]) = 176256
+  [ok] weights_charge4.m2: normal cone of the charge 4 Higgs chart on C^15 has components of dimension 9, 6, 7 with multiplicity 1, 2, 1; Behrend function -4 + 2*3 - 3 = -1 at I (x) C^2
+
+   The other reading of the weight: Behrend function (Euler obstruction) of the sheaf chart, no Higgs direction
+  [ok] weights.m2: Euler obstruction 2 for the rank 4 quadric cone and for the commuting pairs in sl_2
+        Euler obstruction 4 at the vertex of mu^-1(0) in sl_2^4: hand value (the Macaulay2 run of this number, weights_charge4.m2 eu, did not finish in 28 minutes)
+        charge 2: 24 * 3/2 = 36   (known 30)
+        charge 4: 70956 + 104652 + 324 * 5 = 177228   (known 176337)
+  [ok] sheaf-chart reading fails: 36 at charge 2 and 177228 at charge 4, off by 6 and 891, all from the diagonal stratum
+
+   Consequence for the SO(5) odd count at charge 5 (research/2026-12-17-charge5-odd)
+  [ok] Milnor fibre of z*(x+ . x-) on C^9: q^8 - (q^7 + q^4 - q^3) vanishes at q = 1, weight 1 at S (x) P
+  [ok] weights.m2 (1b): normal cone of Crit z*(x+ . x-) on C^9 gives Behrend function -1 = (-1)^9 at S (x) P
+  [ok] odd charge 5 with that weight set to 1: 132162 - 69 = 132093; the weight-1 column 129561 does not change
+        odd - even at charge 5: 2685 (rule columns, corrected), 1305 (weight 1); the bridge at shift 6 wants 6219 or 3147
+
+42 checks, 0 failed
+exit 0

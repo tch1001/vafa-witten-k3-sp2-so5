@@ -1,0 +1,17 @@
+ok   SU2/SO3 on K3: flux-refined law with the brute-force kernel, relative error 1.3e-14
+ok   SU2 partition function = 2^-12 tau^-12 * (sum of SO3 fluxes) at -1/tau, relative error 6.8e-15
+ok   SU2 on K3, twice the series (the unhalved convention of the repo and of Tanaka-Thomas): 1/4, 0, 30, 3200, 176337 at charges 0..4 (got ['1/4', '0', '30', '3200', '176337'])
+ok   E(F tau) = (sqrt2 tau)^12 E(tau): ratio 1.000000000000+4.1e-16i
+ok   h(F tau) h(tau) = 4096: ratio 1.000000000000
+ok   x(F tau) x(tau) = 64 with x = h^(1/2) = (eta(tau)/eta(2tau))^12
+ok   plain kernel, c = +2^-11: squares to the identity
+       plain kernel, c = +2^-11: Z_odd - Z_even goes to +1 times itself
+ok   twisted kernel, c = +2^-11: squares to the identity
+       twisted kernel, c = +2^-11: Z_odd + Z_even goes to +1 times itself
+ok   plain kernel, c = -2^-11: squares to the identity
+       plain kernel, c = -2^-11: Z_odd - Z_even goes to -1 times itself
+ok   twisted kernel, c = -2^-11: squares to the identity
+       twisted kernel, c = -2^-11: Z_odd + Z_even goes to -1 times itself
+
+failures: 0
+exit 0
