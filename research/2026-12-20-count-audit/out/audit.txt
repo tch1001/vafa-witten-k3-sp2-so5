@@ -1,0 +1,25 @@
+1. Charge 5 by two code lineages
+  [ok]   Dec 17 route (finite-field counts over S0 (x) P, Macaulay2 weights, hand strata): odd(5) = 129561
+  [ok]   Dec 17 route: even(5) = 128256
+  [ok]   Dec 18 route (strata.py / defects.py engines): the same 129561 and 128256
+
+2. Charge 6: one stratum lineage, cross-checked on its top part by the separate stable-growth engine
+  [ok]   Dec 18 route: odd(6) = 19087936, even(6) = 19032160
+  [ok]   stable-growth engine: symplectic-bundle strata at odd charge 6 = 9503344 = 4842352 + 4660992 (top + one defect), as the rule list has
+  [ok]   stable-growth engine: even charge 6 symplectic-bundle strata = 4841728 + 4663296
+   control: the same engine gives SU(2) 30, 3200, 176337 and ratio -> 1 at charges 10, 30 (missing_strata.txt Part E)
+  [ok]   SU(2) control present and passing in the engine run
+
+3. Turned round: what a c = 72 form with the relation's ratio requires
+   at c = 72 the form is forced to kappa/E (2026-12-20-fit-counts B): D = ['1/4', '3', '51/2', '166'] at charges 3..6
+   rule, weight 1   distance at charges 4, 5, 6: ['39', '2559/2', '55610']
+   Gieseker, full   distance at charges 4, 5, 6: ['-285', '104859/2', '-5098566']
+  [ok]   charge 4 already misses, so no correction at charges 5, 6 alone can rescue the relation
+   holding charge 4 fixed at the counts, no c = 72 form exists (it would need D(4) = 3); the fault is at charge 4 or below
+   charge 4 rule D(4) = 42: shared 276 orthogonal sums cancel; all of D(4) sits in the 24-point families:
+     odd: one defect on S0 (x) W, 24 x 3 = 72;  even: N (x) W 6 + self-extensions 24 = 30;  72 - 30 = 42
+  [ok]   the relation needs 72 - 30 replaced by 3: odd minus even per point 1/8, so the suspect strata are these two
+   charge 5 rule D(5) = 1305 by part: {'top (bundles)': -24, 'orthogonal sums and doubled, no defects': 597, 'defect strata': 732}
+  [ok]   parts sum to 1305; required 51/2
+
+failures: 0

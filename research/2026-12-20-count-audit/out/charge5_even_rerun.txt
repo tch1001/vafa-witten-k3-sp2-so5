@@ -1,0 +1,158 @@
+
+======================================================================================
+A. Which objects occur (Mukai vectors; even class, xi^2 = 4m)
+======================================================================================
+   m = 0:  splittings by charge {3: [], 4: [(0, 0)], 5: [(0, -1)]}
+           equality flags       {3: [], 4: [0], 5: []}   destabilising Lagrangian (b, l') {4: [], 5: [(0, 1)]}
+   [ok] charges 0..3: no splitting; charge 4: (8,8) only; charge 5: (8,12) only   [m = -3..3]
+   [ok] charge 5: 2b = a_5 has no solution (a_5 odd): no equality flag, nothing strictly semistable
+   [ok] charge 5: the only destabilising Lagrangian subsheaf is a c_2 = 8 bundle, with colength 1
+   [ok] charge 5: a point defect needs a double dual of charge 4; charges 0..3 carry no bundle
+   [ok] v_5 primitive (last entry odd), v_5^2 = 8, v_8^2 = 0, v_12^2 = 4, <v_8, v_12> = 2
+   [ok] no slope-stable orthogonal bundle at charge 5 (2k - 16 = -6 < -4); first possible at charge 6
+   [ok] tangent space at S+ _|_ S-:  2 + 6 + (2+2)/2 = 10;  at an incident pair:  2 + 6 + (3+3)/2 = 11
+   [ok] dimensions: symplectic moduli 6k-20 = 10 = v_5^2 + 2
+
+======================================================================================
+B. Local model at the deepest point, brute force over F_p (groupoid count, both forms)
+======================================================================================
+   [ok] O(P) has 2(p-1) and 2(p+1) points; 2 and 0 isotropic lines; p^2 self-adjoint traceless maps  [p = 3..13]
+
+B1. Charge 4 (method check): masses per point of M, both forms added
+   p= 3  pairs 8 (no flag)   non-split 4, flags 4   split 9/8, flags 3/2   diagonal F0-F1/2 = 19/8
+   p= 5  pairs 24 (no flag)   non-split 6, flags 6   split 25/24, flags 5/4   diagonal F0-F1/2 = 41/12
+   p= 7  pairs 48 (no flag)   non-split 8, flags 8   split 49/48, flags 7/6   diagonal F0-F1/2 = 71/16
+   p=11  pairs 120 (no flag)   non-split 12, flags 12   split 121/120, flags 11/10   diagonal F0-F1/2 = 155/24
+   p=13  pairs 168 (no flag)   non-split 14, flags 14   split 169/168, flags 13/12   diagonal F0-F1/2 = 209/28
+   [ok] pairs q^2-1 with no flag; non-split q+1 with one flag each; split q^2/(q^2-1) with flags q/(q-1)
+   [ok] diagonal F0 - F1/2 = (q+1)/2 + q/(2(q+1)) at every prime;  value at q = 1:  1 + 1/4 = 5/4
+
+B2. Charge 5: masses of the stable locus by stratum, both forms added
+   p= 3  total 1269   4  9  144  320  792
+   p= 5  total 20875   6  25  900  3744  16200
+   p= 7  total 142345   8  49  3136  19200  119952
+   p=11  total 1979197   12  121  17424  175680  1785960
+   p=13  total 5288179   14  169  33124  399840  4855032
+      defect on N(x)P, incident          1 L + 1   (value at L = 1: 2)
+      defect on N(x)P, open              1 L^2   (value at L = 1: 1)
+      defect on a non-split extension    1 L^4 + 2 L^3 + 1 L^2   (value at L = 1: 4)
+      defect on a pair N1 _|_ N2         1 L^5 + 1 L^4 - 1 L - 1   (value at L = 1: 0)
+      bundles                            1 L^6 + 1 L^4 - 2 L^2   (value at L = 1: 0)
+      chart total  1 L^6 + 1 L^5 + 3 L^4 + 2 L^3    compact core  1 L^4 + 2 L^3 + 2 L^2 + 1 L + 1
+   [ok] each stratum of the chart has the stated class at p = 3, 5, 7, 11, 13 (classes fitted at 3..7, then 11, 13)
+   [ok] chart total = L^6 + L^5 + 3L^4 + 2L^3, Euler number 7 = Euler number of the core
+   [ok] chart total is NOT the dual of its core, L^6 + L^5 + 2L^4 + 2L^3 + L^2: the chart is not rationally smooth
+   [ok] chart total - dual of core = (L+1) L^2 (L-1): the footprint of nodes of dimension 5 along the incident line
+   [ok] fibres agree with section C: P^2 = (L+1) + L^2;  P(T) x (P^3 - P^1);  (Sym^2 T - 0) x P^3
+
+B3. Charge 5: stabiliser orders, explicit group action (p = 3, 5)
+   p=3 hyp   bundles: {2: 1920, 4: 144}; defect on N(x)P, incident: {4: 8}; defect on N(x)P, open: {2: 24}; defect on a non-split extension: {2: 576}; defect on a pair N1 _|_ N2: {2: 576, 4: 64}
+   p=3 aniso bundles: {2: 1920, 4: 288}; defect on N(x)P, incident: {4: 16}; defect on N(x)P, open: {2: 24}; defect on a pair N1 _|_ N2: {2: 1152, 4: 128}
+   p=5 hyp   bundles: {2: 74880, 4: 2400}; defect on N(x)P, incident: {4: 24}; defect on N(x)P, open: {2: 120}; defect on a non-split extension: {2: 7200}; defect on a pair N1 _|_ N2: {2: 14400, 4: 576}
+   p=5 aniso bundles: {2: 74880, 4: 3600}; defect on N(x)P, incident: {4: 36}; defect on N(x)P, open: {2: 120}; defect on a pair N1 _|_ N2: {2: 21600, 4: 864}
+   [ok] every stable point has a finite stabiliser of order 2 or 4 (4 = mu_2 x mu_2 at split sheaves)
+   [ok] split bundles S+ _|_ S- in the chart: L^2 (L^2 - 1), codimension 2;  split defect sheaves: (L^2 - 1)(L + 1)
+
+B4. Singular points of the chart {kappa(x) + s m(y) = 0} (hyperbolic coordinates)
+   [ok] singular points = {x = 0, s = 0, m(y) = 0} only (p^2 in the chart), Hessian rank 6 of 8 at each: a node of dimension 5 times a smooth factor
+
+======================================================================================
+C. Strata of the moduli space as polynomials in L (virtual Poincare polynomials)
+======================================================================================
+   [ok] Euler numbers of K3^[n], n = 0..5: 1, 24, 324, 3200, 25650, 176256
+   [ok] each [K3^[n]] is palindromic of degree 2n
+   [ok] e: pairs 276, Sym^2 300, M_12 locally free 2048, not locally free 1152, incidence 1152
+
+C1. Charge 4 with the same bookkeeping
+   pairs 276 + 24 points of M x (1/2 * 2 + 1/4) = 306
+   [ok] charge 4, even class: 276 + 24 + 6 = 306
+
+C2. Charge 5: the Gieseker space M_v and its slope-stable part U
+   N locally free: P(Ext^1(Q,N)) = P^1 over M_8 x M_12^lf                   e = 98304
+   N** = N1 != Q: kernel of N1+Q -> k_p, unordered {N1,Q}, P^1 x P^1        e = 26496
+   N** = Q, double dual a non-split extension: P(T_M) x S x P^1 x A^1       e = 2304
+   N** = Q, double dual Q (x) C^2: one sheaf for each (Q, p)                e = 576
+   [ok] e(Sigma) = 98304 + 26496 + 2304 + 576 = 127680,  e(U) = 176256 - 127680 = 48576
+   [U] = 1 L^10 + 22 L^9 + 254 L^8 + 2046 L^7 + 12903 L^6 + 65758 L^5 - 32132 L^4 - 506 L^3 + 230 L^2
+
+C3. Charge 5: strata of the space of stable symplectic sheaves
+   slope-stable bundles U                                         e =  48576
+   S+ _|_ S-, both locally free: M_8 x M_12^lf                    e =  49152
+   defect on a pair N1 _|_ N2: P^3/(Z/2) over pairs x S           e =  26496
+   defect on a non-split extension: P(T_M) x S x (P^3 - P^1)      e =   2304
+   defect on N (x) C^2, open part: M x S x (P^2 - conic)          e =    576
+   defect on N (x) C^2, incident part N _|_ N' : M x S x P^1      e =   1152
+      of which split, one piece not locally free (mu_2 x mu_2)    e =  26496
+      of which generic one-point defects, class (L+1)^2 (L-1) x base e =      0
+   [ok] Euler numbers 48576, 49152, 26496 (= 26496 + 0), 2304, 576, 1152
+   [ok] the chart of section B has the same fibres: L+1, L^2, (L+1)(L^3+L^2), P^3 over pairs near the diagonal
+   [M_sp] = 1 L^10 + 23 L^9 + 301 L^8 + 2919 L^7 + 20589 L^6 + 81120 L^5 + 20104 L^4 + 2875 L^3 + 300 L^2 + 23 L + 1
+   [ok] number of objects (Euler number of the coarse space) = 128256
+   [ok] [M_sp] has degree 10, leading coefficient 1, all coefficients non-negative integers
+
+C4. Duality test
+   [M_sp] - mirror image        = 1 L^8 + 44 L^7 + 485 L^6 - 485 L^4 - 44 L^3 - 1 L^2
+   [incidence] * L^2 (L - 1)    = 1 L^8 + 44 L^7 + 485 L^6 - 485 L^4 - 44 L^3 - 1 L^2
+   [ok] [M_v] passes Poincare duality (smooth, compact)
+   [ok] [M_sp] fails Poincare duality
+   [ok] the failure is exactly [incidence] L^2 (L-1): nodes of dimension 5 along the 1152 locus, nothing else
+   [ok] after blowing up the node locus the class is palindromic (e = 134016)
+   variant: Sigma counted as the full incidence space (154752)      e =  154176   duality pattern broken
+   variant: defects on non-split extensions left out                e =  125952   duality pattern kept
+   variant: open part of the defects on N (x) C^2 left out          e =  127680   duality pattern broken
+   variant: incident part left out                                  e =  127104   duality pattern broken
+   variant: generic one-point defects left out                      e =  128256   duality pattern broken
+   variant: ordered pairs instead of unordered                      e =  154752   duality pattern broken
+   variant: S+ _|_ S- counted with all of M_12                      e =  155904   duality pattern broken
+   [ok] six of seven plausible bookkeeping mistakes break the duality pattern
+   [ok] the test is blind to one stratum, the defects on non-split extensions: its class L^2 (L+1)^2 [M][S] is itself palindromic; that stratum rests on the chart count of section B
+
+======================================================================================
+D. Weights
+======================================================================================
+   cone of 2 variables (dimension 1): complex link 2              Euler obstruction 2
+   cone of 3 variables (dimension 2): complex link 1 L - 1        Euler obstruction 0
+   cone of 4 variables (dimension 3): complex link 1 L^2 + 1 L    Euler obstruction 2
+   cone of 5 variables (dimension 4): complex link 1 L^3 - 1 L    Euler obstruction 0
+   cone of 6 variables (dimension 5): complex link 1 L^4 + 1 L^2  Euler obstruction 2
+   [ok] complex links counted at p = 3, 5 (7): Euler obstruction 2, 0, 2, 0, 2 for n = 2..6
+   [ok] n = 2 is the normal crossing {xy = 0}: weight 2, the repo value at odd charge 4
+   [ok] Milnor fibre {z kappa = 1} at charge 4: q^4 - q^3 - q^2 + q, Euler number 0 (weight +1, as in the 306 check)
+   [ok] Milnor fibre {z Q_6 = 1}: (q-1)(q^5 - q^2), Euler number 0: weight +1 if the node is read as a critical locus
+
+======================================================================================
+E. The number, and the duality bridge
+======================================================================================
+   a_even(5), rule weights (node counted twice)      = 129408
+   a_even(5), node counted once (= number of objects) = 128256
+   for comparison: bundles only 97728;  mu_2 x mu_2 points at 1/2: 89856;  slope-stable bundles only 48576;  M_v 176256
+   [ok] a_even(5) = 48576 + 49152 + 26496 + 2304 + 576 + 2*1152 = 129408  (128256 with the node counted once)
+   [ok] hand count of the shift-fit note: 124224 + three unweighted strata; now weights 1, 1, 2
+   [ok] bridge at shift 11/2 with X3 = 2400, even(4) = 306: 18105/2
+   shift 11/2: even(5) = 129408  needs X3 = 250311/4 (62577.75);  ratio to 18105/2: 14.30
+   shift 11/2: even(5) = 128256  needs X3 = 248007/4 (62001.75);  ratio to 18105/2: 14.17
+   shift 11/2: even(5) = 97728   needs X3 = 186951/4 (46737.75);  ratio to 18105/2: 10.80
+   shift 11/2: even(5) = 48576   needs X3 = 88647/4 (22161.75);  ratio to 18105/2: 5.37
+   [ok] 18105/2 is below even the Euler number 48576 of the slope-stable bundles alone
+   [ok] shift 11/2 would need X3 = 250311/4 (rule) or 248007/4 (node once), about 62 thousand, not 2400
+   [ok] integrality: at shift 11/2 an integer even(5) forces X3 = 1/4 mod 1/2, which 2400 is not
+
+   what the bridge says about even(5) at each shift (zero-flux and charge-3 data as in the repo):
+     s=9/2   no charge-4 input: 162915/2 (81457.5) | even(4)=306: inconsistent already | X3=2400: inconsistent already | X3=2400, even(4)=306: inconsistent already
+     s=19/4  no charge-4 input: 359785/8 (44973.1) | even(4)=306: inconsistent already | X3=2400: inconsistent already | X3=2400, even(4)=306: inconsistent already
+     s=5     no charge-4 input: free | even(4)=306: 25824 | X3=2400: 80667/4 (20166.8) | X3=2400, even(4)=306: inconsistent already
+     s=21/4  no charge-4 input: free | even(4)=306: 20760 | X3=2400: 2252735/256 (8799.7) | X3=2400, even(4)=306: inconsistent already
+     s=11/2  no charge-4 input: free | even(4)=306: free | X3=2400: free | X3=2400, even(4)=306: 18105/2 (9052.5)
+     s=23/4  no charge-4 input: free | even(4)=306: free | X3=2400: free | X3=2400, even(4)=306: 128403/8 (16050.4)
+     s=6     no charge-4 input: free | even(4)=306: free | X3=2400: free | X3=2400, even(4)=306: free
+     s=25/4  no charge-4 input: free | even(4)=306: free | X3=2400: free | X3=2400, even(4)=306: free
+   [ok] shift 9/2 predicts 162915/2, shift 11/2 predicts 18105/2 (solver agrees with the formula)
+   [ok] no shift below 6 predicts 129408 or 128256; the largest prediction is 162915/2
+   [ok] from shift 6 up even(5) is free: the count is an input there and tests nothing
+     s=6 with even(5)=129408 (and odd(4)=324): fits, 0 free, odd(5) = 131019, X4 = 32867079/8
+     s=6 with even(5)=128256 (and odd(4)=324): fits, 0 free, odd(5) = 129867, X4 = 32572167/8
+
+======================================================================================
+47 checks, 0 failed
+a_even(5) = 129408 under the rule (node counted twice), 128256 with the node counted once
+exit 0
