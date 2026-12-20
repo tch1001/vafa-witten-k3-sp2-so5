@@ -1,0 +1,20 @@
+1. Calibration: SU(4), zero flux, v = (4, 0, 4 - k), v^2 = 8k - 32
+  [ok]   SU(4) zero flux 1/16, 0, 0, 0, 63/2 at charges 0..4 (Vafa-Witten): ['1/16', '0', '0', '0', '63/2']
+   charge 4: 24 + 24/4 + 24/16 = 63/2: the doubled and quadrupled objects at the 24 points carry 1/4 and 1/16
+
+2. SO(6) flux sectors: v = (4, 2L, 2L^2 - c2 + 4), k = c2 - 3L^2/2, v^2 = 8k - 32
+   D = odd - even at charges 3..8: ['1/4', '-6', '81', '-800', '12825/2', '-44064']
+  [ok]   SO(6): leading term kappa = 1/4 at charge 3: the doubled rigid object, a polystable flux object with weight 1/4
+  [ok]   SO(6): D x prod (1 - (-q)^n)^24 = 1/4 exactly: the flux difference is a single eta quotient times kappa
+  [ok]   SO(6): first correction D(4) = -6 = -24 kappa: ratio 24 in size, the 24 points with kappa's weight
+
+3. SP2 by comparison
+  [ok]   SO(6), simply laced, S: tau -> -1/tau: the counts, with the same 1/4 weights, satisfy their relation (ratio 24)
+  [ok]   SP2, lacing 2, F: tau -> -1/(2 tau): the relation's eta quotient eta(tau)^12 eta(2tau)^12 has ratio 12
+  [ok]   the SO(6) pattern carried to SP2 gives D(4) = -24 kappa = -6, a multiple of 6 as every SP2 count is
+   SP2's Gieseker reading on the rule's strata gives exactly D(4) = -6 (model-reconciliation).
+   SO(6) and SP2 both have n = 4k - 15 and polystable flux objects weighted 1/4; what SP2 has that SO(6)
+   does not is the lacing-2 duality, whose eta quotient halves the first correction.
+   SO(6) pattern at charge 5: D(5) = 81 (SP2 relation wants 51/2; SP2 Gieseker full count 52455)
+
+failures: 0
