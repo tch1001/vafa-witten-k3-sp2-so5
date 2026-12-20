@@ -1,0 +1,15 @@
+1. Calibration: SU(2) charge 2 points (known 30 = 24 x 5/4)
+  [ok]   nu = +1 everywhere gives 24 x (1/2 - 1/4 + 1) = 30, the known value
+   other choices giving 30: [(-2, -1, 2), (-1, 1, 2)]
+  [ok]   one Behrend sign for the whole chart (as the doubled-rank2 note derived, nu = 1 on the fibre): only nu = +1 gives 30
+
+2. Calibration: SO(6), doubled object 1/4 per point
+  [ok]   nu = +1: D(4) = -24 x 1/4 = -6, the value its relation needs (2026-12-20-so6)
+
+3. SP2 families, every sign and Behrend choice with |nu| <= 2, with and without the det(O(2)) twist
+  [ok]   no choice gives odd - even = 1/8 per point (77 differences, all in (1/4)Z)
+  [ok]   every difference is a multiple of 1/4, so D(4) is a multiple of 6
+  [ok]   the calibrated convention (nu = +1) gives odd 3 and even 5/4 per point: 72 and 30, as recorded
+   so the two families are right as recorded, under the convention that passes SU(2) and SO(6)
+
+failures: 0
