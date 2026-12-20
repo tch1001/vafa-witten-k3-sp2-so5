@@ -1,0 +1,26 @@
+1. Nilpotent elements, brute force
+  [ok]   q = 3: sl2 has q^2 = 9 nilpotent elements (8 nonzero)
+  [ok]   q = 3: split so(2), form xy has 3 elements, only 0 is nilpotent
+  [ok]   q = 3: non-split so(2), form x^2 - n y^2 has 3 elements, only 0 is nilpotent
+  [ok]   q = 5: sl2 has q^2 = 25 nilpotent elements (24 nonzero)
+  [ok]   q = 5: split so(2), form xy has 5 elements, only 0 is nilpotent
+  [ok]   q = 5: non-split so(2), form x^2 - n y^2 has 5 elements, only 0 is nilpotent
+  [ok]   q = 7: sl2 has q^2 = 49 nilpotent elements (48 nonzero)
+  [ok]   q = 7: split so(2), form xy has 7 elements, only 0 is nilpotent
+  [ok]   q = 7: non-split so(2), form x^2 - n y^2 has 7 elements, only 0 is nilpotent
+
+2. SU(2) calibration: the nilpotent Higgs part is what makes 30 and 176337
+  [ok]   charge 2: 24 x (-1/4 + 1/2 + 1) = 30, known
+  [ok]   charge 4: closed points 324 x (-1/4 + 1/2) = 81 = 176337 - 176256, known
+  [ok]   without the nilpotent part: 18 and -81, both wrong; the K3 x C fixed loci matter in SU(2)
+
+3. SP2 at charge 4
+  [ok]   odd one-defect family on S0 (x) W: stabilisers finite (torus-fixed points of P^3 lie on the excluded lines), Higgs 0
+  [ok]   orthogonal sums S0 _|_ A1, N _|_ N': stabiliser mu2 x mu2, finite, Higgs 0
+  [ok]   N (x) W closed point and rigid S0 (x) W: stabiliser O(2), Lie algebra so(2): only phi = 0 is nilpotent (part 1)
+   so the nonzero-nilpotent-Higgs fixed loci add 0 to both 24-point families: 72 and 30 stand, D(4) = 42,
+   and they cannot supply 1/8 per point.  Charge 3: kappa (rigid S0 (x) W, O(2)) is unchanged at 1/4,
+   so the bridge formula still gives 119/4 with the rule's inputs; nothing new at charge 3.
+  [ok]   D(4) unchanged and still a multiple of 6
+
+failures: 0
