@@ -1,0 +1,9 @@
+SU(2)        dims at charges 0..4: [-12, -4, 4, 12, 20]; first charge with dim >= 0: 2
+             recorded zero-flux counts at 0..4: 1/4, 0, 30, 3200, 176337
+SU(4)        dims at charges 0..4: [-60, -44, -28, -12, 4]; first charge with dim >= 0: 4
+SP2 = Sp(2)  dims at charges 0..4: [-40, -28, -16, -4, 8]; first charge with dim >= 0: 4
+             recorded zero-flux counts at 0..4: 5/32, 0, 15/2, 2400, -
+  [ok]   SU(2) charge 2: 4 real dimensions, the Mukai vector (2,0,0) with v^2 = 0 gives a K3: matches
+  [ok]   SP2: charges 0 to 3 lie below the gap, so 5/32, 0, 15/2, 2400 are all strictly semistable weightings
+
+failures: 0
