@@ -1,0 +1,22 @@
+1. Calibration: SU(2), H = Z_0 - Z_e = (1/4) eta(2tau)^-24 (known 1/4, 0, 6, 0, 81 at charges 0..4)
+  [ok]   the 1-dimensional space at the SU(2) shift fits charge 0 and predicts 0, 6, 0, 81: all known values
+
+2. SP2 odd minus even, the c = 72 space with the F-symmetry: u^j/E, j = -3..3, c_j = 2^(-12 j) c_(-j)
+   the counts vanish below charge 3, which kills j < 0, and the symmetry then kills j > 0: dimension 1, kappa/E
+  [ok]   rule, weight 1   1 coefficient (kappa) fitted at charge 3; prediction D(4) = 3 against 42; 4 charges tested, all fail
+  [ok]   rule, weight 2   1 coefficient (kappa) fitted at charge 3; prediction D(4) = 3 against 90; 2 charges tested, all fail
+  [ok]   Gieseker, full   1 coefficient (kappa) fitted at charge 3; prediction D(4) = 3 against -282; 3 charges tested, all fail
+  [ok]   slope            1 coefficient (kappa) fitted at charge 3; prediction D(4) = 3 against 18; 1 charges tested, all fail
+
+3. Without the F-symmetry (two functions; it breaks c = 72 on the SO5 side): u^j/E, j = 0..3, 4 coefficients
+  [ok]   rule, weight 1   fitted to charges 3..6, predicts D(7) = 12689949/4 against the count 1569225/2
+   rule, weight 2   3 counted charges for 4 coefficients: nothing left to test
+   Gieseker, full   4 counted charges for 4 coefficients: nothing left to test
+   slope            2 counted charges for 4 coefficients: nothing left to test
+
+4. Zero flux at c = 72 (the Dec 16 exact linear problem: X_0, X_1, X_2 free, X_3 predicted)
+  [ok]   rule      3 coefficients fitted at charges 0..2 (+ kappa): X_3 = 119/4 against the count 2400
+  [ok]   Gieseker  3 coefficients fitted at charges 0..2 (+ kappa): X_3 = 479/4 against the count 0
+  [ok]   slope     3 coefficients fitted at charges 0..2 (+ kappa): X_3 = -3049/4 against the count 5561
+
+failures: 0
