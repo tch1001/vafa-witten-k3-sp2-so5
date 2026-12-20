@@ -1,0 +1,21 @@
+  [ok]   odd 4 (1,): 24 configurations x 3
+  [ok]   odd 5 (): 276 configurations x 1/4
+  [ok]   odd 5 (2,): 24 configurations x 27/2
+  [ok]   odd 5 (1, 1): 276 configurations x 12
+  [ok]   odd 6 (1,): 6624 configurations x 3
+  [ok]   odd 6 (3,): 24 configurations x 50
+  [ok]   odd 6 (2, 1): 552 configurations x 62
+  [ok]   odd 6 (1, 1, 1): 2024 configurations x 64
+  [ok]   even 4 (): 24 configurations x 1/4
+  [ok]   even 5 (1,): 576 configurations x 3
+  [ok]   even 6 (): 2048 configurations x 1/4
+  [ok]   even 6 (2,): 576 configurations x 27/2
+  [ok]   even 6 (1, 1): 6624 configurations x 12
+   reading: odd ['300', '128337', '18993984']  even ['306', '127104', '19002784']
+   D(4..6) = ['-6', '1233', '-8800']
+  [ok]   charge 4 reproduces the reading's -6 (model-reconciliation)
+  [ok]   charge 5: D = 1233 against the SO(6)-shaped prediction 81
+  [ok]   charge 6: D = -8800 against the prediction -800
+  [ok]   control: the SO(6) form gives 1/4, -6, 81, -800
+
+failures: 0
