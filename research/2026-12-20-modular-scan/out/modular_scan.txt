@@ -1,0 +1,204 @@
+0. Checks of the building blocks
+  [ok]   u = (eta(2t)/eta(t))^24 = q + 24 q^2 + 300 q^3 + ...
+  [ok]   h + 16 = eta(2t)^24/(eta(t)^8 eta(4t)^16) to 30 terms, so h = -16 at the cusp 1/2 (its only zero)
+  [ok]   u(-1/(2t)) = 2^-12 / u(t), numerically at t = 0.13 + 0.71i
+  [ok]   E_w = (eta(t) eta(2t))^12: E_w|W_2 = i^-12 E_w numerically
+  [ok]   E_w = (eta(t) eta(2t))^13: E_w|W_2 = i^-13 E_w numerically
+
+1. Calibration of the scan: SU(2), H on Gamma_0(2), charges 0..7 (1/4, 0, 6, 0, 81, 0, 800, 0)
+  [ok]   the true SU(2) form (shift 2, weight -12) fits with 2 free and 6 charges tested
+   all (shift, weight) that fit SU(2) with at least one charge tested: s=2 w=12 (free 2, tested 6)
+
+2. Gamma_0(4) at c = 72, weight -12, E = eta(t)^12 eta(2t)^12, R in h, 1/h, 1/(h+16)
+   pulled back from Gamma_0(2)  rule, weight 1  free 13, counted charges 8, rank 8: refused, nothing left to test
+  [ok]   pulled back from Gamma_0(2), rule, weight 1: no test possible
+   pulled back from Gamma_0(2)  rule, weight 2  free 13, counted charges 6, rank 6: refused, nothing left to test
+  [ok]   pulled back from Gamma_0(2), rule, weight 2: no test possible
+   pulled back from Gamma_0(2)  Gieseker, full  free 13, counted charges 7, rank 7: refused, nothing left to test
+  [ok]   pulled back from Gamma_0(2), Gieseker, full: no test possible
+   pulled back from Gamma_0(2)  slope           free 13, counted charges 5, rank 5: refused, nothing left to test
+  [ok]   pulled back from Gamma_0(2), slope: no test possible
+   strict, own cusp parameter   rule, weight 1  free  8, counted charges 8, rank 8: refused, nothing left to test
+  [ok]   strict, own cusp parameter, rule, weight 1: no test possible
+   strict, own cusp parameter   rule, weight 2  free  8, counted charges 6, rank 6: refused, nothing left to test
+  [ok]   strict, own cusp parameter, rule, weight 2: no test possible
+   strict, own cusp parameter   Gieseker, full  free  8, counted charges 7, rank 7: refused, nothing left to test
+  [ok]   strict, own cusp parameter, Gieseker, full: no test possible
+   strict, own cusp parameter   slope           free  8, counted charges 5, rank 5: refused, nothing left to test
+  [ok]   strict, own cusp parameter, slope: no test possible
+  [ok]   with the F-symmetry a Gamma_0(4) form is Gamma_0(2)-invariant (by hand), so the space is the c = 72 one: kappa/E
+
+3. Gamma_0(2) scan, SP2 odd minus even, c = 48..120 in steps of 8, weights -10..-14 in half steps
+   reading          c      weight F    free  tested  outcome
+   rule, weight 1   48     -10    no   4     4       fails
+   rule, weight 2   48     -10    no   4     2       fails
+   Gieseker, full   48     -10    no   4     3       fails
+   slope            48     -10    no   4     1       fails
+   rule, weight 1   48     -21/2  no   4     4       fails
+   rule, weight 2   48     -21/2  no   4     2       fails
+   Gieseker, full   48     -21/2  no   4     3       fails
+   slope            48     -21/2  no   4     1       fails
+   rule, weight 1   48     -11    no   4     4       fails
+   rule, weight 2   48     -11    no   4     2       fails
+   Gieseker, full   48     -11    no   4     3       fails
+   slope            48     -11    no   4     1       fails
+   rule, weight 1   48     -23/2  no   4     4       fails
+   rule, weight 2   48     -23/2  no   4     2       fails
+   Gieseker, full   48     -23/2  no   4     3       fails
+   slope            48     -23/2  no   4     1       fails
+   rule, weight 1   48     -12    no   4     4       fails
+   rule, weight 2   48     -12    no   4     2       fails
+   Gieseker, full   48     -12    no   4     3       fails
+   slope            48     -12    no   4     1       fails
+   rule, weight 1   56     -10    no   5     3       fails
+   rule, weight 2   56     -10    no   5     1       fails
+   Gieseker, full   56     -10    no   5     2       fails
+   rule, weight 1   56     -21/2  no   5     3       fails
+   rule, weight 2   56     -21/2  no   5     1       fails
+   Gieseker, full   56     -21/2  no   5     2       fails
+   rule, weight 1   56     -11    no   5     3       fails
+   rule, weight 2   56     -11    no   5     1       fails
+   Gieseker, full   56     -11    no   5     2       fails
+   rule, weight 1   56     -23/2  no   5     3       fails
+   rule, weight 2   56     -23/2  no   5     1       fails
+   Gieseker, full   56     -23/2  no   5     2       fails
+   rule, weight 1   56     -12    no   5     3       fails
+   rule, weight 2   56     -12    no   5     1       fails
+   Gieseker, full   56     -12    no   5     2       fails
+   rule, weight 1   56     -12    +1   3     5       fails
+   rule, weight 2   56     -12    +1   3     3       fails
+   Gieseker, full   56     -12    +1   3     4       fails
+   slope            56     -12    +1   3     2       fails
+   rule, weight 1   56     -12    -1   3     5       fails
+   rule, weight 2   56     -12    -1   3     3       fails
+   Gieseker, full   56     -12    -1   3     4       fails
+   slope            56     -12    -1   3     2       fails
+   rule, weight 1   56     -25/2  no   4     4       fails
+   rule, weight 2   56     -25/2  no   4     2       fails
+   Gieseker, full   56     -25/2  no   4     3       fails
+   slope            56     -25/2  no   4     1       fails
+   rule, weight 1   56     -13    no   4     4       fails
+   rule, weight 2   56     -13    no   4     2       fails
+   Gieseker, full   56     -13    no   4     3       fails
+   slope            56     -13    no   4     1       fails
+   rule, weight 1   56     -27/2  no   4     4       fails
+   rule, weight 2   56     -27/2  no   4     2       fails
+   Gieseker, full   56     -27/2  no   4     3       fails
+   slope            56     -27/2  no   4     1       fails
+   rule, weight 1   56     -14    no   4     4       fails
+   rule, weight 2   56     -14    no   4     2       fails
+   Gieseker, full   56     -14    no   4     3       fails
+   slope            56     -14    no   4     1       fails
+   rule, weight 1   64     -10    no   6     2       fails
+   Gieseker, full   64     -10    no   6     1       fails
+   rule, weight 1   64     -21/2  no   6     2       fails
+   Gieseker, full   64     -21/2  no   6     1       fails
+   rule, weight 1   64     -11    no   6     2       fails
+   Gieseker, full   64     -11    no   6     1       fails
+   rule, weight 1   64     -23/2  no   6     2       fails
+   Gieseker, full   64     -23/2  no   6     1       fails
+   rule, weight 1   64     -12    no   6     2       fails
+   Gieseker, full   64     -12    no   6     1       fails
+   rule, weight 1   64     -25/2  no   5     3       fails
+   rule, weight 2   64     -25/2  no   5     1       fails
+   Gieseker, full   64     -25/2  no   5     2       fails
+   rule, weight 1   64     -13    no   5     3       fails
+   rule, weight 2   64     -13    no   5     1       fails
+   Gieseker, full   64     -13    no   5     2       fails
+   rule, weight 1   64     -27/2  no   5     3       fails
+   rule, weight 2   64     -27/2  no   5     1       fails
+   Gieseker, full   64     -27/2  no   5     2       fails
+   rule, weight 1   64     -14    no   5     3       fails
+   rule, weight 2   64     -14    no   5     1       fails
+   Gieseker, full   64     -14    no   5     2       fails
+   rule, weight 1   72     -10    no   7     1       fails
+   rule, weight 1   72     -21/2  no   7     1       fails
+   rule, weight 1   72     -11    no   7     1       fails
+   rule, weight 1   72     -23/2  no   7     1       fails
+   rule, weight 1   72     -12    no   7     1       fails
+   rule, weight 1   72     -12    +1   4     4       fails
+   rule, weight 2   72     -12    +1   4     2       fails
+   Gieseker, full   72     -12    +1   4     3       fails
+   slope            72     -12    +1   4     1       fails
+   rule, weight 1   72     -12    -1   4     4       fails
+   rule, weight 2   72     -12    -1   4     2       fails
+   Gieseker, full   72     -12    -1   4     3       fails
+   slope            72     -12    -1   4     1       fails
+   rule, weight 1   72     -25/2  no   6     2       fails
+   Gieseker, full   72     -25/2  no   6     1       fails
+   rule, weight 1   72     -13    no   6     2       fails
+   Gieseker, full   72     -13    no   6     1       fails
+   rule, weight 1   72     -27/2  no   6     2       fails
+   Gieseker, full   72     -27/2  no   6     1       fails
+   rule, weight 1   72     -14    no   6     2       fails
+   Gieseker, full   72     -14    no   6     1       fails
+   rule, weight 1   80     -10    no   8     0       refused
+   rule, weight 1   80     -21/2  no   8     0       refused
+   rule, weight 1   80     -11    no   8     0       refused
+   rule, weight 1   80     -23/2  no   8     0       refused
+   rule, weight 1   80     -12    no   8     0       refused
+   rule, weight 1   80     -25/2  no   7     1       fails
+   rule, weight 1   80     -13    no   7     1       fails
+   rule, weight 1   80     -27/2  no   7     1       fails
+   rule, weight 1   80     -14    no   7     1       fails
+   rule, weight 1   88     -10    no   9     0       refused
+   rule, weight 1   88     -21/2  no   9     0       refused
+   rule, weight 1   88     -11    no   9     0       refused
+   rule, weight 1   88     -23/2  no   9     0       refused
+   rule, weight 1   88     -12    no   9     0       refused
+   rule, weight 1   88     -12    +1   5     3       fails
+   rule, weight 2   88     -12    +1   5     1       fails
+   Gieseker, full   88     -12    +1   5     2       fails
+   rule, weight 1   88     -12    -1   5     3       fails
+   rule, weight 2   88     -12    -1   5     1       fails
+   Gieseker, full   88     -12    -1   5     2       fails
+   rule, weight 1   88     -25/2  no   8     0       refused
+   rule, weight 1   88     -13    no   8     0       refused
+   rule, weight 1   88     -27/2  no   8     0       refused
+   rule, weight 1   88     -14    no   8     0       refused
+   rule, weight 1   96     -10    no   10    0       refused
+   rule, weight 1   96     -21/2  no   10    0       refused
+   rule, weight 1   96     -11    no   10    0       refused
+   rule, weight 1   96     -23/2  no   10    0       refused
+   rule, weight 1   96     -12    no   10    0       refused
+   rule, weight 1   96     -25/2  no   9     0       refused
+   rule, weight 1   96     -13    no   9     0       refused
+   rule, weight 1   96     -27/2  no   9     0       refused
+   rule, weight 1   96     -14    no   9     0       refused
+   rule, weight 1   104    -10    no   11    0       refused
+   rule, weight 1   104    -21/2  no   11    0       refused
+   rule, weight 1   104    -11    no   11    0       refused
+   rule, weight 1   104    -23/2  no   11    0       refused
+   rule, weight 1   104    -12    no   11    0       refused
+   rule, weight 1   104    -12    +1   6     2       fails
+   Gieseker, full   104    -12    +1   6     1       fails
+   rule, weight 1   104    -12    -1   6     2       fails
+   Gieseker, full   104    -12    -1   6     1       fails
+   rule, weight 1   104    -25/2  no   10    0       refused
+   rule, weight 1   104    -13    no   10    0       refused
+   rule, weight 1   104    -27/2  no   10    0       refused
+   rule, weight 1   104    -14    no   10    0       refused
+   rule, weight 1   112    -10    no   12    0       refused
+   rule, weight 1   112    -21/2  no   12    0       refused
+   rule, weight 1   112    -11    no   12    0       refused
+   rule, weight 1   112    -23/2  no   12    0       refused
+   rule, weight 1   112    -12    no   12    0       refused
+   rule, weight 1   112    -25/2  no   11    0       refused
+   rule, weight 1   112    -13    no   11    0       refused
+   rule, weight 1   112    -27/2  no   11    0       refused
+   rule, weight 1   112    -14    no   11    0       refused
+   rule, weight 1   120    -10    no   13    0       refused
+   rule, weight 1   120    -21/2  no   13    0       refused
+   rule, weight 1   120    -11    no   13    0       refused
+   rule, weight 1   120    -23/2  no   13    0       refused
+   rule, weight 1   120    -12    no   13    0       refused
+   rule, weight 1   120    -12    +1   7     1       fails
+   rule, weight 1   120    -12    -1   7     1       fails
+   rule, weight 1   120    -25/2  no   12    0       refused
+   rule, weight 1   120    -13    no   12    0       refused
+   rule, weight 1   120    -27/2  no   12    0       refused
+   rule, weight 1   120    -14    no   12    0       refused
+   fits with at least one charge tested: 0; with at least two: 0
+  [ok]   no form in the scan fits any reading with two or more charges tested
+
+failures: 0
