@@ -1,0 +1,24 @@
+1. SU(2)/SO(3) calibration: the ratio next/leading in the relation and in the counts
+  [ok]   SO(3) class difference: 1, -24, 324 ... (|coefficients| 1, 24, 324)
+  [ok]   SU(2): relation needs next = 24 kappa = 24; counting lattice 24Z: ratio fits
+  [ok]   SU(2) zero flux: H = (1/4) eta(2tau)^-24 has next/leading = 24 again (1/4 -> 6 = 24/4; known 30 = 24 + 6)
+
+2. SP2: the ratio D(4)/kappa
+  [ok]   1/E = 1 + 12 q + 102 q^2 + 664 q^3 + ...: the relation needs D(4)/kappa = 12
+  [ok]   counts: D(4) in 6Z and kappa = 1/4, so D(4)/kappa lies in 24Z
+  [ok]   the relation's 12 is not in 24Z: fails, whatever kappa's normalisation
+  [ok]   uniform factor 2 (centre mu2 of Sp(4) rigidified (SO5 sees PSp4): every weight x 2): kappa -> 1/2, lattice -> 12Z, ratio still 24Z
+  [ok]   uniform factor 1/2 (one more factor 1/|Z| on every object): kappa -> 1/8, lattice -> 3Z, ratio still 24Z
+  [ok]   uniform factor 1/2048 (flux-sum factor 2^-11 of the duality): kappa -> 1/8192, lattice -> 3/1024Z, ratio still 24Z
+  [ok]   uniform factor -1 (overall orientation sign): kappa -> -1/4, lattice -> 6Z, ratio still 24Z
+  [ok]   the det(O(2)) twist flips kappa to -1/4 and keeps quarter weights at the points: ratio still in 24Z
+
+3. What a correction would have to do (non-uniform: the rigid object against the points)
+  [ok]   D(4) = 6 with kappa = 1/2: the rigid object weighs 1/2 (like a mu2 point) while the points keep quarter weights
+   kappa = 1/2 predicts D = ['1/2', '6', '51', '332'] at charges 3..6
+  [ok]   D(5) = 51 lies in the charge-5 counting lattice 3Z
+  [ok]   charge 3 with kappa = 1/2 and the rule's X_0..X_2: 1143/4
+  [ok]   and with X_1 = X_2 = 0: 1503/4
+  [ok]   kappa = 1/2 is [BO(2)] doubled: the O(2) of S0 (x) W counted as its component group mu2 = O(2)/SO(2)
+
+failures: 0
