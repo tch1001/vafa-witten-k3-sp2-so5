@@ -144,3 +144,10 @@ assert add((1,T['odd']),(-1,T['even'])) == shift([F(x,4) for x in M],3)
 assert mul(J,Lsign) == M
 print("Both identities hold through charge",N)
 print("Reproduced the previous self-dual engine through 24 and symplectic data through 10.")
+
+# Independent ordinary rank-two check, derived in rank-two.md.
+gstable = 176904 - 2*comb(324,2) - 4*324
+singular = -comb(24,4) + 24*23*2 + 24*2
+assert gstable == 70956 and singular == -9474
+assert gstable-singular == Lfull[5]-U[4] == 80430
+print("Stable SU(2) bundles at charge 4:", gstable-singular)

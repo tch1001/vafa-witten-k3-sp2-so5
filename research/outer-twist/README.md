@@ -2,6 +2,8 @@
 
 **The twist alone has not selected either number.** The temporal and spatial calculations in a specific free model both give a constant relative flux difference $1/4$. The first correction of 12 comes from a symmetric four-dimensional gravitational normalization. Restoring an ordinary free tensor gives 24 in one torus orientation and 0 in the other. The geometric prescription previously audited here actually gives 168. Changing a common normalization cannot reconcile that prescription with either of the new relative vectors.
 
+**Follow-up.** The [local chart study](../interacting/README.md) tests a different rule for singular objects and obtains four matching nonzero-flux ratios under its assumptions.
+
 ## What is being compared
 
 For one odd and one nonzero even flux class on K3 write $D=Z_o-Z_e$. Factor out the leading monomial to write $D=q^{3-s}(D_3+D_4q+\cdots)$. The question concerns $D_4/D_3$. Throughout, $q=e^{2\pi i\tau}$ in instanton units.

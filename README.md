@@ -4,6 +4,10 @@ This research project asks whether independently counted Vafa–Witten invariant
 
 **Research in progress.** The geometric arguments are drafts for review. The physical partition functions and S-duality for this pair remain open in this project. The calculations explore how the choice of singular configurations and their weights affects the proposed test.
 
+**[New results on singular configurations and the spatial twist](research/interacting/README.md)**
+
+A conditional local model using shifted point objects and nilpotent Higgs fields matches four coefficients of the spatial nonzero-flux ratio. The earlier torsion-free sheaf rule misses at the second coefficient. The new model has an unresolved zero-flux rank-one calibration and does not determine the physical gravitational normalization.
+
 **[Six-dimensional outer twist and the 12 versus 24 question](research/outer-twist/README.md)**
 
 The signed free model gives a constant relative odd-minus-even difference. The symmetric four-dimensional normalization then gives the first ratio 12. The interacting normalization remains open. A ratio of flux series eliminates every common scalar and still disagrees with the geometric rule at charge five. The new note includes direct calculations in both torus orientations and separate tests of the modular assumptions.
@@ -39,7 +43,7 @@ The other files in `outputs/` include earlier calculations and superseded propos
 From the repository root run the following commands with Python 3.9 or later. The checks use the standard library. Leave Python assertions enabled.
 
 ```sh
-python3 -I research/outer-twist/check_all.py
+python3 -I research/interacting/check_all.py
 python3 outputs/su2-joyce-song-audit.py
 python3 outputs/sp2-so5-first-test.py
 python3 outputs/k3-model-test.py

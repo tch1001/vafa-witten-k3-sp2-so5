@@ -18,3 +18,4 @@ odd bundle coefficients k=3..8
   old rule minus it 0 24 1212 67776 1964412
 Both identities hold through charge 64
 Reproduced the previous self-dual engine through 24 and symplectic data through 10.
+Stable SU(2) bundles at charge 4: 80430
