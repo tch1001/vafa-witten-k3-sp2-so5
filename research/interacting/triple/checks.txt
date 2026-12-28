@@ -1,0 +1,19 @@
+Finite hull at a triple point, zero and nilpotent Higgs: 15/4 1/2
+g = 0 zero, nilpotent, total, excess: 135/16 3/8 141/16 31/4
+g = 1 zero, nilpotent, total, excess: 195/16 7/8 209/16 31/4
+g = 2 zero, nilpotent, total, excess: 255/16 11/8 277/16 31/4
+g = 3 zero, nilpotent, total, excess: 315/16 15/8 345/16 31/4
+Flag incidence and bilinear equation checks passed.
+Include nonzero nilpotent: False
+  odd 3..6: 1/4 306 211299/2 10579387
+  even 3..7: 0 306 105648 10579396 532274616
+  D 3..6: 1/4 0 3/2 -9
+  ratio q..q^4: 1224 422592 42310240 2126606976
+  difference in fourth coefficient: 28800
+Include nonzero nilpotent: True
+  odd 3..6: 1/4 306 211299/2 10579396
+  even 3..7: 0 306 105648 10579396 532278432
+  D 3..6: 1/4 0 3/2 0
+  ratio q..q^4: 1224 422592 42310240 2126578176
+  difference in fourth coefficient: 0
+All checks passed.
