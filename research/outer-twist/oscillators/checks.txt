@@ -1,0 +1,6 @@
+Relative central charges (72,36), twisted oscillator h_L=3/2
+q^3 O_time = q^3 O_space(2 tau) = [1, 24, 348, 3776, 33750]
+q^(3/2) / E = [1, 12, 102, 664, 3705]
+Signed RR zero-mode trace magnitude times noncompact parity integral = 1/2
+q eta^24 Z_SU(2),0 = ['1/4', '-6', '93', '2112']
+All exact series identities checked through q^18 after removing leading powers.

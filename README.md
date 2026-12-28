@@ -4,6 +4,10 @@ This research project asks whether independently counted Vafa–Witten invariant
 
 **Research in progress.** The geometric arguments are drafts for review. The physical partition functions and S-duality for this pair remain open in this project. The calculations explore how the choice of singular configurations and their weights affects the proposed test.
 
+**[Six-dimensional outer twist and the 12 versus 24 question](research/outer-twist/README.md)**
+
+The signed free model gives a constant relative odd-minus-even difference. The symmetric four-dimensional normalization then gives the first ratio 12. The interacting normalization remains open. A ratio of flux series eliminates every common scalar and still disagrees with the geometric rule at charge five. The new note includes direct calculations in both torus orientations and separate tests of the modular assumptions.
+
 [Read the main research note](work/k3-main.md) · [Download the offline report and checks](outputs/k3-counting-test.zip?raw=true)
 
 For the typeset version, extract the ZIP and open `k3-model-test.html` in a browser. The four linked reports work offline.
@@ -28,13 +32,14 @@ Under [Wu’s symmetric normalization](https://arxiv.org/pdf/0802.2047#page=8), 
 | [Self-dual complexes](work/bu-charge-investigation.md) | What happens at charge one in the alternative framework of [Bu, section 6.5](https://arxiv.org/html/2503.20667v1#S6.SS5)? |
 | [Earlier SU(2) audit](outputs/su2-reproduction-and-sp2-audit.html) | How is the coefficient 30 recovered from Joyce–Song pairs? |
 
-The other files in `outputs/` include earlier calculations and superseded proposals retained for traceability. Start with the current main note for the status of each claim.
+The other files in `outputs/` include earlier calculations and superseded proposals retained for traceability. See the [outer-twist note](research/outer-twist/README.md) for the more recent duality tests.
 
 ## Reproduce the checks
 
 From the repository root run the following commands with Python 3.9 or later. The checks use the standard library. Leave Python assertions enabled.
 
 ```sh
+python3 -I research/outer-twist/check_all.py
 python3 outputs/su2-joyce-song-audit.py
 python3 outputs/sp2-so5-first-test.py
 python3 outputs/k3-model-test.py
