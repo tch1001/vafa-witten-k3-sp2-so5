@@ -1,0 +1,30 @@
+SU(2), k=0..4: 1/4, 0, 30, 3200, 176337
+A1 without the extra 2-cycle sign, k=2: -18
+Spatial d, temporal a, weight after summing rotations
+((1, 1), (1, 1), (1, 1), (1, 1)) 1/192
+((1, 1), (1, 3)) 1/6
+((1, 1), (1, 1), (2, 1)) -1/8
+((1, 1), (3, 1)) 1/2
+((2, 1), (2, 1)) 1/4
+((4, 1),) -1
+Temporal relative 0, k=0..6: 11/64, -3/8, 261/16, -143, 383433/32, -618831/2, 135528925/8
+Temporal relative even, k=3..6: 0, 168, 77760, 8832224
+Spatial 0 from class 1 k=0..5: 0, 0, 0, 0, 0, 0
+Spatial 0 from class 2 k=0..5: 0, 0, 0, 0, 6, 144
+Spatial 0 from class 2+2 k=0..5: 5/32, -9/4, 363/8, -282, 38631/16, -12909
+Spatial 0 from class 3 k=0..5: 0, 0, 0, 0, 300, 105504
+Spatial 0 from class 4 k=0..5: 0, 0, 6, -656, 26232, -602112
+Spatial relative 0, k=0..6: 5/32, -9/4, 411/8, -938, 463239/16, -509373, 82818211/4
+Spatial relative even, k=3..6: 0, 306, 105648, 10577560
+Temporal 0 times G, k=0..6: 11/64, 15/4, 63, 677, 136353/8, 9405/2, 13476668
+Spatial 0 times G(2 tau), k=0..6: 5/32, -9/4, 441/8, -992, 483777/16, -532614, 85666227/4
+D / kappa relative k=3..7: 1, 0, 0, 0, 0
+D / kappa time negative k=3..7: 1, -24, 276, -2048, 11202
+D / kappa space negative k=3..7: 1, 24, 300, 2624, 18126
+D / kappa time positive k=3..7: 1, 24, 324, 3200, 25650
+D / kappa space positive k=3..7: 1, 0, 24, 0, 324
+D / kappa symmetric k=3..7: 1, 12, 102, 664, 3705
+Twisted ground traces for v = 0 : 4194304, -2048, 4194304, 1, -2048
+Twisted ground traces for v = 1 : 4194304, -2048, 0, 1, 0
+Twisted ground traces for v = 3 : 4194304, -2048, 0, 1, 0
+All series comparisons passed through q^16.

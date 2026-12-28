@@ -16,7 +16,7 @@ $$
  \qquad P_2^-=\frac{h(\tau/2)-h((\tau+1)/2)}2.
 $$
 
-Here are the model rules used to obtain the trace. They make the result reproducible without fitting any $Sp(2)$ coefficient.
+The [microscopic calculation](../microscopic/README.md) gives the following model rules for the trace. They make the result reproducible without fitting any $Sp(2)$ coefficient.
 
 * Use four copies with the negative lift of the outer action, average over commuting permutations, and divide out the diagonal copy. A connected orbit has $a$ spatial cycles of length $d$ sewn in time and return translation $b\bmod d$. Its automorphism factor is $1/(ad)$. Retain odd $a$ only. An even $a$ leaves invariant right fermion zero modes in this prescription.
 * On each surviving orbit take the left determinant $h((a\tau+b)/d)$ and the right and noncompact zero-mode factor $1/2$. Remove the common copy by $2/h$. Use the sign $(-1)^{d-1}$ on a joined cycle. One way to implement the sign is the mixed cocycle $c((g,i),(s,j))=\operatorname{sgn}(g)^j$ on $S_4\times\mathbb Z_2$. The choice extends the two-sheet calibration by a rank-compatible character. The existence of a cocycle alone does not select a physical lift.
@@ -94,7 +94,7 @@ Allow a weight $-12$ factor proportional to $\eta(\tau)^{-p}\eta(2\tau)^{p-24}$ 
 | 12 | $9/2$ | 12 | $-1789/4$ |
 | 24 | 4 | 24 | $66$ |
 
-The last column uses the spatial vector with the stated exponent on that chart. Its partner uses $24-p$. The symmetric choice gives $1029/8$ for the temporal zero-sector charge 3. All are **model values**. The earlier $119/4$ also imposed shared sectors and different low-charge input. It cannot be inferred from constancy of the relative difference alone.
+The last column uses the spatial vector with the stated exponent on that chart. Its partner uses $24-p$. The symmetric choice gives $1029/8$ for the temporal zero-sector charge 3. All are **model values**. The earlier $119/4$ used different low-charge input. The [two-cusp calculation](../flux/README.md) recovers that conditional implication even without a shared zero sector. It cannot be inferred from constancy of the relative difference alone.
 
 Within this family, requiring the same shift on both charts selects 12. More generally if the ratio of a proposed scalar to the symmetric one is a modular function of trivial character, regular on the upper half-plane and bounded at both cusps, that ratio is constant by compactness. The required cusp growth and multiplier must be justified physically. See the [anomaly, oscillator and conversion calculation](../oscillators/README.md) and [Wu, §4](https://arxiv.org/pdf/0802.2047#page=8).
 

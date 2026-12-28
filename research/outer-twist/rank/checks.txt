@@ -1,0 +1,17 @@
+n   time X0 X1   space X0 X1   spatial X1 with p=12,24   surface model X1
+1 1/4 0 1/4 -6 -3 0 -18
+2 11/64 -3/8 5/32 -9/4 -3/8 3/2 -9/4
+3 17/128 -3/8 15/128 -21/16 3/32 3/2 -15/16
+4 447/4096 -177/512 195/2048 -231/256 123/512 177/128 -135/256
+5 763/8192 -81/256 663/8192 -693/1024 603/2048 81/64 -351/1024
+6 10691/131072 -4767/16384 4641/65536 -4389/8192 5145/16384 4767/4096 -1989/8192
+7 19077/262144 -4413/16384 16575/262144 -14421/32768 20883/65536 4413/4096 -5967/32768
+D2 cover restores both SU(2) series through intrinsic charge two.
+All signed permutations checked through D6.
+n = 1 spatial relative X2 = 93
+n = 2 spatial relative X2 = 411/8
+n = 3 spatial relative X2 = 1215/32
+n = 4 spatial relative X2 = 15705/512
+n = 5 spatial relative X2 = 53235/2048
+n = 6 spatial relative X2 = 371943/16384
+All checks passed.
