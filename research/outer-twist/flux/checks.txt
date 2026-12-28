@@ -1,0 +1,26 @@
+Twisted torus A, B, C: 4 classes each. S, T and the mixed cup product pass.
+D3 zero-mode change of variables: inverse, congruence and doubled form pass.
+Poisson S and T on three characteristics: exact hyperbolic-plane checks pass.
+K3 Gauss sum 2048 and unnormalized Fourier rows [[1, 2098175, 2096128], [1, 1023, -1024], [1, -1025, 1024]]
+p =     0, shifts (5, 4), D(3..5) = 1/4, 0, 6
+p =    12, shifts (9/2, 9/2), D(3..5) = 1/4, 3, 51/2
+p =    24, shifts (4, 5), D(3..5) = 1/4, 6, 81
+p =    48, shifts (3, 6), D(3..5) = 1/4, 12, 300
+p =   -24, shifts (6, 3), D(3..5) = 1/4, -6, 75
+p =   168, shifts (-2, 11), D(3..5) = 1/4, 42, 3555
+p =   360, shifts (-10, 19), D(3..5) = 1/4, 90, 16251
+p = -1128, shifts (52, -43), D(3..5) = 1/4, -282, 158913
+Two-cusp constant-term identity: X_A(3) = 119/4 with the stated lower inputs.
+R=e/D in u, degrees 1..4: 1224, 278016, 4385536, 829538304
+A cubic would require e(7) = 1390990848. Recorded e(7) = 1598375424.
+Constant part of Y in u = 4 X3 - 1668480. The isolated condition gives 417376.
+Polynomials in p, ascending coefficient order. Scales n! on 4D, (n-1)! on even.
+n = 2, delta = 0, gcd mod 13 is 1: [2328, -289, 1] [120912, -306]
+n = 2, delta = 1, gcd mod 13 is 1: [-5352, -225, 1] [111120, -306]
+n = 3, delta = 0, gcd mod 13 is 1: [676800, 11728, 363, -1] [26258480, -227442, 306]
+n = 3, delta = 1, gcd mod 13 is 1: [1510080, 30256, 267, -1] [19460144, -207858, 306]
+n = 4, delta = 0, gcd mod 13 is 1: [-166028976, -4561782, -54253, -390, 1] [3041979264, -63249504, 319590, -306]
+n = 4, delta = 1, gcd mod 13 is 1: [-429950640, -9423734, -82285, -262, 1] [1485085056, -44235168, 290214, -306]
+Both D quartics are monic with no root mod 11 and coprime to their D cubics mod 11.
+Positive controls pass for both characters and four splits.
+All checks passed.

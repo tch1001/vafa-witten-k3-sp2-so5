@@ -1,0 +1,10 @@
+t = 64u. Ascending powers in each row.
+r 0 153/8 543/8 17131/1024 50631/1024
+L -1621/2 4965/16 -120 80
+w = r - L 1621/2 -4659/16 1503/8 -64789/1024 50631/1024
+sign 1 rows 765163/1024 -1653/16 -247545/1024 127595/1024 determinant 71442692345/1048576
+necessary X3 with only the lower X fixed 14411029669/51038
+sign -1 rows -894741/1024 7665/16 348807/1024 -257173/1024 determinant 58992465273/1048576
+necessary X3 with only the lower X fixed 8603842239/73478
+formal degree four example P = 1 + (-880583/192384) t^2 + t^4
+All checks passed.
