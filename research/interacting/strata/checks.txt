@@ -1,0 +1,10 @@
+Direct counts agree for both forms of O(2) at primes 3, 5, 7.
+Lengths 1, 1+1, k^2, jet per direction
+audited 3 12 7/2 5
+restricted 2 8 3/2 3
+Restricted odd4, even5, D4: 324 127680 18
+Second test: 105648
+Removed per hull at two defects, needed: 1248 1212
+Restricted odd5, even6, D5: 128313 19002208 633
+Third test, target, excess: 10620760 10577560 43200
+Required deletion per punctual length-two defect: 9/2
